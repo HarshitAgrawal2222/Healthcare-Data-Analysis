@@ -1,0 +1,601 @@
+PatientID,Age,AgeGroup,Gender,Department,Diagnosis,Treatment,AttendingDoctor,AdmissionDate,DischargeDate,StillAdmitted,AdmissionMonth,AdmissionDayOfWeek,LengthOfStayDays,LongStayFlag,TreatmentCost,CostPerDay,HighCostFlag,Outcome,Readmitted,ReadmittedFlag
+P1001,22,20-39 (Adult),Male,Emergency,Cardiac Arrest,Dialysis,Dr. Reddy,2024-09-27,2024-10-02,0,2024-09,Friday,5,0,23551.22,4710.24,0,Deceased,No,0
+P1002,45,40-59 (Middle-aged),Male,Gynecology,Infection,Dialysis,Dr. Iyer,2024-10-03,2024-10-06,0,2024-10,Thursday,3,0,15177.66,5059.22,0,Discharged,No,0
+P1003,4,0-12 (Child),Male,Oncology,Leukemia,Minor Procedure,Dr. Iyer,2024-01-21,,1,2024-01,Sunday,589,1,26355.39,44.75,0,Recovered,No,0
+P1004,35,20-39 (Adult),Male,Orthopedics,Osteoarthritis,ICU Care,Dr. Singh,2025-01-24,2025-01-24,0,2025-01,Friday,0,0,15533.26,15533.26,0,Improved,No,0
+P1005,45,40-59 (Middle-aged),Male,Oncology,Lymphoma,Medication,Dr. Singh,2024-12-03,2024-12-06,0,2024-12,Tuesday,3,0,19287.39,6429.13,0,Recovered,Yes,1
+P1006,28,20-39 (Adult),Female,Neurology,Migraine,Minor Procedure,Dr. Reddy,2025-01-26,2025-01-31,0,2025-01,Sunday,5,0,18526.3,3705.26,0,Improved,No,0
+P1007,26,20-39 (Adult),Male,Cardiology,Arrhythmia,Physiotherapy,Dr. Nair,2025-04-06,2025-04-13,0,2025-04,Sunday,7,0,29673.67,4239.1,0,Improved,No,0
+P1008,29,20-39 (Adult),Male,Oncology,Leukemia,Medication,Dr. Reddy,2024-08-18,2024-08-20,0,2024-08,Sunday,2,0,23349.69,11674.84,0,Referred,No,0
+P1009,38,20-39 (Adult),Male,General Medicine,Typhoid,Physiotherapy,Dr. Nair,2024-11-26,2024-11-27,0,2024-11,Tuesday,1,0,9307.22,9307.22,0,Improved,No,0
+P1010,41,40-59 (Middle-aged),Female,Cardiology,Arrhythmia,Dialysis,Dr. Nair,2024-08-21,2024-08-22,0,2024-08,Wednesday,1,0,19432.41,19432.41,0,Recovered,No,0
+P1011,36,20-39 (Adult),Female,Cardiology,Arrhythmia,Dialysis,Dr. Nair,2024-04-22,2024-05-07,0,2024-04,Monday,15,1,32326.68,2155.11,1,Referred,No,0
+P1012,44,40-59 (Middle-aged),Female,Emergency,Poisoning,Physiotherapy,Dr. Khan,2024-10-06,2024-10-08,0,2024-10,Sunday,2,0,19135.49,9567.75,0,Recovered,No,0
+P1013,55,40-59 (Middle-aged),Female,Emergency,Burn Injury,ICU Care,Dr. Joshi,2024-05-27,2024-05-31,0,2024-05,Monday,4,0,12482.47,3120.62,0,Improved,No,0
+P1014,65,60+ (Senior),Male,Cardiology,Heart Failure,Dialysis,Dr. Singh,2025-07-25,2025-07-26,0,2025-07,Friday,1,0,17419.37,17419.37,0,Deceased,No,0
+P1015,48,40-59 (Middle-aged),Female,Pediatrics,Asthma,Chemotherapy,Dr. Khan,2024-04-13,2024-04-16,0,2024-04,Saturday,3,0,8865.16,2955.05,0,Referred,No,0
+P1016,18,13-19 (Teen),Other,Gynecology,Pregnancy Complication,Chemotherapy,Dr. Sharma,2025-04-04,2025-04-06,0,2025-04,Friday,2,0,23163.1,11581.55,0,Improved,No,0
+P1017,45,40-59 (Middle-aged),Female,Oncology,Lymphoma,Minor Procedure,Dr. Sharma,2025-05-30,2025-05-30,0,2025-05,Friday,0,0,18859.78,18859.78,0,Improved,No,0
+P1018,36,20-39 (Adult),Female,Pediatrics,Malnutrition,Minor Procedure,Dr. Verma,2024-09-09,2024-09-10,0,2024-09,Monday,1,0,23051.19,23051.19,0,Discharged,No,0
+P1019,53,40-59 (Middle-aged),Male,Neurology,Epilepsy,ICU Care,Dr. Mehta,2025-01-20,2025-01-21,0,2025-01,Monday,1,0,30431.39,30431.39,0,Recovered,Yes,1
+P1020,13,13-19 (Teen),Male,General Medicine,Anemia,Surgery,Dr. Gupta,2025-04-15,2025-04-15,0,2025-04,Tuesday,0,0,31002.78,31002.78,1,Recovered,No,0
+P1021,55,40-59 (Middle-aged),Male,Neurology,Parkinson's Disease,Observation,Dr. Verma,2024-09-20,2024-09-25,0,2024-09,Friday,5,0,10833.03,2166.61,0,Recovered,No,0
+P1022,55,40-59 (Middle-aged),Male,Emergency,Burn Injury,Minor Procedure,Dr. Mehta,2024-02-27,2024-02-27,0,2024-02,Tuesday,0,0,21926.04,21926.04,0,Recovered,No,0
+P1023,21,20-39 (Adult),Male,Emergency,Cardiac Arrest,Dialysis,Dr. Khan,2025-03-22,2025-03-24,0,2025-03,Saturday,2,0,19231.76,9615.88,0,Recovered,No,0
+P1024,36,20-39 (Adult),Female,Oncology,Leukemia,Minor Procedure,Dr. Sharma,2024-10-15,2024-10-17,0,2024-10,Tuesday,2,0,18513.63,9256.82,0,Improved,No,0
+P1025,57,40-59 (Middle-aged),Male,Gynecology,Fibroids,Chemotherapy,Dr. Kapoor,2024-09-14,2024-09-14,0,2024-09,Saturday,0,0,16008.76,16008.76,0,Discharged,No,0
+P1026,36,20-39 (Adult),Male,Pediatrics,Viral Fever,Dialysis,Dr. Verma,2025-01-31,2025-01-31,0,2025-01,Friday,0,0,14108.65,14108.65,0,Improved,No,0
+P1027,61,60+ (Senior),Male,Orthopedics,Fracture,Minor Procedure,Dr. Khan,2024-03-15,2024-03-23,0,2024-03,Friday,8,1,29637.03,3704.63,0,Referred,No,0
+P1028,67,60+ (Senior),Male,General Medicine,Anemia,Chemotherapy,Dr. Das,2024-02-06,2024-02-07,0,2024-02,Tuesday,1,0,23062.92,23062.92,0,Recovered,No,0
+P1029,83,60+ (Senior),Male,Neurology,Parkinson's Disease,ICU Care,Dr. Mehta,2024-09-21,2024-09-22,0,2024-09,Saturday,1,0,24721.82,24721.82,0,Discharged,No,0
+P1030,81,60+ (Senior),Female,General Medicine,Pneumonia,Dialysis,Dr. Singh,2024-05-12,2024-05-17,0,2024-05,Sunday,5,0,24236.66,4847.33,0,Deceased,No,0
+P1031,66,60+ (Senior),Male,Oncology,Breast Cancer,Observation,Dr. Iyer,2024-06-13,2024-06-14,0,2024-06,Thursday,1,0,18099.88,18099.88,0,Improved,No,0
+P1032,33,20-39 (Adult),Female,Orthopedics,Ligament Tear,Physiotherapy,Dr. Kapoor,2024-02-08,2024-02-10,0,2024-02,Thursday,2,0,5464.21,2732.1,0,Recovered,No,0
+P1033,49,40-59 (Middle-aged),Female,Gynecology,Pregnancy Complication,Dialysis,Dr. Sharma,2024-04-26,2024-05-09,0,2024-04,Friday,13,1,30700.74,2361.6,0,Improved,No,0
+P1034,42,40-59 (Middle-aged),Male,Cardiology,Arrhythmia,Observation,Dr. Verma,2024-01-12,2024-01-24,0,2024-01,Friday,12,1,24595.16,2049.6,0,Recovered,No,0
+P1035,79,60+ (Senior),Male,Neurology,Epilepsy,Chemotherapy,Dr. Mehta,2024-05-24,2024-05-25,0,2024-05,Friday,1,0,4259.19,4259.19,0,Discharged,No,0
+P1036,42,40-59 (Middle-aged),Male,Oncology,Breast Cancer,Medication,Dr. Sharma,2024-04-28,2024-04-30,0,2024-04,Sunday,2,0,29616.81,14808.4,0,Recovered,No,0
+P1037,77,60+ (Senior),Female,Gynecology,Fibroids,Chemotherapy,Dr. Mehta,2025-06-01,2025-06-05,0,2025-06,Sunday,4,0,21601.88,5400.47,0,Discharged,No,0
+P1038,28,20-39 (Adult),Female,General Medicine,Diabetes,Dialysis,Dr. Kapoor,2025-05-02,2025-05-05,0,2025-05,Friday,3,0,16169.08,5389.69,0,Deceased,No,0
+P1039,56,40-59 (Middle-aged),Female,Gynecology,Fibroids,Surgery,Dr. Das,2024-10-29,2024-10-31,0,2024-10,Tuesday,2,0,27102.52,13551.26,0,Referred,No,0
+P1040,64,60+ (Senior),Male,Cardiology,Heart Failure,Minor Procedure,Dr. Reddy,2024-11-30,2024-12-02,0,2024-11,Saturday,2,0,20045.6,10022.8,0,Improved,No,0
+P1041,52,40-59 (Middle-aged),Male,Neurology,Stroke,Surgery,Dr. Joshi,2024-04-20,2024-04-20,0,2024-04,Saturday,0,0,7480.96,7480.96,0,Deceased,No,0
+P1042,42,40-59 (Middle-aged),Male,Orthopedics,Fracture,Medication,Dr. Mehta,2025-06-17,2025-06-17,0,2025-06,Tuesday,0,0,6718.06,6718.06,0,Improved,No,0
+P1043,57,40-59 (Middle-aged),Male,Gynecology,Pregnancy Complication,ICU Care,Dr. Singh,2024-12-02,2024-12-03,0,2024-12,Monday,1,0,22260.06,22260.06,0,Recovered,No,0
+P1044,95,60+ (Senior),Male,Neurology,Stroke,Chemotherapy,Dr. Kapoor,2024-01-03,2024-01-12,0,2024-01,Wednesday,9,1,34756.6,3861.84,1,Recovered,No,0
+P1045,78,60+ (Senior),Female,Orthopedics,Osteoarthritis,Minor Procedure,Dr. Singh,2025-06-20,2025-06-28,0,2025-06,Friday,8,1,31653.12,3956.64,1,Recovered,No,0
+P1046,44,40-59 (Middle-aged),Female,General Medicine,Anemia,Minor Procedure,Dr. Khan,2024-10-08,2024-10-11,0,2024-10,Tuesday,3,0,5496.05,1832.02,0,Recovered,No,0
+P1047,0,0-12 (Child),Male,Gynecology,Fibroids,Dialysis,Dr. Gupta,2024-05-16,2024-05-16,0,2024-05,Thursday,0,0,20477.14,20477.14,0,Recovered,No,0
+P1048,36,20-39 (Adult),Female,Cardiology,Coronary Artery Disease,Medication,Dr. Joshi,2025-01-26,2025-01-28,0,2025-01,Sunday,2,0,21356.53,10678.26,0,Recovered,No,0
+P1049,27,20-39 (Adult),Other,Emergency,Cardiac Arrest,Chemotherapy,Dr. Mehta,2024-09-15,2024-09-15,0,2024-09,Sunday,0,0,11923.56,11923.56,0,Improved,No,0
+P1050,52,40-59 (Middle-aged),Male,Emergency,Burn Injury,Minor Procedure,Dr. Singh,2024-04-04,2024-04-14,0,2024-04,Thursday,10,1,22168.12,2216.81,0,Referred,No,0
+P1051,50,40-59 (Middle-aged),Female,Neurology,Migraine,Dialysis,Dr. Iyer,2024-06-13,2024-06-19,0,2024-06,Thursday,6,0,38803.21,6467.2,1,Improved,No,0
+P1052,61,60+ (Senior),Female,Cardiology,Hypertension,Minor Procedure,Dr. Joshi,2024-05-24,2024-06-02,0,2024-05,Friday,9,1,11300.0,1255.56,0,Referred,No,0
+P1053,64,60+ (Senior),Male,Pediatrics,Asthma,Dialysis,Dr. Gupta,2024-08-18,2024-08-21,0,2024-08,Sunday,3,0,24366.18,8122.06,0,Recovered,No,0
+P1054,36,20-39 (Adult),Female,Pediatrics,Bronchitis,Physiotherapy,Dr. Das,2024-01-15,2024-01-21,0,2024-01,Monday,6,0,17778.83,2963.14,0,Recovered,No,0
+P1055,48,40-59 (Middle-aged),Male,General Medicine,Typhoid,Observation,Dr. Reddy,2024-01-23,2024-01-25,0,2024-01,Tuesday,2,0,38548.57,19274.28,1,Referred,No,0
+P1056,38,20-39 (Adult),Male,Pediatrics,Malnutrition,Physiotherapy,Dr. Singh,2025-01-12,2025-01-12,0,2025-01,Sunday,0,0,11237.75,11237.75,0,Recovered,No,0
+P1057,24,20-39 (Adult),Female,Orthopedics,Spinal Injury,Medication,Dr. Das,2024-11-08,2024-11-08,0,2024-11,Friday,0,0,1761.15,1761.15,0,Discharged,No,0
+P1058,40,40-59 (Middle-aged),Female,Cardiology,Arrhythmia,Observation,Dr. Mehta,2024-06-28,2024-06-30,0,2024-06,Friday,2,0,22969.65,11484.82,0,Recovered,Yes,1
+P1059,27,20-39 (Adult),Female,Oncology,Lymphoma,Chemotherapy,Dr. Singh,2025-07-14,2025-07-15,0,2025-07,Monday,1,0,3304.31,3304.31,0,Recovered,No,0
+P1060,69,60+ (Senior),Male,Orthopedics,Osteoarthritis,Surgery,Dr. Iyer,2025-05-16,2025-05-18,0,2025-05,Friday,2,0,2900.0,1450.0,0,Recovered,Yes,1
+P1061,69,60+ (Senior),Male,Pediatrics,Bronchitis,Chemotherapy,Dr. Iyer,2024-06-26,2024-07-04,0,2024-06,Wednesday,8,1,10100.0,1262.5,0,Improved,No,0
+P1062,49,40-59 (Middle-aged),Female,Neurology,Parkinson's Disease,ICU Care,Dr. Joshi,2024-03-28,2024-04-02,0,2024-03,Thursday,5,0,23022.04,4604.41,0,Recovered,Yes,1
+P1063,55,40-59 (Middle-aged),Male,Oncology,Leukemia,Observation,Dr. Reddy,2025-07-01,2025-07-05,0,2025-07,Tuesday,4,0,21895.5,5473.88,0,Referred,No,0
+P1064,37,20-39 (Adult),Other,Oncology,Lymphoma,Medication,Dr. Mehta,2025-05-14,2025-05-28,0,2025-05,Wednesday,14,1,33859.79,2418.56,1,Improved,No,0
+P1065,67,60+ (Senior),Female,General Medicine,Typhoid,Chemotherapy,Dr. Mehta,2024-08-22,2024-08-24,0,2024-08,Thursday,2,0,26611.4,13305.7,0,Referred,Yes,1
+P1066,50,40-59 (Middle-aged),Female,General Medicine,Diabetes,Observation,Dr. Joshi,2024-01-27,2024-02-05,0,2024-01,Saturday,9,1,33661.53,3740.17,1,Recovered,No,0
+P1067,61,60+ (Senior),Female,Cardiology,Arrhythmia,Dialysis,Dr. Reddy,2024-10-18,2024-10-23,0,2024-10,Friday,5,0,20003.09,4000.62,0,Recovered,No,0
+P1068,95,60+ (Senior),Female,Neurology,Stroke,Medication,Dr. Das,2024-08-31,2024-08-31,0,2024-08,Saturday,0,0,14231.52,14231.52,0,Improved,Yes,1
+P1069,57,40-59 (Middle-aged),Male,Orthopedics,Fracture,ICU Care,Dr. Sharma,2024-04-17,2024-04-21,0,2024-04,Wednesday,4,0,7238.2,1809.55,0,Improved,No,0
+P1070,61,60+ (Senior),Female,Gynecology,Fibroids,ICU Care,Dr. Joshi,2024-03-21,2024-03-25,0,2024-03,Thursday,4,0,23473.44,5868.36,0,Discharged,No,0
+P1071,23,20-39 (Adult),Other,General Medicine,Typhoid,ICU Care,Dr. Iyer,2025-01-25,2025-01-25,0,2025-01,Saturday,0,0,23425.22,23425.22,0,Deceased,Yes,1
+P1072,46,40-59 (Middle-aged),Male,Emergency,Cardiac Arrest,Dialysis,Dr. Mehta,2024-07-06,2024-07-08,0,2024-07,Saturday,2,0,25506.53,12753.26,0,Improved,No,0
+P1073,46,40-59 (Middle-aged),Female,Pediatrics,Asthma,Chemotherapy,Dr. Reddy,2025-03-25,2025-03-25,0,2025-03,Tuesday,0,0,23523.84,23523.84,0,Improved,No,0
+P1074,7,0-12 (Child),Female,Cardiology,Coronary Artery Disease,ICU Care,Dr. Mehta,2024-12-24,2024-12-26,0,2024-12,Tuesday,2,0,15002.09,7501.04,0,Recovered,No,0
+P1075,50,40-59 (Middle-aged),Female,Neurology,Epilepsy,Observation,Dr. Das,2024-03-01,2024-03-02,0,2024-03,Friday,1,0,16602.45,16602.45,0,Deceased,No,0
+P1076,34,20-39 (Adult),Female,Neurology,Migraine,Medication,Dr. Mehta,2024-12-31,2025-01-01,0,2024-12,Tuesday,1,0,11408.6,11408.6,0,Discharged,No,0
+P1077,43,40-59 (Middle-aged),Female,Orthopedics,Ligament Tear,Physiotherapy,Dr. Mehta,2024-03-02,2024-03-24,0,2024-03,Saturday,22,1,48963.28,2225.6,1,Recovered,No,0
+P1078,55,40-59 (Middle-aged),Male,Neurology,Migraine,Minor Procedure,Dr. Joshi,2024-11-27,2024-11-27,0,2024-11,Wednesday,0,0,13394.3,13394.3,0,Discharged,Yes,1
+P1079,45,40-59 (Middle-aged),Female,Pediatrics,Viral Fever,Medication,Dr. Gupta,2025-08-15,2025-08-15,0,2025-08,Friday,0,0,23243.79,23243.79,0,Deceased,No,0
+P1080,49,40-59 (Middle-aged),Other,Neurology,Stroke,Minor Procedure,Dr. Das,2024-12-28,2024-12-29,0,2024-12,Saturday,1,0,20954.95,20954.95,0,Discharged,Yes,1
+P1081,48,40-59 (Middle-aged),Male,Orthopedics,Osteoarthritis,Dialysis,Dr. Iyer,2025-08-11,2025-08-13,0,2025-08,Monday,2,0,17771.49,8885.75,0,Improved,No,0
+P1082,60,60+ (Senior),Female,Emergency,Cardiac Arrest,Medication,Dr. Joshi,2025-07-25,2025-07-25,0,2025-07,Friday,0,0,20414.16,20414.16,0,Recovered,Yes,1
+P1083,52,40-59 (Middle-aged),Male,Orthopedics,Osteoarthritis,Surgery,Dr. Nair,2024-09-26,,1,2024-09,Thursday,340,1,27593.56,81.16,0,Recovered,No,0
+P1084,70,60+ (Senior),Female,Cardiology,Arrhythmia,Physiotherapy,Dr. Sharma,2025-01-31,2025-02-07,0,2025-01,Friday,7,0,24261.44,3465.92,0,Recovered,No,0
+P1085,62,60+ (Senior),Male,Emergency,Cardiac Arrest,ICU Care,Dr. Kapoor,2024-03-24,2024-03-26,0,2024-03,Sunday,2,0,15747.46,7873.73,0,Discharged,No,0
+P1086,77,60+ (Senior),Female,Cardiology,Hypertension,Observation,Dr. Mehta,2024-11-04,,1,2024-11,Monday,301,1,22969.65,76.31,0,Improved,No,0
+P1087,30,20-39 (Adult),Male,Pediatrics,Bronchitis,Minor Procedure,Dr. Reddy,2025-06-04,2025-06-04,0,2025-06,Wednesday,0,0,14885.69,14885.69,0,Recovered,No,0
+P1088,46,40-59 (Middle-aged),Male,Emergency,Poisoning,Dialysis,Dr. Gupta,2025-06-27,2025-07-01,0,2025-06,Friday,4,0,23552.93,5888.23,0,Recovered,No,0
+P1089,35,20-39 (Adult),Other,Orthopedics,Spinal Injury,Surgery,Dr. Nair,2024-01-02,2024-01-05,0,2024-01,Tuesday,3,0,27200.99,9067.0,0,Discharged,No,0
+P1090,46,40-59 (Middle-aged),Female,Neurology,Epilepsy,Physiotherapy,Dr. Nair,2024-01-09,2024-01-20,0,2024-01,Tuesday,11,1,23024.51,2093.14,0,Improved,No,0
+P1091,40,40-59 (Middle-aged),Female,General Medicine,Typhoid,Physiotherapy,Dr. Nair,2025-05-29,2025-05-29,0,2025-05,Thursday,0,0,5283.85,5283.85,0,Referred,No,0
+P1092,79,60+ (Senior),Other,Oncology,Leukemia,Physiotherapy,Dr. Gupta,2024-10-14,2024-10-16,0,2024-10,Monday,2,0,20890.59,10445.3,0,Recovered,No,0
+P1093,52,40-59 (Middle-aged),Female,General Medicine,Diabetes,Medication,Dr. Khan,2024-06-07,2024-06-09,0,2024-06,Friday,2,0,25650.72,12825.36,0,Recovered,No,0
+P1094,61,60+ (Senior),Female,Emergency,Poisoning,Minor Procedure,Dr. Khan,2024-10-21,2024-10-22,0,2024-10,Monday,1,0,17634.2,17634.2,0,Recovered,No,0
+P1095,42,40-59 (Middle-aged),Male,General Medicine,Typhoid,ICU Care,Dr. Gupta,2025-01-09,2025-01-11,0,2025-01,Thursday,2,0,11512.38,5756.19,0,Recovered,No,0
+P1096,35,20-39 (Adult),Male,Neurology,Migraine,Surgery,Dr. Joshi,2024-09-17,2024-09-18,0,2024-09,Tuesday,1,0,18972.03,18972.03,0,Recovered,No,0
+P1097,19,13-19 (Teen),Male,Gynecology,Fibroids,Minor Procedure,Dr. Kapoor,2025-05-27,2025-05-28,0,2025-05,Tuesday,1,0,4099.24,4099.24,0,Improved,No,0
+P1098,59,40-59 (Middle-aged),Male,Pediatrics,Asthma,Medication,Dr. Iyer,2024-11-29,,1,2024-11,Friday,276,1,15415.57,55.85,0,Recovered,No,0
+P1099,63,60+ (Senior),Female,Gynecology,Fibroids,Minor Procedure,Dr. Khan,2024-05-05,2024-05-17,0,2024-05,Sunday,12,1,32171.91,2680.99,1,Recovered,No,0
+P1100,35,20-39 (Adult),Male,Orthopedics,Fracture,Dialysis,Dr. Verma,2024-05-08,2024-05-13,0,2024-05,Wednesday,5,0,16249.31,3249.86,0,Deceased,No,0
+P1101,23,20-39 (Adult),Male,Cardiology,Heart Failure,Surgery,Dr. Gupta,2024-12-10,2024-12-14,0,2024-12,Tuesday,4,0,25147.26,6286.82,0,Deceased,No,0
+P1102,51,40-59 (Middle-aged),Female,Oncology,Breast Cancer,ICU Care,Dr. Iyer,2025-08-11,2025-08-12,0,2025-08,Monday,1,0,9917.17,9917.17,0,Recovered,No,0
+P1103,76,60+ (Senior),Male,Emergency,Trauma,Surgery,Dr. Das,2024-03-05,2024-03-06,0,2024-03,Tuesday,1,0,9424.31,9424.31,0,Improved,No,0
+P1104,12,0-12 (Child),Male,General Medicine,Diabetes,Physiotherapy,Dr. Reddy,2024-01-03,2024-01-06,0,2024-01,Wednesday,3,0,19967.77,6655.92,0,Recovered,No,0
+P1105,41,40-59 (Middle-aged),Female,Pediatrics,Malnutrition,ICU Care,Dr. Kapoor,2024-02-20,2024-02-20,0,2024-02,Tuesday,0,0,19424.59,19424.59,0,Recovered,No,0
+P1106,42,40-59 (Middle-aged),Male,Orthopedics,Osteoarthritis,Surgery,Dr. Joshi,2025-08-11,2025-08-13,0,2025-08,Monday,2,0,16126.21,8063.1,0,Recovered,Yes,1
+P1107,54,40-59 (Middle-aged),Female,General Medicine,Diabetes,Surgery,Dr. Singh,2024-06-20,2024-06-20,0,2024-06,Thursday,0,0,16113.72,16113.72,0,Deceased,No,0
+P1108,66,60+ (Senior),Female,Gynecology,Pregnancy Complication,ICU Care,Dr. Verma,2024-06-02,2024-06-03,0,2024-06,Sunday,1,0,8896.42,8896.42,0,Recovered,No,0
+P1109,30,20-39 (Adult),Male,Cardiology,Arrhythmia,Minor Procedure,Dr. Iyer,2025-03-07,2025-03-08,0,2025-03,Friday,1,0,11056.01,11056.01,0,Improved,No,0
+P1110,56,40-59 (Middle-aged),Male,Oncology,Leukemia,Minor Procedure,Dr. Sharma,2025-04-03,2025-04-21,0,2025-04,Thursday,18,1,49627.17,2757.06,1,Recovered,Yes,1
+P1111,18,13-19 (Teen),Female,Cardiology,Heart Failure,Surgery,Dr. Nair,2025-05-31,2025-05-31,0,2025-05,Saturday,0,0,21592.12,21592.12,0,Recovered,No,0
+P1112,56,40-59 (Middle-aged),Female,Emergency,Poisoning,Medication,Dr. Nair,2024-04-25,2024-04-25,0,2024-04,Thursday,0,0,15608.04,15608.04,0,Recovered,No,0
+P1113,23,20-39 (Adult),Female,Pediatrics,Malnutrition,Dialysis,Dr. Gupta,2025-06-25,2025-06-26,0,2025-06,Wednesday,1,0,13668.73,13668.73,0,Referred,No,0
+P1114,31,20-39 (Adult),Male,Gynecology,Infection,Dialysis,Dr. Nair,2025-07-03,2025-07-03,0,2025-07,Thursday,0,0,5604.08,5604.08,0,Deceased,No,0
+P1115,37,20-39 (Adult),Male,General Medicine,Pneumonia,Dialysis,Dr. Gupta,2024-05-22,2024-06-10,0,2024-05,Wednesday,19,1,41511.78,2184.83,1,Recovered,No,0
+P1116,59,40-59 (Middle-aged),Male,Emergency,Trauma,Minor Procedure,Dr. Gupta,2025-07-31,2025-07-31,0,2025-07,Thursday,0,0,15961.81,15961.81,0,Recovered,No,0
+P1117,64,60+ (Senior),Male,General Medicine,Diabetes,ICU Care,Dr. Khan,2024-04-26,2024-04-26,0,2024-04,Friday,0,0,500.0,500.0,0,Recovered,No,0
+P1118,18,13-19 (Teen),Male,Oncology,Leukemia,ICU Care,Dr. Singh,2024-09-10,2024-09-13,0,2024-09,Tuesday,3,0,6098.76,2032.92,0,Recovered,No,0
+P1119,51,40-59 (Middle-aged),Female,Oncology,Breast Cancer,Observation,Dr. Khan,2024-06-04,2024-06-05,0,2024-06,Tuesday,1,0,11176.57,11176.57,0,Deceased,No,0
+P1120,52,40-59 (Middle-aged),Male,Oncology,Lymphoma,Dialysis,Dr. Das,2025-07-27,2025-07-31,0,2025-07,Sunday,4,0,5300.0,1325.0,0,Referred,No,0
+P1121,63,60+ (Senior),Male,Emergency,Poisoning,Medication,Dr. Kapoor,2025-02-26,2025-03-01,0,2025-02,Wednesday,3,0,14649.84,4883.28,0,Improved,No,0
+P1122,68,60+ (Senior),Male,Oncology,Lung Cancer,Chemotherapy,Dr. Sharma,2025-05-24,2025-05-24,0,2025-05,Saturday,0,0,8096.76,8096.76,0,Referred,No,0
+P1123,51,40-59 (Middle-aged),Female,Cardiology,Coronary Artery Disease,Dialysis,Dr. Singh,2025-07-25,2025-07-25,0,2025-07,Friday,0,0,13666.21,13666.21,0,Discharged,No,0
+P1124,85,60+ (Senior),Male,Oncology,Leukemia,Minor Procedure,Dr. Sharma,2025-08-03,,1,2025-08,Sunday,29,1,22092.28,761.8,0,Referred,No,0
+P1125,24,20-39 (Adult),Male,General Medicine,Anemia,Dialysis,Dr. Kapoor,2025-03-11,2025-03-16,0,2025-03,Tuesday,5,0,25293.22,5058.64,0,Referred,No,0
+P1126,50,40-59 (Middle-aged),Female,Cardiology,Coronary Artery Disease,Chemotherapy,Dr. Khan,2025-04-07,2025-04-07,0,2025-04,Monday,0,0,7595.03,7595.03,0,Discharged,No,0
+P1127,23,20-39 (Adult),Male,Oncology,Lymphoma,Dialysis,Dr. Kapoor,2024-12-16,,1,2024-12,Monday,259,1,20314.19,78.43,0,Recovered,No,0
+P1128,51,40-59 (Middle-aged),Female,Pediatrics,Viral Fever,Surgery,Dr. Reddy,2024-06-20,2024-06-20,0,2024-06,Thursday,0,0,21525.9,21525.9,0,Improved,No,0
+P1129,67,60+ (Senior),Female,Gynecology,PCOS,Observation,Dr. Das,2024-08-23,2024-08-23,0,2024-08,Friday,0,0,8604.85,8604.85,0,Improved,No,0
+P1130,49,40-59 (Middle-aged),Female,Pediatrics,Viral Fever,Minor Procedure,Dr. Reddy,2024-10-04,2024-10-07,0,2024-10,Friday,3,0,39413.46,13137.82,1,Improved,Yes,1
+P1131,27,20-39 (Adult),Female,Cardiology,Heart Failure,Physiotherapy,Dr. Das,2024-09-17,2024-09-25,0,2024-09,Tuesday,8,1,19633.24,2454.16,0,Recovered,No,0
+P1132,16,13-19 (Teen),Male,Pediatrics,Asthma,Chemotherapy,Dr. Khan,2024-08-21,2024-08-26,0,2024-08,Wednesday,5,0,12149.53,2429.91,0,Discharged,No,0
+P1133,37,20-39 (Adult),Male,Oncology,Lung Cancer,Chemotherapy,Dr. Joshi,2025-04-13,2025-04-13,0,2025-04,Sunday,0,0,11705.39,11705.39,0,Improved,No,0
+P1134,25,20-39 (Adult),Female,Orthopedics,Osteoarthritis,Physiotherapy,Dr. Khan,2025-08-16,2025-08-19,0,2025-08,Saturday,3,0,21687.08,7229.03,0,Referred,No,0
+P1135,48,40-59 (Middle-aged),Female,Emergency,Cardiac Arrest,Dialysis,Dr. Kapoor,2024-04-22,2024-04-25,0,2024-04,Monday,3,0,23214.06,7738.02,0,Improved,No,0
+P1136,55,40-59 (Middle-aged),Female,Cardiology,Heart Failure,Physiotherapy,Dr. Joshi,2025-07-26,2025-08-10,0,2025-07,Saturday,15,1,26157.36,1743.82,0,Recovered,No,0
+P1137,48,40-59 (Middle-aged),Male,Gynecology,Pregnancy Complication,Observation,Dr. Gupta,2024-02-18,2024-02-20,0,2024-02,Sunday,2,0,20055.77,10027.88,0,Recovered,No,0
+P1138,42,40-59 (Middle-aged),Male,Cardiology,Arrhythmia,Dialysis,Dr. Joshi,2025-08-18,2025-08-22,0,2025-08,Monday,4,0,18170.61,4542.65,0,Recovered,No,0
+P1139,6,0-12 (Child),Female,Pediatrics,Bronchitis,Physiotherapy,Dr. Khan,2025-08-18,2025-08-21,0,2025-08,Monday,3,0,24869.75,8289.92,0,Discharged,No,0
+P1140,22,20-39 (Adult),Male,Orthopedics,Spinal Injury,Medication,Dr. Sharma,2024-05-21,2024-05-26,0,2024-05,Tuesday,5,0,25536.44,5107.29,0,Recovered,No,0
+P1141,39,20-39 (Adult),Female,Emergency,Poisoning,Chemotherapy,Dr. Reddy,2024-10-15,2024-10-17,0,2024-10,Tuesday,2,0,18618.52,9309.26,0,Deceased,No,0
+P1142,30,20-39 (Adult),Female,Orthopedics,Spinal Injury,Minor Procedure,Dr. Nair,2025-03-10,2025-03-14,0,2025-03,Monday,4,0,20390.16,5097.54,0,Improved,No,0
+P1143,25,20-39 (Adult),Female,Pediatrics,Asthma,Surgery,Dr. Mehta,2025-01-10,2025-01-10,0,2025-01,Friday,0,0,18675.98,18675.98,0,Recovered,No,0
+P1144,65,60+ (Senior),Female,Orthopedics,Spinal Injury,Minor Procedure,Dr. Kapoor,2024-08-14,2024-08-14,0,2024-08,Wednesday,0,0,19043.39,19043.39,0,Improved,No,0
+P1145,45,40-59 (Middle-aged),Female,Emergency,Trauma,Physiotherapy,Dr. Verma,2025-07-12,2025-07-12,0,2025-07,Saturday,0,0,22654.86,22654.86,0,Improved,No,0
+P1146,25,20-39 (Adult),Female,Emergency,Cardiac Arrest,Dialysis,Dr. Nair,2025-06-03,2025-06-11,0,2025-06,Tuesday,8,1,27988.79,3498.6,0,Recovered,No,0
+P1147,27,20-39 (Adult),Male,Oncology,Lung Cancer,Dialysis,Dr. Reddy,2024-09-25,2024-09-26,0,2024-09,Wednesday,1,0,19108.37,19108.37,0,Recovered,No,0
+P1148,18,13-19 (Teen),Female,General Medicine,Typhoid,Observation,Dr. Singh,2024-07-29,2024-08-03,0,2024-07,Monday,5,0,29665.43,5933.09,0,Referred,No,0
+P1149,60,60+ (Senior),Male,Orthopedics,Fracture,Physiotherapy,Dr. Sharma,2024-11-02,2024-11-04,0,2024-11,Saturday,2,0,27456.48,13728.24,0,Improved,No,0
+P1150,54,40-59 (Middle-aged),Male,Gynecology,Infection,ICU Care,Dr. Gupta,2024-06-04,2024-06-08,0,2024-06,Tuesday,4,0,11747.51,2936.88,0,Recovered,No,0
+P1151,50,40-59 (Middle-aged),Male,Oncology,Lung Cancer,Dialysis,Dr. Khan,2025-04-04,2025-04-05,0,2025-04,Friday,1,0,22172.48,22172.48,0,Recovered,No,0
+P1152,40,40-59 (Middle-aged),Male,Emergency,Poisoning,Observation,Dr. Nair,2025-05-21,2025-05-23,0,2025-05,Wednesday,2,0,20773.48,10386.74,0,Improved,No,0
+P1153,10,0-12 (Child),Male,Cardiology,Heart Failure,Physiotherapy,Dr. Khan,2025-02-01,2025-02-01,0,2025-02,Saturday,0,0,19226.42,19226.42,0,Deceased,No,0
+P1154,69,60+ (Senior),Male,General Medicine,Diabetes,Chemotherapy,Dr. Reddy,2024-05-06,2024-05-09,0,2024-05,Monday,3,0,19517.68,6505.89,0,Recovered,No,0
+P1155,64,60+ (Senior),Female,Oncology,Breast Cancer,Observation,Dr. Mehta,2024-07-19,2024-07-28,0,2024-07,Friday,9,1,29808.75,3312.08,0,Recovered,No,0
+P1156,24,20-39 (Adult),Male,Oncology,Leukemia,Surgery,Dr. Singh,2025-07-03,2025-07-06,0,2025-07,Thursday,3,0,24862.96,8287.65,0,Referred,No,0
+P1157,61,60+ (Senior),Male,Emergency,Poisoning,Dialysis,Dr. Iyer,2024-09-18,2024-09-26,0,2024-09,Wednesday,8,1,26248.4,3281.05,0,Improved,No,0
+P1158,38,20-39 (Adult),Female,Oncology,Lung Cancer,Medication,Dr. Singh,2024-02-18,2024-02-18,0,2024-02,Sunday,0,0,8982.75,8982.75,0,Improved,Yes,1
+P1159,83,60+ (Senior),Male,Neurology,Stroke,Observation,Dr. Singh,2024-07-01,2024-07-09,0,2024-07,Monday,8,1,24114.71,3014.34,0,Referred,No,0
+P1160,61,60+ (Senior),Female,Gynecology,Pregnancy Complication,Observation,Dr. Verma,2024-10-27,,1,2024-10,Sunday,309,1,25281.39,81.82,0,Improved,No,0
+P1161,49,40-59 (Middle-aged),Female,Cardiology,Hypertension,Surgery,Dr. Iyer,2024-11-27,2024-11-27,0,2024-11,Wednesday,0,0,13653.53,13653.53,0,Improved,No,0
+P1162,56,40-59 (Middle-aged),Male,Pediatrics,Asthma,Dialysis,Dr. Sharma,2025-05-28,2025-05-31,0,2025-05,Wednesday,3,0,25940.36,8646.79,0,Improved,No,0
+P1163,81,60+ (Senior),Male,General Medicine,Anemia,Physiotherapy,Dr. Iyer,2024-10-03,2024-10-07,0,2024-10,Thursday,4,0,13836.21,3459.05,0,Discharged,No,0
+P1164,39,20-39 (Adult),Female,Gynecology,Fibroids,Chemotherapy,Dr. Singh,2025-07-13,2025-07-13,0,2025-07,Sunday,0,0,14400.71,14400.71,0,Discharged,No,0
+P1165,41,40-59 (Middle-aged),Female,Orthopedics,Spinal Injury,Observation,Dr. Gupta,2025-02-22,2025-02-23,0,2025-02,Saturday,1,0,10489.97,10489.97,0,Improved,No,0
+P1166,22,20-39 (Adult),Male,Oncology,Lung Cancer,Dialysis,Dr. Das,2025-01-10,2025-01-25,0,2025-01,Friday,15,1,33781.41,2252.09,1,Improved,No,0
+P1167,58,40-59 (Middle-aged),Female,Orthopedics,Fracture,Observation,Dr. Sharma,2025-07-02,2025-07-14,0,2025-07,Wednesday,12,1,26729.44,2227.45,0,Recovered,No,0
+P1168,34,20-39 (Adult),Male,Oncology,Breast Cancer,Chemotherapy,Dr. Kapoor,2024-10-31,2024-11-03,0,2024-10,Thursday,3,0,13187.96,4395.99,0,Deceased,No,0
+P1169,51,40-59 (Middle-aged),Female,Cardiology,Heart Failure,Minor Procedure,Dr. Joshi,2024-10-06,2024-11-07,0,2024-10,Sunday,32,1,50536.71,1579.27,1,Referred,No,0
+P1170,50,40-59 (Middle-aged),Male,Oncology,Breast Cancer,ICU Care,Dr. Kapoor,2024-06-12,2024-06-21,0,2024-06,Wednesday,9,1,17643.51,1960.39,0,Improved,No,0
+P1171,52,40-59 (Middle-aged),Female,Orthopedics,Spinal Injury,Medication,Dr. Singh,2025-08-04,2025-08-04,0,2025-08,Monday,0,0,14765.9,14765.9,0,Improved,No,0
+P1172,43,40-59 (Middle-aged),Female,Neurology,Epilepsy,Medication,Dr. Singh,2025-04-09,2025-04-17,0,2025-04,Wednesday,8,1,26884.43,3360.55,0,Recovered,No,0
+P1173,62,60+ (Senior),Male,Gynecology,Infection,Chemotherapy,Dr. Kapoor,2024-05-26,2024-05-27,0,2024-05,Sunday,1,0,22513.07,22513.07,0,Recovered,No,0
+P1174,42,40-59 (Middle-aged),Male,Cardiology,Coronary Artery Disease,Medication,Dr. Sharma,2024-10-29,2024-11-16,0,2024-10,Tuesday,18,1,33748.23,1874.9,1,Improved,Yes,1
+P1175,87,60+ (Senior),Female,Cardiology,Coronary Artery Disease,Surgery,Dr. Singh,2025-01-18,2025-01-22,0,2025-01,Saturday,4,0,26076.8,6519.2,0,Deceased,No,0
+P1176,12,0-12 (Child),Male,General Medicine,Anemia,Physiotherapy,Dr. Gupta,2024-11-17,2024-11-17,0,2024-11,Sunday,0,0,8898.2,8898.2,0,Improved,No,0
+P1177,36,20-39 (Adult),Male,Cardiology,Coronary Artery Disease,Observation,Dr. Singh,2025-03-12,2025-03-12,0,2025-03,Wednesday,0,0,3937.06,3937.06,0,Improved,No,0
+P1178,66,60+ (Senior),Female,Orthopedics,Spinal Injury,Surgery,Dr. Singh,2024-02-22,2024-02-28,0,2024-02,Thursday,6,0,44277.28,7379.55,1,Recovered,No,0
+P1179,38,20-39 (Adult),Male,Emergency,Trauma,Physiotherapy,Dr. Mehta,2024-08-28,2024-08-30,0,2024-08,Wednesday,2,0,18641.53,9320.76,0,Recovered,No,0
+P1180,57,40-59 (Middle-aged),Male,Pediatrics,Bronchitis,Medication,Dr. Singh,2024-05-20,2024-05-22,0,2024-05,Monday,2,0,16042.93,8021.46,0,Recovered,No,0
+P1181,23,20-39 (Adult),Female,Neurology,Migraine,Minor Procedure,Dr. Nair,2024-04-10,2024-04-23,0,2024-04,Wednesday,13,1,39067.88,3005.22,1,Recovered,No,0
+P1182,69,60+ (Senior),Male,Orthopedics,Spinal Injury,Medication,Dr. Khan,2024-08-14,2024-08-15,0,2024-08,Wednesday,1,0,13639.26,13639.26,0,Improved,No,0
+P1183,47,40-59 (Middle-aged),Female,Gynecology,Infection,Medication,Dr. Gupta,2024-09-19,2024-09-19,0,2024-09,Thursday,0,0,12280.68,12280.68,0,Improved,Yes,1
+P1184,42,40-59 (Middle-aged),Male,Orthopedics,Osteoarthritis,Physiotherapy,Dr. Mehta,2025-06-08,2025-06-09,0,2025-06,Sunday,1,0,8245.21,8245.21,0,Improved,No,0
+P1185,36,20-39 (Adult),Female,Pediatrics,Malnutrition,Chemotherapy,Dr. Gupta,2024-06-04,2024-06-05,0,2024-06,Tuesday,1,0,13511.41,13511.41,0,Recovered,No,0
+P1186,64,60+ (Senior),Female,Emergency,Poisoning,Medication,Dr. Singh,2025-06-02,2025-06-03,0,2025-06,Monday,1,0,5388.43,5388.43,0,Recovered,No,0
+P1187,32,20-39 (Adult),Female,Neurology,Migraine,Minor Procedure,Dr. Khan,2025-05-03,2025-05-14,0,2025-05,Saturday,11,1,47459.02,4314.46,1,Discharged,Yes,1
+P1188,61,60+ (Senior),Male,Cardiology,Hypertension,Observation,Dr. Kapoor,2025-07-24,2025-07-29,0,2025-07,Thursday,5,0,23014.3,4602.86,0,Referred,No,0
+P1189,51,40-59 (Middle-aged),Male,General Medicine,Anemia,Dialysis,Dr. Sharma,2025-03-13,2025-03-15,0,2025-03,Thursday,2,0,22359.41,11179.7,0,Improved,No,0
+P1190,58,40-59 (Middle-aged),Female,Oncology,Lung Cancer,Dialysis,Dr. Singh,2024-10-03,2024-10-16,0,2024-10,Thursday,13,1,32077.22,2467.48,1,Recovered,No,0
+P1191,77,60+ (Senior),Female,Gynecology,Fibroids,Dialysis,Dr. Mehta,2024-11-28,2024-11-30,0,2024-11,Thursday,2,0,8610.38,4305.19,0,Improved,No,0
+P1192,55,40-59 (Middle-aged),Female,Emergency,Burn Injury,Minor Procedure,Dr. Joshi,2024-06-02,2024-06-02,0,2024-06,Sunday,0,0,21075.1,21075.1,0,Referred,No,0
+P1193,51,40-59 (Middle-aged),Female,Cardiology,Arrhythmia,Chemotherapy,Dr. Singh,2024-02-08,2024-02-14,0,2024-02,Thursday,6,0,30637.33,5106.22,0,Recovered,No,0
+P1194,86,60+ (Senior),Male,Gynecology,Fibroids,Minor Procedure,Dr. Mehta,2024-06-03,2024-06-03,0,2024-06,Monday,0,0,13023.79,13023.79,0,Recovered,No,0
+P1195,68,60+ (Senior),Female,Oncology,Lung Cancer,Surgery,Dr. Joshi,2024-12-24,2024-12-27,0,2024-12,Tuesday,3,0,13861.87,4620.62,0,Recovered,No,0
+P1196,23,20-39 (Adult),Female,Neurology,Migraine,Physiotherapy,Dr. Iyer,2024-04-14,2024-04-15,0,2024-04,Sunday,1,0,21867.37,21867.37,0,Recovered,No,0
+P1197,16,13-19 (Teen),Male,Orthopedics,Spinal Injury,Physiotherapy,Dr. Khan,2025-02-08,2025-02-13,0,2025-02,Saturday,5,0,22709.17,4541.83,0,Deceased,No,0
+P1198,69,60+ (Senior),Female,Emergency,Cardiac Arrest,Minor Procedure,Dr. Khan,2024-10-09,2024-10-16,0,2024-10,Wednesday,7,0,14831.57,2118.8,0,Recovered,No,0
+P1199,31,20-39 (Adult),Male,General Medicine,Diabetes,Physiotherapy,Dr. Gupta,2025-05-23,2025-05-25,0,2025-05,Friday,2,0,17673.22,8836.61,0,Discharged,No,0
+P1200,10,0-12 (Child),Female,Emergency,Cardiac Arrest,Physiotherapy,Dr. Gupta,2024-06-17,2024-06-24,0,2024-06,Monday,7,0,17979.48,2568.5,0,Recovered,No,0
+P1201,81,60+ (Senior),Female,General Medicine,Diabetes,Medication,Dr. Sharma,2024-09-28,2024-09-28,0,2024-09,Saturday,0,0,18064.8,18064.8,0,Recovered,No,0
+P1202,28,20-39 (Adult),Male,Oncology,Breast Cancer,Dialysis,Dr. Sharma,2024-04-11,2024-04-17,0,2024-04,Thursday,6,0,26510.45,4418.41,0,Recovered,No,0
+P1203,33,20-39 (Adult),Other,Cardiology,Hypertension,ICU Care,Dr. Nair,2025-02-21,2025-02-27,0,2025-02,Friday,6,0,13398.77,2233.13,0,Recovered,No,0
+P1204,50,40-59 (Middle-aged),Female,Pediatrics,Bronchitis,Dialysis,Dr. Mehta,2024-05-07,2024-05-16,0,2024-05,Tuesday,9,1,23214.1,2579.34,0,Improved,No,0
+P1205,54,40-59 (Middle-aged),Male,Oncology,Leukemia,Observation,Dr. Kapoor,2024-12-01,2024-12-08,0,2024-12,Sunday,7,0,19191.72,2741.67,0,Deceased,No,0
+P1206,45,40-59 (Middle-aged),Male,Oncology,Lymphoma,Chemotherapy,Dr. Das,2025-06-02,2025-06-03,0,2025-06,Monday,1,0,17014.89,17014.89,0,Discharged,No,0
+P1207,30,20-39 (Adult),Female,Pediatrics,Asthma,Observation,Dr. Sharma,2024-03-09,2024-03-09,0,2024-03,Saturday,0,0,22455.84,22455.84,0,Improved,No,0
+P1208,53,40-59 (Middle-aged),Male,General Medicine,Pneumonia,Surgery,Dr. Reddy,2025-02-06,2025-02-12,0,2025-02,Thursday,6,0,20855.25,3475.88,0,Improved,No,0
+P1209,52,40-59 (Middle-aged),Female,Pediatrics,Viral Fever,ICU Care,Dr. Nair,2024-07-22,2024-07-22,0,2024-07,Monday,0,0,34631.23,34631.23,1,Discharged,Yes,1
+P1210,74,60+ (Senior),Male,Cardiology,Coronary Artery Disease,Medication,Dr. Gupta,2024-05-27,2024-05-30,0,2024-05,Monday,3,0,28582.05,9527.35,0,Recovered,No,0
+P1211,88,60+ (Senior),Female,Oncology,Lymphoma,Dialysis,Dr. Mehta,2024-03-05,2024-03-05,0,2024-03,Tuesday,0,0,7179.5,7179.5,0,Improved,No,0
+P1212,42,40-59 (Middle-aged),Male,Emergency,Trauma,Surgery,Dr. Das,2024-05-16,2024-05-18,0,2024-05,Thursday,2,0,21379.88,10689.94,0,Recovered,No,0
+P1213,78,60+ (Senior),Female,Emergency,Trauma,Observation,Dr. Singh,2025-01-01,,1,2025-01,Wednesday,243,1,12260.43,50.45,0,Referred,Yes,1
+P1214,40,40-59 (Middle-aged),Male,Pediatrics,Malnutrition,ICU Care,Dr. Joshi,2025-07-28,2025-07-29,0,2025-07,Monday,1,0,21782.22,21782.22,0,Recovered,No,0
+P1215,73,60+ (Senior),Female,Emergency,Trauma,Dialysis,Dr. Das,2025-05-18,2025-05-18,0,2025-05,Sunday,0,0,20450.72,20450.72,0,Recovered,No,0
+P1216,64,60+ (Senior),Female,General Medicine,Diabetes,ICU Care,Dr. Kapoor,2025-07-21,2025-07-27,0,2025-07,Monday,6,0,20303.38,3383.9,0,Improved,No,0
+P1217,31,20-39 (Adult),Female,Orthopedics,Fracture,Surgery,Dr. Mehta,2024-07-23,2024-07-24,0,2024-07,Tuesday,1,0,16232.74,16232.74,0,Recovered,No,0
+P1218,61,60+ (Senior),Female,Oncology,Breast Cancer,Surgery,Dr. Nair,2024-01-21,2024-01-26,0,2024-01,Sunday,5,0,25371.71,5074.34,0,Referred,Yes,1
+P1219,56,40-59 (Middle-aged),Male,Gynecology,Pregnancy Complication,Chemotherapy,Dr. Mehta,2024-11-06,2024-11-06,0,2024-11,Wednesday,0,0,19851.42,19851.42,0,Deceased,No,0
+P1220,48,40-59 (Middle-aged),Male,Cardiology,Coronary Artery Disease,Chemotherapy,Dr. Khan,2024-09-17,2024-09-21,0,2024-09,Tuesday,4,0,21117.24,5279.31,0,Recovered,No,0
+P1221,31,20-39 (Adult),Male,Gynecology,Pregnancy Complication,Surgery,Dr. Joshi,2025-03-25,2025-03-28,0,2025-03,Tuesday,3,0,26305.96,8768.65,0,Improved,Yes,1
+P1222,42,40-59 (Middle-aged),Male,Orthopedics,Spinal Injury,ICU Care,Dr. Sharma,2024-01-11,2024-01-12,0,2024-01,Thursday,1,0,11456.59,11456.59,0,Improved,No,0
+P1223,55,40-59 (Middle-aged),Male,Emergency,Poisoning,Chemotherapy,Dr. Nair,2025-03-24,2025-03-24,0,2025-03,Monday,0,0,500.0,500.0,0,Improved,No,0
+P1224,55,40-59 (Middle-aged),Female,Oncology,Lung Cancer,Surgery,Dr. Kapoor,2024-10-31,2024-11-04,0,2024-10,Thursday,4,0,30474.8,7618.7,0,Referred,No,0
+P1225,43,40-59 (Middle-aged),Female,Gynecology,Pregnancy Complication,Chemotherapy,Dr. Iyer,2024-04-02,2024-04-08,0,2024-04,Tuesday,6,0,21035.32,3505.89,0,Recovered,No,0
+P1226,61,60+ (Senior),Male,Orthopedics,Ligament Tear,Chemotherapy,Dr. Gupta,2025-01-18,2025-01-18,0,2025-01,Saturday,0,0,500.0,500.0,0,Discharged,No,0
+P1227,32,20-39 (Adult),Male,Oncology,Leukemia,Physiotherapy,Dr. Das,2024-01-03,2024-01-04,0,2024-01,Wednesday,1,0,14723.8,14723.8,0,Deceased,No,0
+P1228,30,20-39 (Adult),Female,Emergency,Cardiac Arrest,Surgery,Dr. Khan,2025-04-26,2025-05-01,0,2025-04,Saturday,5,0,21655.96,4331.19,0,Improved,No,0
+P1229,22,20-39 (Adult),Male,Oncology,Leukemia,Surgery,Dr. Reddy,2025-08-05,2025-08-09,0,2025-08,Tuesday,4,0,6921.51,1730.38,0,Referred,No,0
+P1230,32,20-39 (Adult),Male,Oncology,Breast Cancer,ICU Care,Dr. Sharma,2024-09-23,2024-09-24,0,2024-09,Monday,1,0,8135.56,8135.56,0,Recovered,No,0
+P1231,63,60+ (Senior),Female,Emergency,Poisoning,Observation,Dr. Reddy,2024-11-13,2024-11-19,0,2024-11,Wednesday,6,0,13411.59,2235.26,0,Recovered,No,0
+P1232,59,40-59 (Middle-aged),Male,General Medicine,Typhoid,Medication,Dr. Reddy,2025-03-12,2025-03-18,0,2025-03,Wednesday,6,0,28276.37,4712.73,0,Recovered,No,0
+P1233,52,40-59 (Middle-aged),Male,Neurology,Stroke,Chemotherapy,Dr. Gupta,2025-05-31,2025-06-03,0,2025-05,Saturday,3,0,22364.12,7454.71,0,Referred,No,0
+P1234,60,60+ (Senior),Other,Oncology,Lymphoma,Medication,Dr. Iyer,2025-07-03,2025-07-03,0,2025-07,Thursday,0,0,19899.75,19899.75,0,Recovered,No,0
+P1235,57,40-59 (Middle-aged),Male,Neurology,Epilepsy,Minor Procedure,Dr. Reddy,2025-05-22,2025-05-26,0,2025-05,Thursday,4,0,30431.47,7607.87,0,Improved,No,0
+P1236,28,20-39 (Adult),Female,Oncology,Breast Cancer,Observation,Dr. Reddy,2025-01-17,2025-01-22,0,2025-01,Friday,5,0,24269.32,4853.86,0,Improved,No,0
+P1237,45,40-59 (Middle-aged),Female,Orthopedics,Spinal Injury,Physiotherapy,Dr. Reddy,2024-04-22,2024-04-24,0,2024-04,Monday,2,0,23122.91,11561.46,0,Recovered,No,0
+P1238,53,40-59 (Middle-aged),Male,Cardiology,Hypertension,Chemotherapy,Dr. Verma,2024-06-30,2024-07-01,0,2024-06,Sunday,1,0,20318.71,20318.71,0,Referred,No,0
+P1239,45,40-59 (Middle-aged),Male,Neurology,Stroke,Observation,Dr. Gupta,2024-10-22,2024-10-28,0,2024-10,Tuesday,6,0,26665.12,4444.19,0,Improved,No,0
+P1240,48,40-59 (Middle-aged),Male,General Medicine,Anemia,Physiotherapy,Dr. Singh,2024-01-08,2024-01-08,0,2024-01,Monday,0,0,14148.65,14148.65,0,Referred,No,0
+P1241,50,40-59 (Middle-aged),Male,Emergency,Trauma,ICU Care,Dr. Reddy,2024-06-27,2024-06-27,0,2024-06,Thursday,0,0,21562.75,21562.75,0,Referred,No,0
+P1242,41,40-59 (Middle-aged),Male,General Medicine,Diabetes,Dialysis,Dr. Mehta,2025-05-08,2025-05-09,0,2025-05,Thursday,1,0,3811.05,3811.05,0,Recovered,No,0
+P1243,36,20-39 (Adult),Male,Gynecology,Fibroids,Surgery,Dr. Gupta,2024-04-19,2024-04-22,0,2024-04,Friday,3,0,27323.47,9107.82,0,Recovered,Yes,1
+P1244,42,40-59 (Middle-aged),Female,Orthopedics,Ligament Tear,Observation,Dr. Nair,2025-01-09,2025-01-13,0,2025-01,Thursday,4,0,22714.56,5678.64,0,Improved,No,0
+P1245,22,20-39 (Adult),Female,Cardiology,Arrhythmia,ICU Care,Dr. Nair,2024-04-15,2024-04-16,0,2024-04,Monday,1,0,12164.03,12164.03,0,Discharged,No,0
+P1246,59,40-59 (Middle-aged),Female,Pediatrics,Asthma,ICU Care,Dr. Khan,2024-03-22,2024-03-24,0,2024-03,Friday,2,0,33051.35,16525.68,1,Improved,No,0
+P1247,46,40-59 (Middle-aged),Male,Oncology,Breast Cancer,Physiotherapy,Dr. Gupta,2024-08-16,2024-08-18,0,2024-08,Friday,2,0,31219.86,15609.93,1,Deceased,No,0
+P1248,49,40-59 (Middle-aged),Female,Neurology,Parkinson's Disease,Surgery,Dr. Iyer,2024-08-24,2024-08-26,0,2024-08,Saturday,2,0,24029.68,12014.84,0,Recovered,No,0
+P1249,31,20-39 (Adult),Male,Oncology,Leukemia,Surgery,Dr. Sharma,2024-11-03,2024-11-07,0,2024-11,Sunday,4,0,14385.37,3596.34,0,Referred,No,0
+P1250,47,40-59 (Middle-aged),Female,Cardiology,Hypertension,Chemotherapy,Dr. Nair,2024-09-29,2024-09-30,0,2024-09,Sunday,1,0,20797.61,20797.61,0,Recovered,No,0
+P1251,37,20-39 (Adult),Male,Emergency,Trauma,Medication,Dr. Khan,2025-05-12,,1,2025-05,Monday,112,1,20463.91,182.71,0,Improved,Yes,1
+P1252,57,40-59 (Middle-aged),Male,Pediatrics,Asthma,Minor Procedure,Dr. Singh,2025-02-20,2025-02-27,0,2025-02,Thursday,7,0,29459.15,4208.45,0,Improved,No,0
+P1253,21,20-39 (Adult),Female,Orthopedics,Osteoarthritis,Dialysis,Dr. Reddy,2024-05-18,2024-05-21,0,2024-05,Saturday,3,0,23447.08,7815.69,0,Recovered,Yes,1
+P1254,55,40-59 (Middle-aged),Female,Cardiology,Arrhythmia,ICU Care,Dr. Reddy,2025-01-05,2025-01-06,0,2025-01,Sunday,1,0,17766.76,17766.76,0,Referred,No,0
+P1255,54,40-59 (Middle-aged),Male,Neurology,Parkinson's Disease,Minor Procedure,Dr. Das,2024-02-27,2024-02-29,0,2024-02,Tuesday,2,0,32982.53,16491.26,1,Recovered,No,0
+P1256,57,40-59 (Middle-aged),Male,Cardiology,Arrhythmia,Dialysis,Dr. Mehta,2025-04-04,2025-04-04,0,2025-04,Friday,0,0,13475.98,13475.98,0,Recovered,Yes,1
+P1257,46,40-59 (Middle-aged),Female,General Medicine,Typhoid,Observation,Dr. Mehta,2024-03-13,2024-03-18,0,2024-03,Wednesday,5,0,33168.05,6633.61,1,Recovered,No,0
+P1258,67,60+ (Senior),Male,Emergency,Poisoning,Medication,Dr. Khan,2024-05-19,2024-05-28,0,2024-05,Sunday,9,1,16949.65,1883.29,0,Referred,No,0
+P1259,53,40-59 (Middle-aged),Female,General Medicine,Diabetes,Observation,Dr. Nair,2024-05-22,2024-06-02,0,2024-05,Wednesday,11,1,23047.63,2095.24,0,Discharged,No,0
+P1260,11,0-12 (Child),Female,General Medicine,Anemia,ICU Care,Dr. Reddy,2024-07-10,,1,2024-07,Wednesday,418,1,18119.63,43.35,0,Discharged,No,0
+P1261,46,40-59 (Middle-aged),Male,Cardiology,Arrhythmia,Chemotherapy,Dr. Gupta,2025-05-28,2025-06-02,0,2025-05,Wednesday,5,0,19302.33,3860.47,0,Referred,Yes,1
+P1262,14,13-19 (Teen),Female,Orthopedics,Fracture,ICU Care,Dr. Sharma,2025-05-09,2025-05-09,0,2025-05,Friday,0,0,16007.87,16007.87,0,Discharged,No,0
+P1263,50,40-59 (Middle-aged),Female,General Medicine,Pneumonia,ICU Care,Dr. Gupta,2025-06-12,2025-06-15,0,2025-06,Thursday,3,0,16274.31,5424.77,0,Referred,No,0
+P1264,48,40-59 (Middle-aged),Male,Gynecology,Fibroids,Minor Procedure,Dr. Verma,2024-02-29,2024-02-29,0,2024-02,Thursday,0,0,18593.75,18593.75,0,Improved,No,0
+P1265,76,60+ (Senior),Female,Oncology,Leukemia,Surgery,Dr. Kapoor,2025-01-18,,1,2025-01,Saturday,226,1,16757.62,74.15,0,Improved,No,0
+P1266,49,40-59 (Middle-aged),Male,Neurology,Epilepsy,Minor Procedure,Dr. Kapoor,2024-03-05,2024-03-07,0,2024-03,Tuesday,2,0,30538.21,15269.1,0,Recovered,No,0
+P1267,45,40-59 (Middle-aged),Female,Gynecology,Pregnancy Complication,Physiotherapy,Dr. Nair,2024-07-12,2024-07-15,0,2024-07,Friday,3,0,5989.19,1996.4,0,Improved,No,0
+P1268,21,20-39 (Adult),Female,Orthopedics,Osteoarthritis,Observation,Dr. Khan,2024-07-15,2024-07-21,0,2024-07,Monday,6,0,7700.0,1283.33,0,Improved,No,0
+P1269,8,0-12 (Child),Male,Emergency,Cardiac Arrest,Observation,Dr. Sharma,2025-04-01,,1,2025-04,Tuesday,153,1,22277.7,145.61,0,Recovered,No,0
+P1270,74,60+ (Senior),Female,General Medicine,Pneumonia,Surgery,Dr. Sharma,2025-06-17,2025-06-17,0,2025-06,Tuesday,0,0,3253.31,3253.31,0,Recovered,Yes,1
+P1271,0,0-12 (Child),Male,Oncology,Leukemia,Medication,Dr. Joshi,2024-03-09,2024-03-10,0,2024-03,Saturday,1,0,26290.54,26290.54,0,Referred,Yes,1
+P1272,37,20-39 (Adult),Female,Neurology,Parkinson's Disease,Medication,Dr. Iyer,2024-02-17,2024-02-17,0,2024-02,Saturday,0,0,10941.83,10941.83,0,Recovered,No,0
+P1273,61,60+ (Senior),Female,General Medicine,Diabetes,ICU Care,Dr. Singh,2024-12-29,2024-12-30,0,2024-12,Sunday,1,0,7800.97,7800.97,0,Recovered,No,0
+P1274,35,20-39 (Adult),Male,Gynecology,Infection,Dialysis,Dr. Kapoor,2024-01-12,2024-01-14,0,2024-01,Friday,2,0,12864.1,6432.05,0,Recovered,No,0
+P1275,6,0-12 (Child),Female,Emergency,Trauma,Physiotherapy,Dr. Nair,2024-06-28,2024-06-30,0,2024-06,Friday,2,0,11996.15,5998.08,0,Recovered,No,0
+P1276,76,60+ (Senior),Female,Pediatrics,Asthma,Observation,Dr. Mehta,2024-08-11,2024-08-15,0,2024-08,Sunday,4,0,12924.0,3231.0,0,Recovered,No,0
+P1277,25,20-39 (Adult),Female,Emergency,Burn Injury,Observation,Dr. Verma,2025-03-16,,1,2025-03,Sunday,169,1,15882.07,93.98,0,Recovered,No,0
+P1278,62,60+ (Senior),Male,Pediatrics,Malnutrition,Surgery,Dr. Verma,2025-05-04,2025-05-10,0,2025-05,Sunday,6,0,36836.96,6139.49,1,Improved,No,0
+P1279,31,20-39 (Adult),Female,General Medicine,Pneumonia,Physiotherapy,Dr. Kapoor,2024-09-01,2024-09-03,0,2024-09,Sunday,2,0,14260.56,7130.28,0,Improved,No,0
+P1280,34,20-39 (Adult),Male,Emergency,Poisoning,Medication,Dr. Verma,2024-04-17,2024-04-17,0,2024-04,Wednesday,0,0,12828.35,12828.35,0,Recovered,No,0
+P1281,41,40-59 (Middle-aged),Female,Cardiology,Heart Failure,Medication,Dr. Khan,2025-01-15,2025-01-17,0,2025-01,Wednesday,2,0,20640.32,10320.16,0,Recovered,No,0
+P1282,68,60+ (Senior),Female,Gynecology,PCOS,Dialysis,Dr. Das,2024-11-17,2024-11-19,0,2024-11,Sunday,2,0,21225.62,10612.81,0,Referred,No,0
+P1283,43,40-59 (Middle-aged),Female,Emergency,Cardiac Arrest,Dialysis,Dr. Singh,2024-06-04,2024-06-04,0,2024-06,Tuesday,0,0,13418.26,13418.26,0,Discharged,No,0
+P1284,62,60+ (Senior),Female,Emergency,Cardiac Arrest,Chemotherapy,Dr. Khan,2024-12-21,2024-12-24,0,2024-12,Saturday,3,0,14621.89,4873.96,0,Recovered,No,0
+P1285,58,40-59 (Middle-aged),Male,General Medicine,Typhoid,Surgery,Dr. Reddy,2025-01-30,2025-01-31,0,2025-01,Thursday,1,0,31729.74,31729.74,1,Recovered,No,0
+P1286,26,20-39 (Adult),Male,Neurology,Epilepsy,Physiotherapy,Dr. Reddy,2024-02-12,2024-02-12,0,2024-02,Monday,0,0,25843.54,25843.54,0,Recovered,No,0
+P1287,36,20-39 (Adult),Male,General Medicine,Typhoid,Dialysis,Dr. Joshi,2025-05-22,2025-05-23,0,2025-05,Thursday,1,0,1700.0,1700.0,0,Discharged,No,0
+P1288,78,60+ (Senior),Male,Emergency,Poisoning,Physiotherapy,Dr. Kapoor,2025-03-12,2025-03-13,0,2025-03,Wednesday,1,0,8635.94,8635.94,0,Referred,No,0
+P1289,58,40-59 (Middle-aged),Male,Pediatrics,Malnutrition,Minor Procedure,Dr. Khan,2024-04-11,2024-04-11,0,2024-04,Thursday,0,0,23773.65,23773.65,0,Improved,No,0
+P1290,48,40-59 (Middle-aged),Male,Emergency,Burn Injury,Physiotherapy,Dr. Iyer,2024-03-17,2024-03-20,0,2024-03,Sunday,3,0,11367.45,3789.15,0,Recovered,No,0
+P1291,22,20-39 (Adult),Male,Orthopedics,Spinal Injury,Dialysis,Dr. Kapoor,2025-07-30,2025-08-14,0,2025-07,Wednesday,15,1,34085.06,2272.34,1,Discharged,Yes,1
+P1292,24,20-39 (Adult),Male,Gynecology,Infection,Dialysis,Dr. Mehta,2024-09-25,2024-09-30,0,2024-09,Wednesday,5,0,30840.0,6168.0,1,Recovered,No,0
+P1293,28,20-39 (Adult),Male,Emergency,Trauma,Observation,Dr. Singh,2025-06-21,2025-06-27,0,2025-06,Saturday,6,0,21693.01,3615.5,0,Recovered,No,0
+P1294,48,40-59 (Middle-aged),Male,Oncology,Lymphoma,Dialysis,Dr. Das,2024-09-02,2024-09-06,0,2024-09,Monday,4,0,23886.9,5971.72,0,Recovered,No,0
+P1295,29,20-39 (Adult),Male,Orthopedics,Spinal Injury,Minor Procedure,Dr. Mehta,2025-03-02,2025-03-06,0,2025-03,Sunday,4,0,17709.37,4427.34,0,Recovered,No,0
+P1296,54,40-59 (Middle-aged),Male,Emergency,Burn Injury,Surgery,Dr. Kapoor,2024-07-05,2024-07-06,0,2024-07,Friday,1,0,35092.89,35092.89,1,Recovered,No,0
+P1297,56,40-59 (Middle-aged),Male,Emergency,Burn Injury,Medication,Dr. Joshi,2024-09-09,,1,2024-09,Monday,357,1,8491.76,23.79,0,Referred,No,0
+P1298,33,20-39 (Adult),Male,Neurology,Stroke,Physiotherapy,Dr. Nair,2024-09-02,2024-09-02,0,2024-09,Monday,0,0,21754.27,21754.27,0,Recovered,No,0
+P1299,32,20-39 (Adult),Male,Cardiology,Heart Failure,ICU Care,Dr. Mehta,2025-01-12,2025-01-14,0,2025-01,Sunday,2,0,16042.54,8021.27,0,Recovered,No,0
+P1300,67,60+ (Senior),Male,Emergency,Cardiac Arrest,Surgery,Dr. Das,2024-08-11,2024-08-11,0,2024-08,Sunday,0,0,30482.56,30482.56,0,Recovered,No,0
+P1301,56,40-59 (Middle-aged),Female,Emergency,Burn Injury,Surgery,Dr. Khan,2024-12-04,2024-12-09,0,2024-12,Wednesday,5,0,9411.28,1882.26,0,Recovered,Yes,1
+P1302,48,40-59 (Middle-aged),Male,Gynecology,Fibroids,Minor Procedure,Dr. Sharma,2024-01-16,2024-01-19,0,2024-01,Tuesday,3,0,26788.25,8929.42,0,Recovered,No,0
+P1303,43,40-59 (Middle-aged),Female,General Medicine,Anemia,ICU Care,Dr. Reddy,2025-01-03,2025-01-03,0,2025-01,Friday,0,0,14352.97,14352.97,0,Recovered,No,0
+P1304,68,60+ (Senior),Female,General Medicine,Anemia,Dialysis,Dr. Mehta,2024-11-10,2024-11-10,0,2024-11,Sunday,0,0,26090.8,26090.8,0,Discharged,No,0
+P1305,19,13-19 (Teen),Female,Gynecology,Infection,ICU Care,Dr. Kapoor,2025-03-07,2025-03-07,0,2025-03,Friday,0,0,14701.5,14701.5,0,Recovered,No,0
+P1306,47,40-59 (Middle-aged),Female,Neurology,Stroke,Minor Procedure,Dr. Gupta,2024-02-04,2024-02-05,0,2024-02,Sunday,1,0,16564.72,16564.72,0,Referred,No,0
+P1307,51,40-59 (Middle-aged),Female,Pediatrics,Malnutrition,Chemotherapy,Dr. Nair,2024-10-15,2024-10-22,0,2024-10,Tuesday,7,0,25656.02,3665.15,0,Recovered,No,0
+P1308,55,40-59 (Middle-aged),Male,Neurology,Parkinson's Disease,ICU Care,Dr. Das,2025-07-11,2025-07-11,0,2025-07,Friday,0,0,28044.66,28044.66,0,Improved,No,0
+P1309,95,60+ (Senior),Male,Orthopedics,Ligament Tear,Surgery,Dr. Khan,2025-04-07,2025-04-07,0,2025-04,Monday,0,0,4134.31,4134.31,0,Recovered,No,0
+P1310,39,20-39 (Adult),Male,Cardiology,Arrhythmia,Medication,Dr. Joshi,2025-06-16,2025-06-21,0,2025-06,Monday,5,0,20888.63,4177.73,0,Improved,No,0
+P1311,27,20-39 (Adult),Female,General Medicine,Typhoid,Observation,Dr. Mehta,2024-03-15,2024-03-18,0,2024-03,Friday,3,0,18105.28,6035.09,0,Deceased,No,0
+P1312,76,60+ (Senior),Female,Cardiology,Heart Failure,ICU Care,Dr. Verma,2024-08-08,2024-08-14,0,2024-08,Thursday,6,0,18690.03,3115.0,0,Improved,No,0
+P1313,63,60+ (Senior),Female,Orthopedics,Osteoarthritis,Observation,Dr. Singh,2024-02-17,2024-02-17,0,2024-02,Saturday,0,0,20994.93,20994.93,0,Referred,No,0
+P1314,83,60+ (Senior),Female,Gynecology,Fibroids,Minor Procedure,Dr. Iyer,2024-03-09,2024-03-11,0,2024-03,Saturday,2,0,23432.61,11716.3,0,Recovered,No,0
+P1315,45,40-59 (Middle-aged),Male,Oncology,Leukemia,Minor Procedure,Dr. Kapoor,2025-04-29,2025-04-29,0,2025-04,Tuesday,0,0,24204.86,24204.86,0,Discharged,No,0
+P1316,36,20-39 (Adult),Male,Emergency,Trauma,ICU Care,Dr. Gupta,2024-07-24,2024-07-25,0,2024-07,Wednesday,1,0,8973.11,8973.11,0,Recovered,No,0
+P1317,14,13-19 (Teen),Female,Pediatrics,Bronchitis,ICU Care,Dr. Iyer,2024-11-20,2024-11-21,0,2024-11,Wednesday,1,0,11137.96,11137.96,0,Recovered,No,0
+P1318,39,20-39 (Adult),Male,Emergency,Poisoning,Chemotherapy,Dr. Nair,2025-04-11,2025-04-17,0,2025-04,Friday,6,0,25905.08,4317.51,0,Referred,No,0
+P1319,37,20-39 (Adult),Male,Gynecology,PCOS,Physiotherapy,Dr. Gupta,2024-08-02,2024-08-09,0,2024-08,Friday,7,0,22996.9,3285.27,0,Recovered,Yes,1
+P1320,37,20-39 (Adult),Female,General Medicine,Anemia,Dialysis,Dr. Khan,2024-08-09,2024-08-20,0,2024-08,Friday,11,1,33736.96,3067.0,1,Improved,No,0
+P1321,37,20-39 (Adult),Female,Emergency,Burn Injury,Medication,Dr. Das,2024-01-01,2024-01-03,0,2024-01,Monday,2,0,25799.95,12899.98,0,Improved,No,0
+P1322,29,20-39 (Adult),Female,Gynecology,Fibroids,Surgery,Dr. Verma,2025-01-06,2025-01-16,0,2025-01,Monday,10,1,12500.0,1250.0,0,Recovered,Yes,1
+P1323,26,20-39 (Adult),Male,Neurology,Stroke,Dialysis,Dr. Khan,2025-07-15,2025-07-18,0,2025-07,Tuesday,3,0,11904.63,3968.21,0,Discharged,No,0
+P1324,65,60+ (Senior),Female,Pediatrics,Asthma,Medication,Dr. Reddy,2024-12-14,2024-12-16,0,2024-12,Saturday,2,0,16134.77,8067.38,0,Improved,No,0
+P1325,54,40-59 (Middle-aged),Male,Oncology,Breast Cancer,Surgery,Dr. Gupta,2024-01-22,2024-01-22,0,2024-01,Monday,0,0,23558.17,23558.17,0,Deceased,No,0
+P1326,16,13-19 (Teen),Female,Gynecology,Infection,Dialysis,Dr. Das,2024-06-13,,1,2024-06,Thursday,445,1,11730.91,26.36,0,Referred,No,0
+P1327,43,40-59 (Middle-aged),Female,Cardiology,Hypertension,Dialysis,Dr. Verma,2024-08-03,2024-08-04,0,2024-08,Saturday,1,0,15794.33,15794.33,0,Recovered,Yes,1
+P1328,62,60+ (Senior),Female,Oncology,Lymphoma,Surgery,Dr. Joshi,2024-01-18,2024-01-20,0,2024-01,Thursday,2,0,26321.33,13160.66,0,Referred,No,0
+P1329,46,40-59 (Middle-aged),Male,Emergency,Cardiac Arrest,Observation,Dr. Joshi,2025-08-04,2025-08-05,0,2025-08,Monday,1,0,16340.91,16340.91,0,Referred,No,0
+P1330,47,40-59 (Middle-aged),Male,Gynecology,Fibroids,Chemotherapy,Dr. Gupta,2024-03-05,2024-03-17,0,2024-03,Tuesday,12,1,20468.76,1705.73,0,Referred,No,0
+P1331,67,60+ (Senior),Female,Orthopedics,Osteoarthritis,Surgery,Dr. Iyer,2025-06-26,2025-06-27,0,2025-06,Thursday,1,0,6606.9,6606.9,0,Recovered,No,0
+P1332,56,40-59 (Middle-aged),Female,General Medicine,Diabetes,Surgery,Dr. Das,2024-11-16,2024-11-28,0,2024-11,Saturday,12,1,18243.03,1520.25,0,Referred,No,0
+P1333,17,13-19 (Teen),Male,Oncology,Leukemia,Chemotherapy,Dr. Kapoor,2024-04-17,2024-04-18,0,2024-04,Wednesday,1,0,3397.83,3397.83,0,Referred,No,0
+P1334,32,20-39 (Adult),Female,General Medicine,Pneumonia,Medication,Dr. Khan,2025-05-15,2025-05-17,0,2025-05,Thursday,2,0,22715.1,11357.55,0,Recovered,No,0
+P1335,92,60+ (Senior),Male,Oncology,Lung Cancer,Medication,Dr. Mehta,2025-07-20,2025-07-27,0,2025-07,Sunday,7,0,24689.33,3527.05,0,Referred,No,0
+P1336,20,20-39 (Adult),Male,Emergency,Poisoning,Dialysis,Dr. Kapoor,2024-02-12,2024-02-12,0,2024-02,Monday,0,0,6136.14,6136.14,0,Recovered,No,0
+P1337,77,60+ (Senior),Male,Orthopedics,Ligament Tear,Surgery,Dr. Nair,2024-02-25,2024-02-28,0,2024-02,Sunday,3,0,19892.52,6630.84,0,Recovered,No,0
+P1338,30,20-39 (Adult),Female,Gynecology,Fibroids,Medication,Dr. Verma,2024-03-14,2024-03-19,0,2024-03,Thursday,5,0,19101.75,3820.35,0,Recovered,No,0
+P1339,51,40-59 (Middle-aged),Female,Pediatrics,Viral Fever,Chemotherapy,Dr. Verma,2024-09-29,2024-09-29,0,2024-09,Sunday,0,0,28228.94,28228.94,0,Discharged,Yes,1
+P1340,32,20-39 (Adult),Female,Pediatrics,Asthma,Surgery,Dr. Mehta,2025-02-07,2025-02-10,0,2025-02,Friday,3,0,19482.95,6494.32,0,Recovered,No,0
+P1341,47,40-59 (Middle-aged),Female,Gynecology,Pregnancy Complication,Physiotherapy,Dr. Singh,2024-05-10,2024-05-11,0,2024-05,Friday,1,0,22996.9,22996.9,0,Discharged,No,0
+P1342,33,20-39 (Adult),Female,General Medicine,Anemia,Minor Procedure,Dr. Khan,2025-02-11,2025-02-18,0,2025-02,Tuesday,7,0,22359.52,3194.22,0,Referred,No,0
+P1343,43,40-59 (Middle-aged),Female,Orthopedics,Osteoarthritis,Medication,Dr. Kapoor,2024-07-17,2024-07-19,0,2024-07,Wednesday,2,0,14981.63,7490.82,0,Improved,No,0
+P1344,32,20-39 (Adult),Male,General Medicine,Typhoid,Surgery,Dr. Khan,2024-10-08,,1,2024-10,Tuesday,328,1,16597.52,50.6,0,Discharged,No,0
+P1345,7,0-12 (Child),Male,Gynecology,PCOS,Physiotherapy,Dr. Gupta,2025-05-26,2025-06-09,0,2025-05,Monday,14,1,38713.95,2765.28,1,Recovered,No,0
+P1346,46,40-59 (Middle-aged),Male,Gynecology,Fibroids,Chemotherapy,Dr. Mehta,2024-03-24,2024-04-01,0,2024-03,Sunday,8,1,23445.7,2930.71,0,Recovered,No,0
+P1347,53,40-59 (Middle-aged),Male,Oncology,Lymphoma,ICU Care,Dr. Verma,2024-05-28,2024-06-04,0,2024-05,Tuesday,7,0,24965.39,3566.48,0,Referred,No,0
+P1348,65,60+ (Senior),Female,General Medicine,Pneumonia,Dialysis,Dr. Singh,2025-05-30,2025-05-30,0,2025-05,Friday,0,0,23094.78,23094.78,0,Improved,Yes,1
+P1349,49,40-59 (Middle-aged),Female,Pediatrics,Viral Fever,Dialysis,Dr. Gupta,2024-01-02,2024-01-05,0,2024-01,Tuesday,3,0,4100.0,1366.67,0,Referred,No,0
+P1350,3,0-12 (Child),Male,General Medicine,Pneumonia,Surgery,Dr. Gupta,2024-01-20,2024-01-30,0,2024-01,Saturday,10,1,27227.66,2722.77,0,Referred,No,0
+P1351,38,20-39 (Adult),Female,Orthopedics,Spinal Injury,Surgery,Dr. Das,2024-09-04,2024-09-04,0,2024-09,Wednesday,0,0,875.34,875.34,0,Deceased,No,0
+P1352,43,40-59 (Middle-aged),Male,Orthopedics,Osteoarthritis,Surgery,Dr. Gupta,2024-01-25,2024-01-25,0,2024-01,Thursday,0,0,10367.01,10367.01,0,Recovered,No,0
+P1353,76,60+ (Senior),Female,General Medicine,Anemia,Dialysis,Dr. Sharma,2024-11-04,2024-11-04,0,2024-11,Monday,0,0,21417.03,21417.03,0,Recovered,Yes,1
+P1354,12,0-12 (Child),Female,Orthopedics,Fracture,Physiotherapy,Dr. Kapoor,2024-04-21,2024-04-24,0,2024-04,Sunday,3,0,20997.18,6999.06,0,Recovered,No,0
+P1355,39,20-39 (Adult),Female,Orthopedics,Ligament Tear,Observation,Dr. Mehta,2024-10-08,2024-10-15,0,2024-10,Tuesday,7,0,22672.57,3238.94,0,Recovered,No,0
+P1356,63,60+ (Senior),Male,Emergency,Burn Injury,ICU Care,Dr. Reddy,2024-02-09,2024-02-11,0,2024-02,Friday,2,0,5683.18,2841.59,0,Recovered,No,0
+P1357,33,20-39 (Adult),Male,Gynecology,Pregnancy Complication,Chemotherapy,Dr. Gupta,2024-05-23,,1,2024-05,Thursday,466,1,24154.69,51.83,0,Improved,No,0
+P1358,48,40-59 (Middle-aged),Female,Orthopedics,Osteoarthritis,Minor Procedure,Dr. Reddy,2024-08-13,2024-08-18,0,2024-08,Tuesday,5,0,24339.16,4867.83,0,Recovered,No,0
+P1359,25,20-39 (Adult),Female,General Medicine,Pneumonia,Observation,Dr. Reddy,2024-08-08,2024-08-09,0,2024-08,Thursday,1,0,7485.2,7485.2,0,Deceased,No,0
+P1360,57,40-59 (Middle-aged),Male,Neurology,Epilepsy,Observation,Dr. Reddy,2024-03-03,2024-03-07,0,2024-03,Sunday,4,0,7283.34,1820.84,0,Recovered,No,0
+P1361,64,60+ (Senior),Female,Cardiology,Heart Failure,Medication,Dr. Khan,2024-09-07,2024-09-07,0,2024-09,Saturday,0,0,16660.83,16660.83,0,Recovered,No,0
+P1362,43,40-59 (Middle-aged),Female,Emergency,Poisoning,ICU Care,Dr. Das,2024-08-26,2024-08-27,0,2024-08,Monday,1,0,18903.66,18903.66,0,Improved,No,0
+P1363,25,20-39 (Adult),Female,Pediatrics,Malnutrition,Observation,Dr. Nair,2024-08-01,,1,2024-08,Thursday,396,1,18369.16,46.39,0,Improved,No,0
+P1364,42,40-59 (Middle-aged),Female,Orthopedics,Fracture,Chemotherapy,Dr. Khan,2024-11-28,2024-12-02,0,2024-11,Thursday,4,0,23069.82,5767.46,0,Deceased,Yes,1
+P1365,43,40-59 (Middle-aged),Other,Gynecology,PCOS,ICU Care,Dr. Reddy,2024-10-23,2024-10-23,0,2024-10,Wednesday,0,0,22805.43,22805.43,0,Recovered,Yes,1
+P1366,18,13-19 (Teen),Female,Orthopedics,Fracture,Chemotherapy,Dr. Das,2025-07-27,,1,2025-07,Sunday,36,1,32875.11,913.2,1,Improved,No,0
+P1367,58,40-59 (Middle-aged),Female,General Medicine,Diabetes,Minor Procedure,Dr. Reddy,2024-03-11,2024-03-12,0,2024-03,Monday,1,0,17660.23,17660.23,0,Recovered,No,0
+P1368,37,20-39 (Adult),Female,Gynecology,Pregnancy Complication,Observation,Dr. Verma,2024-07-11,2024-07-14,0,2024-07,Thursday,3,0,28082.96,9360.99,0,Discharged,No,0
+P1369,38,20-39 (Adult),Male,Neurology,Migraine,Chemotherapy,Dr. Gupta,2025-05-11,2025-05-20,0,2025-05,Sunday,9,1,25998.11,2888.68,0,Improved,No,0
+P1370,43,40-59 (Middle-aged),Male,Oncology,Lymphoma,Dialysis,Dr. Singh,2024-07-22,2024-07-29,0,2024-07,Monday,7,0,22219.84,3174.26,0,Recovered,No,0
+P1371,74,60+ (Senior),Male,Gynecology,Infection,Medication,Dr. Joshi,2024-09-21,2024-09-27,0,2024-09,Saturday,6,0,21574.15,3595.69,0,Recovered,No,0
+P1372,49,40-59 (Middle-aged),Female,Pediatrics,Asthma,Surgery,Dr. Nair,2024-05-25,2024-06-01,0,2024-05,Saturday,7,0,19742.72,2820.39,0,Recovered,No,0
+P1373,67,60+ (Senior),Female,Cardiology,Arrhythmia,Surgery,Dr. Das,2025-05-08,2025-05-08,0,2025-05,Thursday,0,0,32486.24,32486.24,1,Recovered,Yes,1
+P1374,13,13-19 (Teen),Female,Oncology,Lung Cancer,Observation,Dr. Nair,2024-11-06,2024-11-06,0,2024-11,Wednesday,0,0,5231.38,5231.38,0,Recovered,No,0
+P1375,43,40-59 (Middle-aged),Female,Orthopedics,Fracture,ICU Care,Dr. Gupta,2024-07-14,,1,2024-07,Sunday,414,1,2900.0,7.0,0,Improved,No,0
+P1376,44,40-59 (Middle-aged),Male,General Medicine,Typhoid,Observation,Dr. Gupta,2024-03-14,2024-03-14,0,2024-03,Thursday,0,0,8857.37,8857.37,0,Referred,Yes,1
+P1377,32,20-39 (Adult),Male,Oncology,Leukemia,Observation,Dr. Das,2024-10-03,2024-10-04,0,2024-10,Thursday,1,0,22055.64,22055.64,0,Recovered,No,0
+P1378,69,60+ (Senior),Male,Cardiology,Hypertension,Minor Procedure,Dr. Reddy,2025-08-11,2025-08-13,0,2025-08,Monday,2,0,8786.57,4393.28,0,Discharged,No,0
+P1379,0,0-12 (Child),Female,Oncology,Breast Cancer,Dialysis,Dr. Nair,2024-09-24,2024-09-27,0,2024-09,Tuesday,3,0,11205.63,3735.21,0,Improved,No,0
+P1380,5,0-12 (Child),Female,Neurology,Parkinson's Disease,ICU Care,Dr. Nair,2025-06-26,2025-06-27,0,2025-06,Thursday,1,0,15537.11,15537.11,0,Deceased,No,0
+P1381,50,40-59 (Middle-aged),Male,Neurology,Epilepsy,Surgery,Dr. Reddy,2024-03-10,2024-03-11,0,2024-03,Sunday,1,0,22566.85,22566.85,0,Improved,Yes,1
+P1382,35,20-39 (Adult),Male,General Medicine,Pneumonia,Surgery,Dr. Mehta,2025-04-23,2025-04-24,0,2025-04,Wednesday,1,0,3201.75,3201.75,0,Discharged,No,0
+P1383,32,20-39 (Adult),Male,Emergency,Trauma,Surgery,Dr. Iyer,2024-07-07,2024-07-07,0,2024-07,Sunday,0,0,11765.1,11765.1,0,Recovered,No,0
+P1384,78,60+ (Senior),Male,Neurology,Stroke,Surgery,Dr. Das,2024-01-03,2024-01-09,0,2024-01,Wednesday,6,0,31044.9,5174.15,1,Improved,No,0
+P1385,34,20-39 (Adult),Female,Emergency,Burn Injury,Surgery,Dr. Verma,2024-10-17,2024-10-21,0,2024-10,Thursday,4,0,19226.82,4806.7,0,Discharged,No,0
+P1386,57,40-59 (Middle-aged),Female,Pediatrics,Bronchitis,ICU Care,Dr. Kapoor,2025-05-16,2025-05-26,0,2025-05,Friday,10,1,24999.53,2499.95,0,Recovered,No,0
+P1387,44,40-59 (Middle-aged),Female,Gynecology,Pregnancy Complication,Medication,Dr. Das,2025-02-24,2025-02-24,0,2025-02,Monday,0,0,17966.46,17966.46,0,Recovered,No,0
+P1388,56,40-59 (Middle-aged),Female,General Medicine,Diabetes,ICU Care,Dr. Joshi,2024-07-18,,1,2024-07,Thursday,410,1,31241.84,76.2,1,Referred,No,0
+P1389,67,60+ (Senior),Male,Oncology,Lung Cancer,Medication,Dr. Mehta,2025-07-02,,1,2025-07,Wednesday,61,1,17372.62,284.8,0,Recovered,Yes,1
+P1390,58,40-59 (Middle-aged),Male,Neurology,Migraine,Physiotherapy,Dr. Sharma,2024-08-07,2024-08-12,0,2024-08,Wednesday,5,0,23557.87,4711.57,0,Improved,No,0
+P1391,70,60+ (Senior),Female,Oncology,Leukemia,Minor Procedure,Dr. Khan,2024-01-06,2024-01-09,0,2024-01,Saturday,3,0,22953.76,7651.25,0,Recovered,No,0
+P1392,41,40-59 (Middle-aged),Female,Pediatrics,Viral Fever,Surgery,Dr. Iyer,2025-04-22,2025-04-22,0,2025-04,Tuesday,0,0,20522.13,20522.13,0,Recovered,No,0
+P1393,54,40-59 (Middle-aged),Female,Neurology,Migraine,Surgery,Dr. Das,2024-08-30,2024-08-31,0,2024-08,Friday,1,0,9136.28,9136.28,0,Recovered,No,0
+P1394,56,40-59 (Middle-aged),Female,Emergency,Burn Injury,Observation,Dr. Verma,2024-11-10,2024-11-12,0,2024-11,Sunday,2,0,14580.61,7290.3,0,Recovered,No,0
+P1395,41,40-59 (Middle-aged),Male,Pediatrics,Bronchitis,Chemotherapy,Dr. Khan,2025-06-30,2025-07-01,0,2025-06,Monday,1,0,8897.51,8897.51,0,Discharged,No,0
+P1396,39,20-39 (Adult),Male,Orthopedics,Spinal Injury,Minor Procedure,Dr. Das,2025-06-17,2025-06-18,0,2025-06,Tuesday,1,0,6291.49,6291.49,0,Recovered,No,0
+P1397,47,40-59 (Middle-aged),Female,Neurology,Parkinson's Disease,Medication,Dr. Joshi,2025-05-28,2025-05-28,0,2025-05,Wednesday,0,0,15695.76,15695.76,0,Discharged,No,0
+P1398,42,40-59 (Middle-aged),Female,Oncology,Lung Cancer,Chemotherapy,Dr. Khan,2025-03-08,2025-03-09,0,2025-03,Saturday,1,0,14298.12,14298.12,0,Recovered,No,0
+P1399,46,40-59 (Middle-aged),Female,Gynecology,Fibroids,Medication,Dr. Gupta,2024-09-26,,1,2024-09,Thursday,340,1,34515.25,101.52,1,Recovered,No,0
+P1400,37,20-39 (Adult),Other,Pediatrics,Viral Fever,Observation,Dr. Iyer,2025-06-03,2025-06-05,0,2025-06,Tuesday,2,0,19956.74,9978.37,0,Recovered,Yes,1
+P1401,21,20-39 (Adult),Female,Orthopedics,Osteoarthritis,Minor Procedure,Dr. Kapoor,2025-05-29,2025-06-01,0,2025-05,Thursday,3,0,16212.75,5404.25,0,Recovered,No,0
+P1402,29,20-39 (Adult),Female,Oncology,Lung Cancer,Chemotherapy,Dr. Iyer,2024-04-15,2024-04-19,0,2024-04,Monday,4,0,24178.42,6044.6,0,Referred,No,0
+P1403,21,20-39 (Adult),Male,Neurology,Parkinson's Disease,Surgery,Dr. Das,2025-04-28,2025-05-01,0,2025-04,Monday,3,0,33252.98,11084.33,1,Recovered,No,0
+P1404,63,60+ (Senior),Male,Cardiology,Arrhythmia,Physiotherapy,Dr. Iyer,2024-11-24,2024-11-24,0,2024-11,Sunday,0,0,24943.31,24943.31,0,Recovered,No,0
+P1405,58,40-59 (Middle-aged),Male,Cardiology,Hypertension,Surgery,Dr. Reddy,2024-08-16,2024-08-21,0,2024-08,Friday,5,0,16418.55,3283.71,0,Deceased,No,0
+P1406,15,13-19 (Teen),Female,Emergency,Trauma,Dialysis,Dr. Verma,2024-01-18,2024-01-18,0,2024-01,Thursday,0,0,25518.52,25518.52,0,Referred,No,0
+P1407,40,40-59 (Middle-aged),Female,Gynecology,Infection,ICU Care,Dr. Singh,2025-03-21,2025-03-22,0,2025-03,Friday,1,0,21212.91,21212.91,0,Improved,No,0
+P1408,45,40-59 (Middle-aged),Female,Oncology,Leukemia,Physiotherapy,Dr. Gupta,2024-09-07,2024-09-07,0,2024-09,Saturday,0,0,14161.26,14161.26,0,Improved,No,0
+P1409,19,13-19 (Teen),Female,Orthopedics,Ligament Tear,Chemotherapy,Dr. Mehta,2024-11-24,2024-11-24,0,2024-11,Sunday,0,0,20852.81,20852.81,0,Recovered,No,0
+P1410,53,40-59 (Middle-aged),Male,Neurology,Epilepsy,Medication,Dr. Iyer,2024-12-21,2025-01-12,0,2024-12,Saturday,22,1,44508.59,2023.12,1,Recovered,No,0
+P1411,55,40-59 (Middle-aged),Female,Neurology,Parkinson's Disease,Medication,Dr. Sharma,2025-06-24,,1,2025-06,Tuesday,69,1,25180.56,364.94,0,Discharged,No,0
+P1412,69,60+ (Senior),Male,Gynecology,Infection,ICU Care,Dr. Reddy,2024-12-21,2024-12-21,0,2024-12,Saturday,0,0,23818.31,23818.31,0,Discharged,Yes,1
+P1413,45,40-59 (Middle-aged),Female,Cardiology,Coronary Artery Disease,Chemotherapy,Dr. Khan,2025-02-26,2025-03-02,0,2025-02,Wednesday,4,0,17611.99,4403.0,0,Recovered,No,0
+P1414,53,40-59 (Middle-aged),Female,Orthopedics,Fracture,Observation,Dr. Reddy,2024-01-26,2024-01-28,0,2024-01,Friday,2,0,9704.92,4852.46,0,Recovered,Yes,1
+P1415,77,60+ (Senior),Female,General Medicine,Pneumonia,Chemotherapy,Dr. Joshi,2025-04-12,2025-04-14,0,2025-04,Saturday,2,0,15119.25,7559.62,0,Recovered,Yes,1
+P1416,34,20-39 (Adult),Male,Gynecology,Infection,Dialysis,Dr. Mehta,2024-06-20,2024-06-20,0,2024-06,Thursday,0,0,17359.77,17359.77,0,Referred,No,0
+P1417,21,20-39 (Adult),Female,Pediatrics,Asthma,Medication,Dr. Nair,2025-03-28,2025-03-28,0,2025-03,Friday,0,0,12977.89,12977.89,0,Discharged,No,0
+P1418,33,20-39 (Adult),Female,Pediatrics,Asthma,Physiotherapy,Dr. Das,2024-12-24,2024-12-25,0,2024-12,Tuesday,1,0,24801.44,24801.44,0,Improved,No,0
+P1419,49,40-59 (Middle-aged),Male,Cardiology,Heart Failure,Minor Procedure,Dr. Singh,2024-07-20,2024-07-25,0,2024-07,Saturday,5,0,18515.14,3703.03,0,Recovered,No,0
+P1420,76,60+ (Senior),Female,Neurology,Parkinson's Disease,Medication,Dr. Nair,2024-10-14,2024-10-15,0,2024-10,Monday,1,0,14139.59,14139.59,0,Recovered,No,0
+P1421,25,20-39 (Adult),Male,Emergency,Trauma,Dialysis,Dr. Singh,2024-01-26,2024-02-01,0,2024-01,Friday,6,0,26685.74,4447.62,0,Recovered,No,0
+P1422,44,40-59 (Middle-aged),Male,Emergency,Poisoning,Observation,Dr. Iyer,2024-01-25,2024-01-26,0,2024-01,Thursday,1,0,23117.1,23117.1,0,Deceased,No,0
+P1423,79,60+ (Senior),Female,Emergency,Cardiac Arrest,Observation,Dr. Khan,2025-08-21,2025-08-21,0,2025-08,Thursday,0,0,22370.54,22370.54,0,Recovered,No,0
+P1424,34,20-39 (Adult),Male,Neurology,Stroke,Physiotherapy,Dr. Kapoor,2025-05-18,2025-06-02,0,2025-05,Sunday,15,1,35726.94,2381.8,1,Recovered,Yes,1
+P1425,43,40-59 (Middle-aged),Male,Pediatrics,Malnutrition,Minor Procedure,Dr. Mehta,2024-10-21,2024-10-21,0,2024-10,Monday,0,0,31798.07,31798.07,1,Improved,No,0
+P1426,24,20-39 (Adult),Male,Orthopedics,Fracture,ICU Care,Dr. Nair,2024-08-30,2024-08-31,0,2024-08,Friday,1,0,12980.23,12980.23,0,Improved,Yes,1
+P1427,31,20-39 (Adult),Male,General Medicine,Anemia,ICU Care,Dr. Das,2024-06-06,2024-06-12,0,2024-06,Thursday,6,0,29942.61,4990.44,0,Recovered,No,0
+P1428,29,20-39 (Adult),Female,Pediatrics,Viral Fever,Surgery,Dr. Verma,2024-12-28,2024-12-28,0,2024-12,Saturday,0,0,27876.17,27876.17,0,Improved,No,0
+P1429,39,20-39 (Adult),Female,Oncology,Lymphoma,Minor Procedure,Dr. Kapoor,2025-04-19,2025-04-29,0,2025-04,Saturday,10,1,22926.66,2292.67,0,Recovered,Yes,1
+P1430,34,20-39 (Adult),Female,Oncology,Lung Cancer,Observation,Dr. Iyer,2025-04-30,2025-05-17,0,2025-04,Wednesday,17,1,46002.21,2706.01,1,Improved,No,0
+P1431,78,60+ (Senior),Female,Emergency,Burn Injury,Observation,Dr. Mehta,2025-03-30,2025-03-30,0,2025-03,Sunday,0,0,17441.95,17441.95,0,Recovered,No,0
+P1432,43,40-59 (Middle-aged),Male,Gynecology,PCOS,Dialysis,Dr. Das,2024-07-09,2024-07-10,0,2024-07,Tuesday,1,0,24409.14,24409.14,0,Discharged,No,0
+P1433,89,60+ (Senior),Male,Orthopedics,Fracture,Minor Procedure,Dr. Iyer,2025-01-01,2025-01-01,0,2025-01,Wednesday,0,0,24594.69,24594.69,0,Recovered,No,0
+P1434,66,60+ (Senior),Female,General Medicine,Anemia,Dialysis,Dr. Nair,2025-07-22,2025-07-22,0,2025-07,Tuesday,0,0,8155.85,8155.85,0,Recovered,Yes,1
+P1435,49,40-59 (Middle-aged),Male,Gynecology,Infection,Medication,Dr. Khan,2024-08-22,2024-08-25,0,2024-08,Thursday,3,0,8948.77,2982.92,0,Recovered,No,0
+P1436,40,40-59 (Middle-aged),Female,Cardiology,Hypertension,Surgery,Dr. Mehta,2024-07-23,2024-07-26,0,2024-07,Tuesday,3,0,19154.96,6384.99,0,Recovered,No,0
+P1437,15,13-19 (Teen),Male,Cardiology,Hypertension,Chemotherapy,Dr. Kapoor,2024-06-25,2024-07-10,0,2024-06,Tuesday,15,1,27306.72,1820.45,0,Improved,No,0
+P1438,78,60+ (Senior),Other,Neurology,Stroke,ICU Care,Dr. Joshi,2024-03-20,2024-03-28,0,2024-03,Wednesday,8,1,18759.5,2344.94,0,Recovered,No,0
+P1439,43,40-59 (Middle-aged),Male,Orthopedics,Fracture,ICU Care,Dr. Singh,2024-11-28,2024-12-02,0,2024-11,Thursday,4,0,13919.07,3479.77,0,Deceased,No,0
+P1440,49,40-59 (Middle-aged),Male,Cardiology,Arrhythmia,Physiotherapy,Dr. Nair,2024-09-26,2024-09-26,0,2024-09,Thursday,0,0,22211.97,22211.97,0,Improved,Yes,1
+P1441,3,0-12 (Child),Female,Cardiology,Heart Failure,Observation,Dr. Sharma,2024-10-15,2024-10-19,0,2024-10,Tuesday,4,0,19623.72,4905.93,0,Improved,Yes,1
+P1442,19,13-19 (Teen),Male,General Medicine,Diabetes,Surgery,Dr. Kapoor,2025-03-19,2025-03-26,0,2025-03,Wednesday,7,0,19888.53,2841.22,0,Recovered,No,0
+P1443,71,60+ (Senior),Male,General Medicine,Diabetes,Chemotherapy,Dr. Kapoor,2024-11-13,2024-11-18,0,2024-11,Wednesday,5,0,16867.15,3373.43,0,Improved,No,0
+P1444,64,60+ (Senior),Female,Orthopedics,Ligament Tear,ICU Care,Dr. Joshi,2024-08-08,2024-08-11,0,2024-08,Thursday,3,0,37197.39,12399.13,1,Recovered,No,0
+P1445,62,60+ (Senior),Male,Emergency,Poisoning,Physiotherapy,Dr. Das,2024-07-30,2024-07-31,0,2024-07,Tuesday,1,0,7225.99,7225.99,0,Referred,No,0
+P1446,70,60+ (Senior),Female,Neurology,Epilepsy,Chemotherapy,Dr. Iyer,2025-01-13,2025-01-16,0,2025-01,Monday,3,0,24517.01,8172.34,0,Discharged,Yes,1
+P1447,39,20-39 (Adult),Male,Gynecology,PCOS,ICU Care,Dr. Mehta,2024-10-21,2024-10-21,0,2024-10,Monday,0,0,13867.26,13867.26,0,Improved,No,0
+P1448,19,13-19 (Teen),Male,Emergency,Trauma,Medication,Dr. Kapoor,2024-01-11,2024-01-11,0,2024-01,Thursday,0,0,22588.07,22588.07,0,Recovered,No,0
+P1449,46,40-59 (Middle-aged),Male,General Medicine,Diabetes,Physiotherapy,Dr. Nair,2025-06-26,2025-07-01,0,2025-06,Thursday,5,0,15727.69,3145.54,0,Deceased,No,0
+P1450,30,20-39 (Adult),Female,General Medicine,Pneumonia,Dialysis,Dr. Nair,2025-07-26,2025-07-26,0,2025-07,Saturday,0,0,14995.82,14995.82,0,Improved,No,0
+P1451,50,40-59 (Middle-aged),Male,General Medicine,Typhoid,ICU Care,Dr. Khan,2024-01-10,2024-01-12,0,2024-01,Wednesday,2,0,2900.0,1450.0,0,Recovered,No,0
+P1452,54,40-59 (Middle-aged),Female,Cardiology,Coronary Artery Disease,Medication,Dr. Singh,2025-05-17,2025-05-21,0,2025-05,Saturday,4,0,15979.81,3994.95,0,Recovered,No,0
+P1453,45,40-59 (Middle-aged),Female,Gynecology,Infection,Medication,Dr. Das,2024-12-05,2024-12-06,0,2024-12,Thursday,1,0,22622.25,22622.25,0,Recovered,No,0
+P1454,37,20-39 (Adult),Female,Cardiology,Heart Failure,Minor Procedure,Dr. Sharma,2024-05-31,2024-06-04,0,2024-05,Friday,4,0,38849.15,9712.29,1,Discharged,No,0
+P1455,32,20-39 (Adult),Female,Cardiology,Hypertension,Medication,Dr. Singh,2024-07-20,2024-07-21,0,2024-07,Saturday,1,0,20888.63,20888.63,0,Recovered,No,0
+P1456,59,40-59 (Middle-aged),Male,Gynecology,Infection,ICU Care,Dr. Das,2024-09-09,2024-09-13,0,2024-09,Monday,4,0,25664.48,6416.12,0,Improved,No,0
+P1457,48,40-59 (Middle-aged),Male,Cardiology,Coronary Artery Disease,Physiotherapy,Dr. Singh,2024-07-02,2024-07-03,0,2024-07,Tuesday,1,0,22902.64,22902.64,0,Recovered,No,0
+P1458,25,20-39 (Adult),Male,Orthopedics,Osteoarthritis,Physiotherapy,Dr. Sharma,2024-02-26,2024-03-04,0,2024-02,Monday,7,0,19091.41,2727.34,0,Recovered,No,0
+P1459,70,60+ (Senior),Female,Pediatrics,Viral Fever,ICU Care,Dr. Singh,2025-04-15,2025-04-16,0,2025-04,Tuesday,1,0,12464.46,12464.46,0,Deceased,Yes,1
+P1460,36,20-39 (Adult),Male,General Medicine,Typhoid,Observation,Dr. Joshi,2024-11-16,2024-11-17,0,2024-11,Saturday,1,0,22466.87,22466.87,0,Recovered,No,0
+P1461,20,20-39 (Adult),Male,General Medicine,Anemia,Medication,Dr. Gupta,2025-03-01,2025-03-06,0,2025-03,Saturday,5,0,31907.01,6381.4,1,Referred,No,0
+P1462,44,40-59 (Middle-aged),Male,Oncology,Leukemia,Minor Procedure,Dr. Nair,2024-12-21,2024-12-22,0,2024-12,Saturday,1,0,1700.0,1700.0,0,Improved,No,0
+P1463,46,40-59 (Middle-aged),Female,Emergency,Burn Injury,Physiotherapy,Dr. Mehta,2024-06-13,,1,2024-06,Thursday,445,1,17933.2,40.3,0,Recovered,No,0
+P1464,22,20-39 (Adult),Female,Oncology,Breast Cancer,Surgery,Dr. Reddy,2025-02-05,2025-02-13,0,2025-02,Wednesday,8,1,23139.26,2892.41,0,Referred,No,0
+P1465,34,20-39 (Adult),Male,Oncology,Breast Cancer,Observation,Dr. Sharma,2025-05-20,,1,2025-05,Tuesday,104,1,16560.42,159.23,0,Improved,Yes,1
+P1466,38,20-39 (Adult),Female,Orthopedics,Fracture,Minor Procedure,Dr. Gupta,2024-03-02,2024-03-11,0,2024-03,Saturday,9,1,31966.42,3551.82,1,Improved,No,0
+P1467,67,60+ (Senior),Female,Orthopedics,Ligament Tear,Chemotherapy,Dr. Joshi,2024-10-03,2024-10-05,0,2024-10,Thursday,2,0,10099.94,5049.97,0,Recovered,No,0
+P1468,32,20-39 (Adult),Male,Gynecology,Fibroids,Physiotherapy,Dr. Sharma,2025-06-23,2025-07-06,0,2025-06,Monday,13,1,28258.96,2173.77,0,Recovered,No,0
+P1469,66,60+ (Senior),Male,Neurology,Epilepsy,Dialysis,Dr. Nair,2025-06-25,2025-06-25,0,2025-06,Wednesday,0,0,19554.93,19554.93,0,Discharged,No,0
+P1470,23,20-39 (Adult),Male,General Medicine,Typhoid,Surgery,Dr. Reddy,2024-05-09,2024-05-09,0,2024-05,Thursday,0,0,15399.89,15399.89,0,Recovered,No,0
+P1471,76,60+ (Senior),Female,Oncology,Leukemia,Chemotherapy,Dr. Gupta,2024-10-02,2024-10-05,0,2024-10,Wednesday,3,0,23910.91,7970.3,0,Recovered,No,0
+P1472,45,40-59 (Middle-aged),Other,Cardiology,Arrhythmia,Medication,Dr. Iyer,2025-05-23,2025-05-26,0,2025-05,Friday,3,0,10743.59,3581.2,0,Recovered,No,0
+P1473,35,20-39 (Adult),Male,Emergency,Trauma,Dialysis,Dr. Gupta,2024-05-23,2024-05-23,0,2024-05,Thursday,0,0,2152.34,2152.34,0,Recovered,No,0
+P1474,43,40-59 (Middle-aged),Female,Cardiology,Coronary Artery Disease,Medication,Dr. Gupta,2025-03-14,2025-03-17,0,2025-03,Friday,3,0,28432.4,9477.47,0,Recovered,No,0
+P1475,18,13-19 (Teen),Male,Orthopedics,Osteoarthritis,Chemotherapy,Dr. Kapoor,2024-10-07,2024-10-08,0,2024-10,Monday,1,0,22546.79,22546.79,0,Recovered,No,0
+P1476,18,13-19 (Teen),Male,Emergency,Poisoning,Chemotherapy,Dr. Mehta,2024-01-04,2024-01-13,0,2024-01,Thursday,9,1,39945.35,4438.37,1,Recovered,No,0
+P1477,24,20-39 (Adult),Male,Orthopedics,Osteoarthritis,Dialysis,Dr. Joshi,2024-04-15,2024-04-15,0,2024-04,Monday,0,0,13372.31,13372.31,0,Improved,Yes,1
+P1478,37,20-39 (Adult),Male,Emergency,Cardiac Arrest,Physiotherapy,Dr. Kapoor,2025-06-28,2025-07-03,0,2025-06,Saturday,5,0,16998.42,3399.68,0,Improved,No,0
+P1479,55,40-59 (Middle-aged),Male,Cardiology,Arrhythmia,Dialysis,Dr. Nair,2025-07-14,2025-07-17,0,2025-07,Monday,3,0,17665.01,5888.34,0,Recovered,No,0
+P1480,76,60+ (Senior),Female,General Medicine,Anemia,Minor Procedure,Dr. Mehta,2024-09-05,2024-09-08,0,2024-09,Thursday,3,0,15346.65,5115.55,0,Deceased,No,0
+P1481,29,20-39 (Adult),Female,Emergency,Trauma,Medication,Dr. Nair,2025-06-03,2025-06-03,0,2025-06,Tuesday,0,0,8724.03,8724.03,0,Recovered,No,0
+P1482,49,40-59 (Middle-aged),Male,Cardiology,Hypertension,Medication,Dr. Nair,2025-08-05,2025-08-09,0,2025-08,Tuesday,4,0,10515.38,2628.84,0,Referred,Yes,1
+P1483,70,60+ (Senior),Female,Gynecology,Pregnancy Complication,Chemotherapy,Dr. Das,2024-01-13,2024-01-13,0,2024-01,Saturday,0,0,9006.63,9006.63,0,Improved,Yes,1
+P1484,30,20-39 (Adult),Female,Neurology,Parkinson's Disease,Medication,Dr. Kapoor,2025-06-05,2025-06-06,0,2025-06,Thursday,1,0,33137.55,33137.55,1,Improved,Yes,1
+P1485,43,40-59 (Middle-aged),Female,Orthopedics,Osteoarthritis,Surgery,Dr. Sharma,2025-05-25,2025-05-26,0,2025-05,Sunday,1,0,4592.58,4592.58,0,Improved,No,0
+P1486,66,60+ (Senior),Female,Cardiology,Heart Failure,Physiotherapy,Dr. Nair,2024-07-25,2024-07-27,0,2024-07,Thursday,2,0,22932.95,11466.48,0,Recovered,No,0
+P1487,48,40-59 (Middle-aged),Male,Emergency,Trauma,Physiotherapy,Dr. Singh,2024-12-27,,1,2024-12,Friday,248,1,30391.0,122.54,0,Improved,No,0
+P1488,49,40-59 (Middle-aged),Male,Orthopedics,Fracture,Dialysis,Dr. Nair,2025-02-14,2025-02-14,0,2025-02,Friday,0,0,19014.33,19014.33,0,Recovered,No,0
+P1489,54,40-59 (Middle-aged),Female,Pediatrics,Malnutrition,Observation,Dr. Reddy,2024-02-23,2024-02-24,0,2024-02,Friday,1,0,13597.61,13597.61,0,Referred,Yes,1
+P1490,44,40-59 (Middle-aged),Female,Orthopedics,Fracture,Medication,Dr. Verma,2024-04-01,2024-04-01,0,2024-04,Monday,0,0,27440.89,27440.89,0,Recovered,No,0
+P1491,62,60+ (Senior),Male,General Medicine,Typhoid,ICU Care,Dr. Singh,2024-12-24,2024-12-29,0,2024-12,Tuesday,5,0,26935.1,5387.02,0,Improved,Yes,1
+P1492,60,60+ (Senior),Male,Gynecology,Infection,Surgery,Dr. Verma,2024-03-23,2024-03-23,0,2024-03,Saturday,0,0,10523.63,10523.63,0,Improved,No,0
+P1493,42,40-59 (Middle-aged),Male,Neurology,Migraine,Observation,Dr. Singh,2025-08-12,2025-08-13,0,2025-08,Tuesday,1,0,3243.55,3243.55,0,Recovered,No,0
+P1494,0,0-12 (Child),Male,Pediatrics,Bronchitis,Physiotherapy,Dr. Mehta,2025-07-26,2025-07-27,0,2025-07,Saturday,1,0,1700.0,1700.0,0,Referred,No,0
+P1495,42,40-59 (Middle-aged),Female,Neurology,Stroke,ICU Care,Dr. Nair,2024-09-27,2024-10-07,0,2024-09,Friday,10,1,31069.26,3106.93,1,Recovered,No,0
+P1496,21,20-39 (Adult),Female,Orthopedics,Fracture,Medication,Dr. Das,2024-01-23,2024-01-24,0,2024-01,Tuesday,1,0,16444.29,16444.29,0,Discharged,No,0
+P1497,29,20-39 (Adult),Male,Oncology,Breast Cancer,Dialysis,Dr. Nair,2024-02-15,2024-02-16,0,2024-02,Thursday,1,0,17078.53,17078.53,0,Referred,No,0
+P1498,62,60+ (Senior),Female,General Medicine,Anemia,Dialysis,Dr. Das,2024-12-21,2024-12-24,0,2024-12,Saturday,3,0,21784.39,7261.46,0,Improved,Yes,1
+P1499,31,20-39 (Adult),Male,Emergency,Poisoning,Physiotherapy,Dr. Verma,2024-08-27,2024-09-06,0,2024-08,Tuesday,10,1,35657.3,3565.73,1,Recovered,No,0
+P1500,43,40-59 (Middle-aged),Male,Orthopedics,Spinal Injury,Dialysis,Dr. Mehta,2024-10-14,2024-10-18,0,2024-10,Monday,4,0,16739.25,4184.81,0,Recovered,No,0
+P1501,5,0-12 (Child),Female,Emergency,Trauma,Physiotherapy,Dr. Sharma,2024-06-06,2024-06-13,0,2024-06,Thursday,7,0,28845.08,4120.73,0,Recovered,No,0
+P1502,56,40-59 (Middle-aged),Female,Cardiology,Heart Failure,Surgery,Dr. Reddy,2024-05-24,,1,2024-05,Friday,465,1,14748.55,31.72,0,Improved,No,0
+P1503,46,40-59 (Middle-aged),Male,Emergency,Cardiac Arrest,Observation,Dr. Iyer,2024-08-17,2024-08-21,0,2024-08,Saturday,4,0,22564.98,5641.24,0,Recovered,No,0
+P1504,1,0-12 (Child),Male,Neurology,Parkinson's Disease,Minor Procedure,Dr. Khan,2025-02-18,2025-02-18,0,2025-02,Tuesday,0,0,17188.23,17188.23,0,Improved,No,0
+P1505,50,40-59 (Middle-aged),Male,Oncology,Leukemia,Observation,Dr. Iyer,2025-04-30,2025-05-02,0,2025-04,Wednesday,2,0,18515.98,9257.99,0,Discharged,No,0
+P1506,22,20-39 (Adult),Female,Orthopedics,Ligament Tear,Minor Procedure,Dr. Das,2025-05-18,2025-05-19,0,2025-05,Sunday,1,0,29037.86,29037.86,0,Improved,Yes,1
+P1507,0,0-12 (Child),Male,Orthopedics,Fracture,ICU Care,Dr. Verma,2024-12-02,2024-12-02,0,2024-12,Monday,0,0,20473.31,20473.31,0,Recovered,Yes,1
+P1508,36,20-39 (Adult),Female,Gynecology,Fibroids,Medication,Dr. Das,2025-02-20,2025-02-21,0,2025-02,Thursday,1,0,19101.75,19101.75,0,Improved,No,0
+P1509,95,60+ (Senior),Female,Cardiology,Arrhythmia,Observation,Dr. Nair,2024-01-23,2024-01-25,0,2024-01,Tuesday,2,0,18505.49,9252.75,0,Improved,No,0
+P1510,27,20-39 (Adult),Male,Pediatrics,Asthma,Medication,Dr. Kapoor,2024-06-19,2024-06-20,0,2024-06,Wednesday,1,0,21220.89,21220.89,0,Improved,No,0
+P1511,70,60+ (Senior),Female,Orthopedics,Fracture,Chemotherapy,Dr. Joshi,2024-10-17,2024-10-17,0,2024-10,Thursday,0,0,12789.38,12789.38,0,Improved,No,0
+P1512,12,0-12 (Child),Male,Cardiology,Coronary Artery Disease,Minor Procedure,Dr. Das,2024-06-24,2024-06-28,0,2024-06,Monday,4,0,22846.22,5711.56,0,Discharged,No,0
+P1513,35,20-39 (Adult),Female,Cardiology,Heart Failure,ICU Care,Dr. Sharma,2024-03-01,2024-03-02,0,2024-03,Friday,1,0,17082.99,17082.99,0,Recovered,No,0
+P1514,86,60+ (Senior),Female,Emergency,Trauma,Observation,Dr. Iyer,2024-04-21,,1,2024-04,Sunday,498,1,17116.88,34.37,0,Recovered,No,0
+P1515,53,40-59 (Middle-aged),Male,Cardiology,Heart Failure,Medication,Dr. Kapoor,2025-08-03,2025-08-15,0,2025-08,Sunday,12,1,35768.38,2980.7,1,Recovered,No,0
+P1516,57,40-59 (Middle-aged),Male,Oncology,Breast Cancer,Chemotherapy,Dr. Nair,2024-04-30,2024-04-30,0,2024-04,Tuesday,0,0,15655.91,15655.91,0,Referred,No,0
+P1517,47,40-59 (Middle-aged),Female,Emergency,Cardiac Arrest,Minor Procedure,Dr. Mehta,2024-02-11,2024-02-12,0,2024-02,Sunday,1,0,1700.0,1700.0,0,Recovered,Yes,1
+P1518,33,20-39 (Adult),Female,Neurology,Migraine,Physiotherapy,Dr. Khan,2024-07-21,2024-07-23,0,2024-07,Sunday,2,0,17327.29,8663.64,0,Recovered,Yes,1
+P1519,27,20-39 (Adult),Female,Pediatrics,Viral Fever,Medication,Dr. Sharma,2025-04-30,2025-05-11,0,2025-04,Wednesday,11,1,30032.4,2730.22,0,Recovered,No,0
+P1520,51,40-59 (Middle-aged),Female,Gynecology,Infection,Dialysis,Dr. Verma,2024-04-19,2024-04-23,0,2024-04,Friday,4,0,15062.07,3765.52,0,Improved,No,0
+P1521,91,60+ (Senior),Male,Orthopedics,Spinal Injury,Observation,Dr. Mehta,2024-07-10,2024-07-12,0,2024-07,Wednesday,2,0,15718.34,7859.17,0,Recovered,No,0
+P1522,49,40-59 (Middle-aged),Male,Cardiology,Hypertension,Medication,Dr. Joshi,2024-07-22,2024-07-22,0,2024-07,Monday,0,0,21029.89,21029.89,0,Improved,No,0
+P1523,49,40-59 (Middle-aged),Female,Oncology,Leukemia,Minor Procedure,Dr. Mehta,2025-06-28,2025-07-07,0,2025-06,Saturday,9,1,27638.11,3070.9,0,Improved,Yes,1
+P1524,43,40-59 (Middle-aged),Female,Oncology,Lymphoma,Surgery,Dr. Singh,2025-08-10,2025-08-15,0,2025-08,Sunday,5,0,24572.29,4914.46,0,Recovered,No,0
+P1525,38,20-39 (Adult),Female,Emergency,Burn Injury,Minor Procedure,Dr. Mehta,2024-06-21,2024-06-24,0,2024-06,Friday,3,0,19532.63,6510.88,0,Recovered,No,0
+P1526,30,20-39 (Adult),Male,Gynecology,Pregnancy Complication,Observation,Dr. Reddy,2025-07-14,2025-07-15,0,2025-07,Monday,1,0,17426.76,17426.76,0,Improved,No,0
+P1527,0,0-12 (Child),Female,Emergency,Burn Injury,Chemotherapy,Dr. Singh,2025-05-25,2025-05-31,0,2025-05,Sunday,6,0,22245.09,3707.52,0,Improved,No,0
+P1528,50,40-59 (Middle-aged),Female,Emergency,Trauma,Surgery,Dr. Das,2024-06-05,2024-06-06,0,2024-06,Wednesday,1,0,15045.22,15045.22,0,Improved,No,0
+P1529,24,20-39 (Adult),Female,Oncology,Lung Cancer,Chemotherapy,Dr. Reddy,2024-05-26,2024-06-03,0,2024-05,Sunday,8,1,26388.62,3298.58,0,Improved,No,0
+P1530,49,40-59 (Middle-aged),Male,Emergency,Cardiac Arrest,Minor Procedure,Dr. Reddy,2024-12-04,2024-12-07,0,2024-12,Wednesday,3,0,31232.72,10410.91,1,Improved,No,0
+P1531,59,40-59 (Middle-aged),Male,Oncology,Breast Cancer,Dialysis,Dr. Khan,2024-11-01,2024-11-03,0,2024-11,Friday,2,0,18334.18,9167.09,0,Recovered,No,0
+P1532,56,40-59 (Middle-aged),Female,Emergency,Poisoning,Surgery,Dr. Mehta,2025-04-13,2025-04-15,0,2025-04,Sunday,2,0,30308.65,15154.32,0,Recovered,Yes,1
+P1533,29,20-39 (Adult),Male,Orthopedics,Fracture,Dialysis,Dr. Verma,2025-02-23,2025-02-23,0,2025-02,Sunday,0,0,18083.76,18083.76,0,Improved,Yes,1
+P1534,45,40-59 (Middle-aged),Female,Emergency,Burn Injury,Dialysis,Dr. Sharma,2024-07-06,2024-07-14,0,2024-07,Saturday,8,1,27536.81,3442.1,0,Discharged,No,0
+P1535,45,40-59 (Middle-aged),Male,Orthopedics,Ligament Tear,Dialysis,Dr. Nair,2024-04-10,2024-04-16,0,2024-04,Wednesday,6,0,29846.42,4974.4,0,Discharged,Yes,1
+P1536,82,60+ (Senior),Male,Cardiology,Arrhythmia,Dialysis,Dr. Sharma,2025-01-15,2025-01-15,0,2025-01,Wednesday,0,0,7930.25,7930.25,0,Recovered,No,0
+P1537,59,40-59 (Middle-aged),Male,Oncology,Leukemia,Medication,Dr. Mehta,2024-11-20,2024-11-20,0,2024-11,Wednesday,0,0,18587.88,18587.88,0,Improved,No,0
+P1538,54,40-59 (Middle-aged),Female,Cardiology,Arrhythmia,Physiotherapy,Dr. Kapoor,2025-03-20,2025-03-20,0,2025-03,Thursday,0,0,16070.71,16070.71,0,Recovered,No,0
+P1539,41,40-59 (Middle-aged),Female,Orthopedics,Ligament Tear,Surgery,Dr. Iyer,2025-05-16,2025-05-24,0,2025-05,Friday,8,1,14918.71,1864.84,0,Improved,No,0
+P1540,19,13-19 (Teen),Female,Gynecology,Fibroids,Minor Procedure,Dr. Mehta,2024-05-23,2024-05-23,0,2024-05,Thursday,0,0,20962.23,20962.23,0,Recovered,No,0
+P1541,21,20-39 (Adult),Other,Orthopedics,Fracture,ICU Care,Dr. Mehta,2025-03-03,2025-03-05,0,2025-03,Monday,2,0,13760.0,6880.0,0,Improved,No,0
+P1542,37,20-39 (Adult),Male,Oncology,Lung Cancer,Dialysis,Dr. Iyer,2025-01-02,2025-01-03,0,2025-01,Thursday,1,0,17233.5,17233.5,0,Recovered,No,0
+P1543,39,20-39 (Adult),Female,Gynecology,PCOS,Observation,Dr. Iyer,2024-08-28,2024-08-30,0,2024-08,Wednesday,2,0,28360.81,14180.4,0,Recovered,No,0
+P1544,62,60+ (Senior),Female,Oncology,Leukemia,ICU Care,Dr. Sharma,2024-08-30,2024-08-31,0,2024-08,Friday,1,0,11413.88,11413.88,0,Referred,No,0
+P1545,71,60+ (Senior),Male,Oncology,Leukemia,Physiotherapy,Dr. Reddy,2024-12-14,2024-12-16,0,2024-12,Saturday,2,0,24831.46,12415.73,0,Recovered,No,0
+P1546,45,40-59 (Middle-aged),Male,Oncology,Leukemia,Medication,Dr. Mehta,2025-08-13,2025-08-14,0,2025-08,Wednesday,1,0,7750.21,7750.21,0,Recovered,No,0
+P1547,20,20-39 (Adult),Male,General Medicine,Anemia,Minor Procedure,Dr. Verma,2025-05-08,2025-05-14,0,2025-05,Thursday,6,0,32605.16,5434.19,1,Discharged,No,0
+P1548,43,40-59 (Middle-aged),Male,General Medicine,Pneumonia,Surgery,Dr. Reddy,2025-04-28,2025-04-29,0,2025-04,Monday,1,0,7544.69,7544.69,0,Improved,No,0
+P1549,23,20-39 (Adult),Male,Neurology,Epilepsy,Physiotherapy,Dr. Singh,2024-10-25,,1,2024-10,Friday,311,1,11674.32,37.54,0,Improved,No,0
+P1550,54,40-59 (Middle-aged),Male,Oncology,Leukemia,Minor Procedure,Dr. Iyer,2024-03-01,2024-03-07,0,2024-03,Friday,6,0,30101.88,5016.98,0,Discharged,Yes,1
+P1551,40,40-59 (Middle-aged),Female,General Medicine,Typhoid,Dialysis,Dr. Khan,2024-08-08,2024-08-26,0,2024-08,Thursday,18,1,29639.09,1646.62,0,Recovered,No,0
+P1552,28,20-39 (Adult),Female,Gynecology,Fibroids,Observation,Dr. Iyer,2024-07-18,2024-07-20,0,2024-07,Thursday,2,0,35033.49,17516.74,1,Deceased,No,0
+P1553,51,40-59 (Middle-aged),Female,Gynecology,Fibroids,ICU Care,Dr. Sharma,2025-04-10,2025-04-11,0,2025-04,Thursday,1,0,18391.83,18391.83,0,Discharged,No,0
+P1554,42,40-59 (Middle-aged),Female,Neurology,Parkinson's Disease,Observation,Dr. Reddy,2025-06-28,2025-06-28,0,2025-06,Saturday,0,0,13679.36,13679.36,0,Improved,No,0
+P1555,3,0-12 (Child),Female,Pediatrics,Bronchitis,Chemotherapy,Dr. Nair,2024-06-23,2024-06-23,0,2024-06,Sunday,0,0,13117.81,13117.81,0,Improved,No,0
+P1556,28,20-39 (Adult),Male,Orthopedics,Ligament Tear,ICU Care,Dr. Gupta,2024-02-11,2024-02-13,0,2024-02,Sunday,2,0,13985.57,6992.78,0,Discharged,No,0
+P1557,63,60+ (Senior),Male,Gynecology,Infection,Surgery,Dr. Kapoor,2024-08-08,2024-08-22,0,2024-08,Thursday,14,1,32378.02,2312.72,1,Recovered,No,0
+P1558,55,40-59 (Middle-aged),Male,Emergency,Poisoning,Observation,Dr. Iyer,2024-04-24,2024-04-26,0,2024-04,Wednesday,2,0,7816.1,3908.05,0,Recovered,No,0
+P1559,27,20-39 (Adult),Male,General Medicine,Diabetes,Chemotherapy,Dr. Khan,2024-04-21,2024-04-22,0,2024-04,Sunday,1,0,18572.41,18572.41,0,Referred,No,0
+P1560,41,40-59 (Middle-aged),Female,Oncology,Lung Cancer,Physiotherapy,Dr. Joshi,2024-06-28,2024-07-02,0,2024-06,Friday,4,0,14674.53,3668.63,0,Discharged,Yes,1
+P1561,18,13-19 (Teen),Male,Emergency,Burn Injury,Physiotherapy,Dr. Joshi,2025-03-15,2025-03-21,0,2025-03,Saturday,6,0,16780.23,2796.7,0,Recovered,No,0
+P1562,32,20-39 (Adult),Male,Neurology,Migraine,Physiotherapy,Dr. Sharma,2024-01-19,2024-01-19,0,2024-01,Friday,0,0,500.0,500.0,0,Referred,No,0
+P1563,36,20-39 (Adult),Male,Emergency,Burn Injury,Medication,Dr. Joshi,2024-01-08,,1,2024-01,Monday,602,1,20769.81,34.5,0,Recovered,No,0
+P1564,14,13-19 (Teen),Male,Orthopedics,Fracture,Physiotherapy,Dr. Sharma,2024-07-28,2024-07-28,0,2024-07,Sunday,0,0,6965.68,6965.68,0,Recovered,No,0
+P1565,66,60+ (Senior),Other,General Medicine,Diabetes,Minor Procedure,Dr. Khan,2025-03-23,2025-04-03,0,2025-03,Sunday,11,1,27465.51,2496.86,0,Improved,No,0
+P1566,39,20-39 (Adult),Male,Oncology,Lung Cancer,ICU Care,Dr. Singh,2024-11-12,2024-11-20,0,2024-11,Tuesday,8,1,30627.23,3828.4,0,Referred,No,0
+P1567,55,40-59 (Middle-aged),Female,General Medicine,Anemia,Dialysis,Dr. Reddy,2024-11-04,2024-11-08,0,2024-11,Monday,4,0,29582.39,7395.6,0,Improved,Yes,1
+P1568,66,60+ (Senior),Other,Neurology,Parkinson's Disease,ICU Care,Dr. Das,2025-02-15,2025-03-02,0,2025-02,Saturday,15,1,30935.64,2062.38,1,Recovered,No,0
+P1569,72,60+ (Senior),Female,Emergency,Poisoning,Observation,Dr. Joshi,2024-06-15,2024-06-18,0,2024-06,Saturday,3,0,17919.67,5973.22,0,Recovered,No,0
+P1570,61,60+ (Senior),Male,Cardiology,Coronary Artery Disease,Chemotherapy,Dr. Joshi,2024-09-21,2024-09-21,0,2024-09,Saturday,0,0,19839.81,19839.81,0,Referred,Yes,1
+P1571,46,40-59 (Middle-aged),Male,Oncology,Breast Cancer,Chemotherapy,Dr. Kapoor,2024-05-19,2024-05-26,0,2024-05,Sunday,7,0,24467.2,3495.31,0,Referred,No,0
+P1572,13,13-19 (Teen),Female,Gynecology,Fibroids,ICU Care,Dr. Mehta,2024-12-08,2024-12-10,0,2024-12,Sunday,2,0,29932.07,14966.04,0,Recovered,No,0
+P1573,55,40-59 (Middle-aged),Male,General Medicine,Diabetes,Surgery,Dr. Verma,2024-12-04,2024-12-08,0,2024-12,Wednesday,4,0,34025.86,8506.46,1,Recovered,No,0
+P1574,49,40-59 (Middle-aged),Male,Cardiology,Coronary Artery Disease,Observation,Dr. Singh,2024-12-06,2024-12-12,0,2024-12,Friday,6,0,32510.91,5418.48,1,Improved,No,0
+P1575,32,20-39 (Adult),Female,Neurology,Parkinson's Disease,Medication,Dr. Khan,2025-08-08,2025-08-11,0,2025-08,Friday,3,0,15695.76,5231.92,0,Improved,No,0
+P1576,30,20-39 (Adult),Female,Pediatrics,Asthma,Surgery,Dr. Joshi,2024-12-13,2024-12-20,0,2024-12,Friday,7,0,22735.68,3247.95,0,Improved,No,0
+P1577,63,60+ (Senior),Female,Neurology,Epilepsy,Physiotherapy,Dr. Nair,2025-08-11,2025-08-11,0,2025-08,Monday,0,0,18373.74,18373.74,0,Discharged,No,0
+P1578,20,20-39 (Adult),Female,Neurology,Migraine,Surgery,Dr. Nair,2024-04-21,2024-04-25,0,2024-04,Sunday,4,0,37373.17,9343.29,1,Deceased,No,0
+P1579,52,40-59 (Middle-aged),Male,Orthopedics,Ligament Tear,Minor Procedure,Dr. Das,2025-05-06,2025-05-07,0,2025-05,Tuesday,1,0,15886.7,15886.7,0,Recovered,No,0
+P1580,37,20-39 (Adult),Other,General Medicine,Anemia,Physiotherapy,Dr. Reddy,2024-01-26,2024-01-26,0,2024-01,Friday,0,0,8900.66,8900.66,0,Deceased,No,0
+P1581,62,60+ (Senior),Female,General Medicine,Diabetes,Observation,Dr. Sharma,2025-01-21,2025-01-22,0,2025-01,Tuesday,1,0,25865.97,25865.97,0,Deceased,Yes,1
+P1582,72,60+ (Senior),Female,Gynecology,PCOS,Minor Procedure,Dr. Singh,2024-05-14,2024-05-23,0,2024-05,Tuesday,9,1,32226.48,3580.72,1,Improved,No,0
+P1583,62,60+ (Senior),Male,General Medicine,Pneumonia,Chemotherapy,Dr. Singh,2024-09-01,2024-09-02,0,2024-09,Sunday,1,0,1700.0,1700.0,0,Improved,No,0
+P1584,25,20-39 (Adult),Male,Orthopedics,Fracture,Medication,Dr. Joshi,2024-10-29,2024-10-30,0,2024-10,Tuesday,1,0,15995.15,15995.15,0,Referred,No,0
+P1585,25,20-39 (Adult),Male,Gynecology,Pregnancy Complication,ICU Care,Dr. Gupta,2025-04-21,2025-04-29,0,2025-04,Monday,8,1,14729.09,1841.14,0,Improved,No,0
+P1586,42,40-59 (Middle-aged),Male,General Medicine,Diabetes,Physiotherapy,Dr. Khan,2025-01-07,2025-01-08,0,2025-01,Tuesday,1,0,24233.93,24233.93,0,Recovered,No,0
+P1587,36,20-39 (Adult),Female,Emergency,Trauma,Chemotherapy,Dr. Iyer,2025-07-02,2025-07-04,0,2025-07,Wednesday,2,0,17659.17,8829.58,0,Referred,No,0
+P1588,65,60+ (Senior),Female,Emergency,Cardiac Arrest,ICU Care,Dr. Nair,2024-11-12,2024-11-13,0,2024-11,Tuesday,1,0,20440.74,20440.74,0,Recovered,No,0
+P1589,5,0-12 (Child),Male,Oncology,Leukemia,Medication,Dr. Singh,2025-01-16,2025-01-16,0,2025-01,Thursday,0,0,21935.89,21935.89,0,Recovered,Yes,1
+P1590,13,13-19 (Teen),Male,Pediatrics,Viral Fever,Surgery,Dr. Kapoor,2024-09-11,2024-09-12,0,2024-09,Wednesday,1,0,4260.3,4260.3,0,Recovered,No,0
+P1591,52,40-59 (Middle-aged),Female,Neurology,Stroke,Minor Procedure,Dr. Das,2024-11-24,2024-11-24,0,2024-11,Sunday,0,0,20954.95,20954.95,0,Discharged,Yes,1
+P1592,78,60+ (Senior),Male,Cardiology,Coronary Artery Disease,Medication,Dr. Singh,2024-03-05,2024-03-09,0,2024-03,Tuesday,4,0,14766.3,3691.58,0,Deceased,No,0
+P1593,49,40-59 (Middle-aged),Female,Oncology,Breast Cancer,Observation,Dr. Mehta,2024-11-09,2024-11-18,0,2024-11,Saturday,9,1,25380.49,2820.05,0,Improved,No,0
+P1594,64,60+ (Senior),Male,Gynecology,Pregnancy Complication,Physiotherapy,Dr. Iyer,2024-03-29,2024-04-05,0,2024-03,Friday,7,0,14342.81,2048.97,0,Improved,No,0
+P1595,26,20-39 (Adult),Male,Orthopedics,Ligament Tear,Observation,Dr. Reddy,2024-10-06,2024-10-08,0,2024-10,Sunday,2,0,10144.78,5072.39,0,Recovered,No,0
+P1596,46,40-59 (Middle-aged),Female,General Medicine,Typhoid,Chemotherapy,Dr. Khan,2024-06-10,2024-06-12,0,2024-06,Monday,2,0,16994.73,8497.36,0,Discharged,Yes,1
+P1597,44,40-59 (Middle-aged),Male,Oncology,Leukemia,Observation,Dr. Iyer,2024-03-27,2024-03-28,0,2024-03,Wednesday,1,0,7188.22,7188.22,0,Recovered,No,0
+P1598,10,0-12 (Child),Male,Neurology,Parkinson's Disease,Observation,Dr. Verma,2025-02-04,2025-02-05,0,2025-02,Tuesday,1,0,13679.36,13679.36,0,Improved,No,0
+P1599,22,20-39 (Adult),Female,Neurology,Stroke,Minor Procedure,Dr. Reddy,2024-11-27,2024-11-30,0,2024-11,Wednesday,3,0,12561.07,4187.02,0,Recovered,No,0
+P1600,53,40-59 (Middle-aged),Female,Oncology,Leukemia,Observation,Dr. Kapoor,2025-06-28,2025-06-28,0,2025-06,Saturday,0,0,12869.65,12869.65,0,Improved,No,0

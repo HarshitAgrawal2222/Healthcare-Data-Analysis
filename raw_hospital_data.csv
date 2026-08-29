@@ -1,0 +1,601 @@
+PatientID,Age,Gender,Department,Diagnosis,Treatment,AdmissionDate,DischargeDate,AttendingDoctor,TreatmentCost,Outcome,Readmitted
+P1001,22.0,Male,Emergency,Cardiac Arrest,Dialysis,2024/09/27,2024-10-02,Dr. Reddy,23551.22,Deceased,No
+P1002,45.0,Male,Gynecology,Infection,Dialysis,2024-10-03,2024-10-06,Dr. Iyer,15177.66,Discharged,No
+P1003,4.0,Male,Oncology,Leukemia,Minor Procedure,2024-01-21,,Dr. Iyer,26355.39,Recovered,No
+P1004,35.0,Male,Orthopedics,Osteoarthritis,ICU Care,2025-01-24,2025-01-24,Dr. Singh,15533.26,Improved,
+P1005,,Male,Oncology,Lymphoma,Medication,03-12-2024,2024-12-06,Dr. Singh,19287.39,Recovered,Yes
+P1006,28.0,Female,neurology,Migraine,Minor Procedure,2025/01/26,2025-01-31,Dr. Reddy,18526.3,Improved,No
+P1007,26.0,Male,Cardiology,Arrhythmia,Physiotherapy,2025-04-06,2025-04-13,Dr. Nair,29673.67,Improved,No
+P1008,29.0, MALE ,Oncology,Leukemia,Medication,2024-08-18,2024-08-20,Dr. Reddy,23349.69,Referred,No
+P1009,38.0,Male,general medicine,Typhoid,Physiotherapy,2024-11-26,2024-11-27,Dr. Nair,9307.22,Improved,No
+P1010,41.0,Female,Cardiology,Arrhythmia,Dialysis,21-08-2024,2024-08-22,Dr. Nair,19432.41,Recovered,No
+P1011,36.0,Female,Cardiology,Arrhythmia,Dialysis,2024/04/22,2024-05-07,Dr. Nair,32326.68,Referred,No
+P1012,44.0, FEMALE ,Emergency,Poisoning,Physiotherapy,2024-10-06,2024-10-08,Dr. Khan,19135.49,Recovered,No
+P1013,55.0, FEMALE ,Emergency,Burn Injury,ICU Care,2024-05-27,2024-05-31,Dr. Joshi,12482.47,Improved,No
+P1014,65.0,Male,Cardiology,Heart Failure,Dialysis,2025-07-25,2025-07-26,Dr. Singh,17419.37,Deceased,No
+P1015,48.0,Female,Pediatrics,Asthma,Chemotherapy,13-04-2024,2024-04-16,Dr. Khan,8865.16,Referred,No
+P1016,18.0,Other,Gynecology,Pregnancy Complication,Chemotherapy,2025/04/04,2025-04-06,Dr. Sharma,23163.1,Improved,No
+P1017,,Female,Oncology,Lymphoma,Minor Procedure,2025-05-30,2025-05-30,Dr. Sharma,18859.78,Improved,
+P1018,36.0,Female,Pediatrics,Malnutrition,Minor Procedure,2024-09-09,2024-09-10,Dr. Verma,23051.19,Discharged,No
+P1019,53.0,Male,Neurology,Epilepsy,ICU Care,2025-01-20,2025-01-21,Dr. Mehta,30431.39,Recovered,Yes
+P1020,13.0, MALE ,General Medicine,Anemia,Surgery,15-04-2025,2025-04-15,Dr. Gupta,31002.78,Recovered,No
+P1021,55.0,Male,Neurology,Parkinson's Disease,Observation,2024/09/20,2024-09-25,Dr. Verma,10833.03,Recovered,No
+P1022,55.0, MALE ,Emergency,Burn Injury,Minor Procedure,2024-02-27,2024-02-27,Dr. Mehta,21926.04,Recovered,
+P1023,21.0, MALE ,emergency,Cardiac Arrest,Dialysis,2025-03-22,2025-03-24,Dr. Khan,19231.76,Recovered,No
+P1024,36.0,Female,oncology,Leukemia,Minor Procedure,2024-10-15,2024-10-17,Dr. Sharma,18513.63,Improved,No
+P1025,57.0,Male,Gynecology,Fibroids,Chemotherapy,14-09-2024,2024-09-14,Dr. Kapoor,16008.76,Discharged,No
+P1026,36.0,Male,Pediatrics,Viral Fever,Dialysis,2025/01/31,2025-01-31,Dr. Verma,14108.65,Improved,No
+P1027,61.0,Male,Orthopedics,Fracture,Minor Procedure,2024-03-15,2024-03-23,Dr. Khan,29637.03,Referred,No
+P1028,67.0,Male,General Medicine,Anemia,Chemotherapy,2024-02-06,2024-02-07,Dr. Das,23062.92,Recovered,
+P1029,83.0,Male,Neurology,Parkinson's Disease,ICU Care,2024-09-21,2024-09-22,Dr. Mehta,24721.82,Discharged,
+P1030,81.0,Female,General Medicine,Pneumonia,Dialysis,12-05-2024,2024-05-17,Dr. Singh,24236.66,Deceased,No
+P1031,66.0,Male,Oncology,Breast Cancer,Observation,2024/06/13,2024-06-14,Dr. Iyer,18099.88,Improved,No
+P1032,33.0,Female,Orthopedics,Ligament Tear,Physiotherapy,2024-02-08,2024-02-10,Dr. Kapoor,5464.21,Recovered,No
+P1033,49.0,Female,Gynecology,Pregnancy Complication,Dialysis,2024-04-26,2024-05-09,Dr. Sharma,30700.74,Improved,No
+P1034,42.0, MALE ,Cardiology,Arrhythmia,Observation,2024-01-12,2024-01-24,Dr. Verma,24595.16,Recovered,No
+P1035,79.0, MALE ,Neurology,Epilepsy,Chemotherapy,24-05-2024,2024-05-25,Dr. Mehta,4259.19,Discharged,No
+P1036,42.0,Male,Oncology,Breast Cancer,Medication,2024/04/28,2024-04-30,Dr. Sharma,29616.81,Recovered,No
+P1037,77.0,Female,Gynecology,Fibroids,Chemotherapy,2025-06-01,2025-06-05,Dr. Mehta,21601.88,Discharged,No
+P1038,28.0,Female,General Medicine,Diabetes,Dialysis,2025-05-02,2025-05-05,Dr. Kapoor,16169.08,Deceased,No
+P1039,56.0,Female,Gynecology,Fibroids,Surgery,2024-10-29,2024-10-31,Dr. Das,27102.52,Referred,No
+P1040,64.0,Male,Cardiology,Heart Failure,Minor Procedure,30-11-2024,2024-12-02,Dr. Reddy,20045.6,Improved,No
+P1041,52.0,Male,Neurology,Stroke,Surgery,2024/04/20,2024-04-20,Dr. Joshi,7480.96,Deceased,No
+P1042,42.0,Male,Orthopedics,Fracture,Medication,2025-06-17,2025-06-17,Dr. Mehta,6718.06,Improved,No
+P1043,57.0,Male,Gynecology,Pregnancy Complication,ICU Care,2024-12-02,2024-12-03,Dr. Singh,22260.06,Recovered,No
+P1044,95.0,Male,Neurology,Stroke,Chemotherapy,2024-01-03,2024-01-12,Dr. Kapoor,34756.6,Recovered,No
+P1045,78.0, FEMALE ,Orthopedics,Osteoarthritis,Minor Procedure,20-06-2025,2025-06-28,Dr. Singh,31653.12,Recovered,No
+P1046,44.0, FEMALE ,General Medicine,Anemia,Minor Procedure,2024/10/08,2024-10-11,Dr. Khan,5496.05,Recovered,No
+P1047,0.0,Male,Gynecology,Fibroids,Dialysis,2024-05-16,2024-05-16,Dr. Gupta,20477.14,Recovered,No
+P1048,36.0, FEMALE ,Cardiology,Coronary Artery Disease,Medication,2025-01-26,2025-01-28,Dr. Joshi,21356.53,Recovered,No
+P1049,27.0,Other,Emergency,Cardiac Arrest,Chemotherapy,2024-09-15,2024-09-15,Dr. Mehta,11923.56,Improved,No
+P1050,52.0, MALE ,Emergency,Burn Injury,Minor Procedure,04-04-2024,2024-04-14,Dr. Singh,22168.12,Referred,No
+P1051,50.0,Female,Neurology,Migraine,Dialysis,2024/06/13,2024-06-19,Dr. Iyer,38803.21,Improved,No
+P1052,61.0, FEMALE ,Cardiology,Hypertension,Minor Procedure,2024-05-24,2024-06-02,Dr. Joshi,11300.0,Referred,No
+P1053,64.0,Male,Pediatrics,Asthma,Dialysis,2024-08-18,2024-08-21,Dr. Gupta,24366.18,Recovered,No
+P1054,36.0,Female,Pediatrics,Bronchitis,Physiotherapy,2024-01-15,2024-01-21,Dr. Das,17778.83,Recovered,No
+P1055,48.0,Male,General Medicine,Typhoid,Observation,23-01-2024,2024-01-25,Dr. Reddy,38548.57,Referred,No
+P1056,38.0,Male,Pediatrics,Malnutrition,Physiotherapy,2025/01/12,2025-01-12,Dr. Singh,11237.75,Recovered,No
+P1057,24.0,Female,Orthopedics,Spinal Injury,Medication,2024-11-08,2024-11-08,Dr. Das,1761.15,Discharged,No
+P1058,40.0, FEMALE ,Cardiology,Arrhythmia,Observation,2024-06-28,2024-06-30,Dr. Mehta,22969.65,Recovered,Yes
+P1059,27.0,Female,Oncology,Lymphoma,Chemotherapy,2025-07-14,2025-07-15,Dr. Singh,3304.31,Recovered,No
+P1060,69.0,Male,Orthopedics,Osteoarthritis,Surgery,16-05-2025,2025-05-18,Dr. Iyer,2900.0,Recovered,Yes
+P1061,69.0,Male,Pediatrics,Bronchitis,Chemotherapy,2024/06/26,2024-07-04,Dr. Iyer,10100.0,Improved,No
+P1062,49.0,Female,Neurology,Parkinson's Disease,ICU Care,2024-03-28,2024-04-02,Dr. Joshi,23022.04,Recovered,Yes
+P1063,55.0,Male,Oncology,Leukemia,Observation,2025-07-01,2025-07-05,Dr. Reddy,21895.5,Referred,No
+P1064,37.0,Other,Oncology,Lymphoma,Medication,2025-05-14,2025-05-28,Dr. Mehta,33859.79,Improved,No
+P1065,67.0,Female,General Medicine,Typhoid,Chemotherapy,22-08-2024,2024-08-24,Dr. Mehta,26611.4,Referred,Yes
+P1066,50.0, FEMALE ,General Medicine,Diabetes,Observation,2024/01/27,2024-02-05,Dr. Joshi,33661.53,Recovered,
+P1067,61.0,Female,Cardiology,Arrhythmia,Dialysis,2024-10-18,2024-10-23,Dr. Reddy,20003.09,Recovered,No
+P1068,95.0, FEMALE ,neurology,Stroke,Medication,2024-08-31,2024-08-31,Dr. Das,14231.52,Improved,Yes
+P1069,57.0,Male,Orthopedics,Fracture,ICU Care,2024-04-17,2024-04-21,Dr. Sharma,7238.2,Improved,No
+P1070,61.0,Female,Gynecology,Fibroids,ICU Care,21-03-2024,2024-03-25,Dr. Joshi,23473.44,Discharged,No
+P1071,23.0,Other,General Medicine,Typhoid,ICU Care,2025/01/25,2025-01-25,Dr. Iyer,23425.22,Deceased,Yes
+P1072,46.0,Male,Emergency,Cardiac Arrest,Dialysis,2024-07-06,2024-07-08,Dr. Mehta,25506.53,Improved,No
+P1073,46.0,Female,Pediatrics,Asthma,Chemotherapy,2025-03-25,2025-03-25,Dr. Reddy,23523.84,Improved,No
+P1074,7.0,Female,Cardiology,Coronary Artery Disease,ICU Care,2024-12-24,2024-12-26,Dr. Mehta,15002.09,Recovered,No
+P1075,50.0,Female,Neurology,Epilepsy,Observation,01-03-2024,2024-03-02,Dr. Das,16602.45,Deceased,No
+P1076,34.0,Female,neurology,Migraine,Medication,2024/12/31,2025-01-01,Dr. Mehta,11408.6,Discharged,No
+P1077,43.0, FEMALE ,Orthopedics,Ligament Tear,Physiotherapy,2024-03-02,2024-03-24,Dr. Mehta,48963.28,Recovered,No
+P1078,55.0,Male,neurology,Migraine,Minor Procedure,2024-11-27,2024-11-27,Dr. Joshi,13394.3,Discharged,Yes
+P1079,45.0,Female,Pediatrics,Viral Fever,Medication,2025-08-15,2025-08-15,Dr. Gupta,23243.79,Deceased,No
+P1080,,Other,Neurology,Stroke,Minor Procedure,28-12-2024,2024-12-29,Dr. Das,20954.95,Discharged,Yes
+P1081,48.0,Male,Orthopedics,Osteoarthritis,Dialysis,2025/08/11,2025-08-13,Dr. Iyer,17771.49,Improved,
+P1082,60.0,Female,Emergency,Cardiac Arrest,Medication,2025-07-25,2025-07-25,Dr. Joshi,20414.16,Recovered,Yes
+P1083,52.0,Male,Orthopedics,Osteoarthritis,Surgery,2024-09-26,,Dr. Nair,27593.56,Recovered,
+P1084,70.0,Female,Cardiology,Arrhythmia,Physiotherapy,2025-01-31,2025-02-07,Dr. Sharma,24261.44,Recovered,No
+P1085,62.0, MALE ,Emergency,Cardiac Arrest,ICU Care,24-03-2024,2024-03-26,Dr. Kapoor,15747.46,Discharged,No
+P1086,77.0,Female,Cardiology,Hypertension,Observation,2024/11/04,,Dr. Mehta,,Improved,No
+P1087,30.0,Male,Pediatrics,Bronchitis,Minor Procedure,2025-06-04,2025-06-04,Dr. Reddy,14885.69,Recovered,No
+P1088,, MALE ,Emergency,Poisoning,Dialysis,2025-06-27,2025-07-01,Dr. Gupta,23552.93,Recovered,No
+P1089,35.0,Other,Orthopedics,Spinal Injury,Surgery,2024-01-02,2024-01-05,Dr. Nair,27200.99,Discharged,No
+P1090,46.0,Female,Neurology,Epilepsy,Physiotherapy,09-01-2024,2024-01-20,Dr. Nair,23024.51,Improved,No
+P1091,40.0,Female,General Medicine,Typhoid,Physiotherapy,2025/05/29,2025-05-29,Dr. Nair,5283.85,Referred,No
+P1092,79.0,Other,Oncology,Leukemia,Physiotherapy,2024-10-14,2024-10-16,Dr. Gupta,20890.59,Recovered,No
+P1093,52.0,Female,General Medicine,Diabetes,Medication,2024-06-07,2024-06-09,Dr. Khan,25650.72,Recovered,No
+P1094,61.0,Female,Emergency,Poisoning,Minor Procedure,2024-10-21,2024-10-22,Dr. Khan,17634.2,Recovered,No
+P1095,42.0,Male,General Medicine,Typhoid,ICU Care,09-01-2025,2025-01-11,Dr. Gupta,11512.38,Recovered,No
+P1096,35.0,Male,neurology,Migraine,Surgery,2024/09/17,2024-09-18,Dr. Joshi,18972.03,Recovered,No
+P1097,19.0,Male,Gynecology,Fibroids,Minor Procedure,2025-05-27,2025-05-28,Dr. Kapoor,4099.24,Improved,No
+P1098,59.0,Male,Pediatrics,Asthma,Medication,2024-11-29,,Dr. Iyer,15415.57,Recovered,
+P1099,63.0,Female,Gynecology,Fibroids,Minor Procedure,2024-05-05,2024-05-17,Dr. Khan,32171.91,Recovered,No
+P1100,35.0,Male,Orthopedics,Fracture,Dialysis,08-05-2024,2024-05-13,Dr. Verma,16249.31,Deceased,No
+P1101,23.0,Male,Cardiology,Heart Failure,Surgery,2024/12/10,2024-12-14,Dr. Gupta,25147.26,Deceased,
+P1102,51.0,Female,Oncology,Breast Cancer,ICU Care,2025-08-11,2025-08-12,Dr. Iyer,9917.17,Recovered,No
+P1103,76.0,Male,Emergency,Trauma,Surgery,2024-03-05,2024-03-06,Dr. Das,9424.31,Improved,No
+P1104,12.0,Male,General Medicine,Diabetes,Physiotherapy,2024-01-03,2024-01-06,Dr. Reddy,19967.77,Recovered,No
+P1105,41.0,Female,Pediatrics,Malnutrition,ICU Care,20-02-2024,2024-02-20,Dr. Kapoor,19424.59,Recovered,No
+P1106,42.0,Male,Orthopedics,Osteoarthritis,Surgery,2025/08/11,2025-08-13,Dr. Joshi,16126.21,Recovered,Yes
+P1107,54.0,Female,General Medicine,Diabetes,Surgery,2024-06-20,2024-06-20,Dr. Singh,16113.72,Deceased,No
+P1108,66.0,Female,Gynecology,Pregnancy Complication,ICU Care,2024-06-02,2024-06-03,Dr. Verma,8896.42,Recovered,No
+P1109,30.0,Male,cardiology,Arrhythmia,Minor Procedure,2025-03-07,2025-03-08,Dr. Iyer,11056.01,Improved,No
+P1110,56.0, MALE ,Oncology,Leukemia,Minor Procedure,03-04-2025,2025-04-21,Dr. Sharma,49627.17,Recovered,Yes
+P1111,18.0,Female,Cardiology,Heart Failure,Surgery,2025/05/31,2025-05-31,Dr. Nair,21592.12,Recovered,
+P1112,56.0,Female,Emergency,Poisoning,Medication,2024-04-25,2024-04-25,Dr. Nair,15608.04,Recovered,No
+P1113,23.0,Female,Pediatrics,Malnutrition,Dialysis,2025-06-25,2025-06-26,Dr. Gupta,13668.73,Referred,No
+P1114,31.0,Male,Gynecology,Infection,Dialysis,2025-07-03,2025-07-03,Dr. Nair,5604.08,Deceased,No
+P1115,37.0,Male,General Medicine,Pneumonia,Dialysis,22-05-2024,2024-06-10,Dr. Gupta,41511.78,Recovered,No
+P1116,59.0,Male,Emergency,Trauma,Minor Procedure,2025/07/31,2025-07-31,Dr. Gupta,15961.81,Recovered,
+P1117,64.0,Male,General Medicine,Diabetes,ICU Care,2024-04-26,2024-04-26,Dr. Khan,500.0,Recovered,No
+P1118,18.0,Male,Oncology,Leukemia,ICU Care,2024-09-10,2024-09-13,Dr. Singh,6098.76,Recovered,No
+P1119,51.0,Female,Oncology,Breast Cancer,Observation,2024-06-04,2024-06-05,Dr. Khan,11176.57,Deceased,No
+P1120,52.0,Male,Oncology,Lymphoma,Dialysis,27-07-2025,2025-07-31,Dr. Das,5300.0,Referred,No
+P1121,63.0, MALE ,emergency,Poisoning,Medication,2025/02/26,2025-03-01,Dr. Kapoor,14649.84,Improved,No
+P1122,68.0,Male,Oncology,Lung Cancer,Chemotherapy,2025-05-24,2025-05-24,Dr. Sharma,8096.76,Referred,No
+P1123,51.0,Female,Cardiology,Coronary Artery Disease,Dialysis,2025-07-25,2025-07-25,Dr. Singh,13666.21,Discharged,No
+P1124,85.0,Male,oncology,Leukemia,Minor Procedure,2025-08-03,,Dr. Sharma,22092.28,Referred,No
+P1125,24.0,Male,General Medicine,Anemia,Dialysis,11-03-2025,2025-03-16,Dr. Kapoor,25293.22,Referred,No
+P1126,50.0,Female,cardiology,Coronary Artery Disease,Chemotherapy,2025/04/07,2025-04-07,Dr. Khan,7595.03,Discharged,No
+P1127,23.0,Male,oncology,Lymphoma,Dialysis,2024-12-16,,Dr. Kapoor,20314.19,Recovered,No
+P1128,51.0,Female,Pediatrics,Viral Fever,Surgery,2024-06-20,2024-06-20,Dr. Reddy,21525.9,Improved,No
+P1129,67.0,Female,Gynecology,PCOS,Observation,2024-08-23,2024-08-23,Dr. Das,8604.85,Improved,No
+P1130,49.0,Female,Pediatrics,Viral Fever,Minor Procedure,04-10-2024,2024-10-07,Dr. Reddy,39413.46,Improved,Yes
+P1131,27.0,Female,Cardiology,Heart Failure,Physiotherapy,2024/09/17,2024-09-25,Dr. Das,19633.24,Recovered,No
+P1132,16.0,Male,Pediatrics,Asthma,Chemotherapy,2024-08-21,2024-08-26,Dr. Khan,12149.53,Discharged,No
+P1133,37.0,Male,Oncology,Lung Cancer,Chemotherapy,2025-04-13,2025-04-13,Dr. Joshi,11705.39,Improved,No
+P1134,25.0,Female,Orthopedics,Osteoarthritis,Physiotherapy,2025-08-16,2025-08-19,Dr. Khan,21687.08,Referred,No
+P1135,48.0,Female,Emergency,Cardiac Arrest,Dialysis,22-04-2024,2024-04-25,Dr. Kapoor,23214.06,Improved,No
+P1136,55.0,Female,Cardiology,Heart Failure,Physiotherapy,2025/07/26,2025-08-10,Dr. Joshi,26157.36,Recovered,No
+P1137,48.0,Male,Gynecology,Pregnancy Complication,Observation,2024-02-18,2024-02-20,Dr. Gupta,20055.77,Recovered,No
+P1138,42.0,Male,Cardiology,Arrhythmia,Dialysis,2025-08-18,2025-08-22,Dr. Joshi,18170.61,Recovered,No
+P1139,6.0, FEMALE ,Pediatrics,Bronchitis,Physiotherapy,2025-08-18,2025-08-21,Dr. Khan,24869.75,Discharged,No
+P1140,22.0,Male,Orthopedics,Spinal Injury,Medication,21-05-2024,2024-05-26,Dr. Sharma,25536.44,Recovered,No
+P1141,39.0, FEMALE ,Emergency,Poisoning,Chemotherapy,2024/10/15,2024-10-17,Dr. Reddy,18618.52,Deceased,No
+P1142,30.0,Female,orthopedics,Spinal Injury,Minor Procedure,2025-03-10,2025-03-14,Dr. Nair,20390.16,Improved,No
+P1143,25.0,Female,Pediatrics,Asthma,Surgery,2025-01-10,2025-01-10,Dr. Mehta,18675.98,Recovered,No
+P1144,65.0,Female,Orthopedics,Spinal Injury,Minor Procedure,2024-08-14,2024-08-14,Dr. Kapoor,19043.39,Improved,No
+P1145,45.0, FEMALE ,Emergency,Trauma,Physiotherapy,12-07-2025,2025-07-12,Dr. Verma,22654.86,Improved,No
+P1146,25.0, FEMALE ,Emergency,Cardiac Arrest,Dialysis,2025/06/03,2025-06-11,Dr. Nair,27988.79,Recovered,
+P1147,27.0, MALE ,Oncology,Lung Cancer,Dialysis,2024-09-25,2024-09-26,Dr. Reddy,19108.37,Recovered,No
+P1148,18.0,Female,General Medicine,Typhoid,Observation,2024-07-29,2024-08-03,Dr. Singh,29665.43,Referred,No
+P1149,60.0,Male,Orthopedics,Fracture,Physiotherapy,2024-11-02,2024-11-04,Dr. Sharma,27456.48,Improved,No
+P1150,54.0, MALE ,Gynecology,Infection,ICU Care,04-06-2024,2024-06-08,Dr. Gupta,11747.51,Recovered,No
+P1151,50.0, MALE ,Oncology,Lung Cancer,Dialysis,2025/04/04,2025-04-05,Dr. Khan,22172.48,Recovered,No
+P1152,40.0,Male,Emergency,Poisoning,Observation,2025-05-21,2025-05-23,Dr. Nair,20773.48,Improved,No
+P1153,10.0,Male,Cardiology,Heart Failure,Physiotherapy,2025-02-01,2025-02-01,Dr. Khan,19226.42,Deceased,No
+P1154,69.0,Male,General Medicine,Diabetes,Chemotherapy,2024-05-06,2024-05-09,Dr. Reddy,19517.68,Recovered,No
+P1155,64.0,Female,Oncology,Breast Cancer,Observation,19-07-2024,2024-07-28,Dr. Mehta,29808.75,Recovered,No
+P1156,24.0,Male,Oncology,Leukemia,Surgery,2025/07/03,2025-07-06,Dr. Singh,24862.96,Referred,No
+P1157,61.0,Male,Emergency,Poisoning,Dialysis,2024-09-18,2024-09-26,Dr. Iyer,26248.4,Improved,No
+P1158,38.0,Female,Oncology,Lung Cancer,Medication,2024-02-18,2024-02-18,Dr. Singh,8982.75,Improved,Yes
+P1159,83.0,Male,Neurology,Stroke,Observation,2024-07-01,2024-07-09,Dr. Singh,24114.71,Referred,No
+P1160,61.0,Female,Gynecology,Pregnancy Complication,Observation,27-10-2024,,Dr. Verma,25281.39,Improved,No
+P1161,,Female,Cardiology,Hypertension,Surgery,2024/11/27,2024-11-27,Dr. Iyer,13653.53,Improved,No
+P1162,56.0, MALE ,Pediatrics,Asthma,Dialysis,2025-05-28,2025-05-31,Dr. Sharma,25940.36,Improved,No
+P1163,81.0,Male,General Medicine,Anemia,Physiotherapy,2024-10-03,2024-10-07,Dr. Iyer,13836.21,Discharged,No
+P1164,39.0,Female,Gynecology,Fibroids,Chemotherapy,2025-07-13,2025-07-13,Dr. Singh,14400.71,Discharged,No
+P1165,41.0,Female,Orthopedics,Spinal Injury,Observation,22-02-2025,2025-02-23,Dr. Gupta,10489.97,Improved,No
+P1166,22.0,Male,Oncology,Lung Cancer,Dialysis,2025/01/10,2025-01-25,Dr. Das,33781.41,Improved,No
+P1167,58.0,Female,Orthopedics,Fracture,Observation,2025-07-02,2025-07-14,Dr. Sharma,26729.44,Recovered,No
+P1168,34.0,Male,Oncology,Breast Cancer,Chemotherapy,2024-10-31,2024-11-03,Dr. Kapoor,13187.96,Deceased,No
+P1169,51.0,Female,Cardiology,Heart Failure,Minor Procedure,2024-10-06,2024-11-07,Dr. Joshi,50536.71,Referred,No
+P1170,50.0,Male,oncology,Breast Cancer,ICU Care,12-06-2024,2024-06-21,Dr. Kapoor,17643.51,Improved,No
+P1171,52.0,Female,Orthopedics,Spinal Injury,Medication,2025/08/04,2025-08-04,Dr. Singh,14765.9,Improved,No
+P1172,43.0,Female,Neurology,Epilepsy,Medication,2025-04-09,2025-04-17,Dr. Singh,26884.43,Recovered,No
+P1173,62.0,Male,Gynecology,Infection,Chemotherapy,2024-05-26,2024-05-27,Dr. Kapoor,22513.07,Recovered,No
+P1174,42.0, MALE ,Cardiology,Coronary Artery Disease,Medication,2024-10-29,2024-11-16,Dr. Sharma,33748.23,Improved,Yes
+P1175,87.0, FEMALE ,Cardiology,Coronary Artery Disease,Surgery,18-01-2025,2025-01-22,Dr. Singh,26076.8,Deceased,No
+P1176,12.0,Male,General Medicine,Anemia,Physiotherapy,2024/11/17,2024-11-17,Dr. Gupta,8898.2,Improved,No
+P1177,36.0,Male,Cardiology,Coronary Artery Disease,Observation,2025-03-12,2025-03-12,Dr. Singh,3937.06,Improved,No
+P1178,66.0,Female,Orthopedics,Spinal Injury,Surgery,2024-02-22,2024-02-28,Dr. Singh,44277.28,Recovered,No
+P1179,38.0,Male,Emergency,Trauma,Physiotherapy,2024-08-28,2024-08-30,Dr. Mehta,18641.53,Recovered,No
+P1180,57.0, MALE ,Pediatrics,Bronchitis,Medication,20-05-2024,2024-05-22,Dr. Singh,16042.93,Recovered,No
+P1181,23.0,Female,neurology,Migraine,Minor Procedure,2024/04/10,2024-04-23,Dr. Nair,39067.88,Recovered,No
+P1182,69.0,Male,Orthopedics,Spinal Injury,Medication,2024-08-14,2024-08-15,Dr. Khan,13639.26,Improved,No
+P1183,47.0, FEMALE ,gynecology,Infection,Medication,2024-09-19,2024-09-19,Dr. Gupta,12280.68,Improved,Yes
+P1184,,Male,Orthopedics,Osteoarthritis,Physiotherapy,2025-06-08,2025-06-09,Dr. Mehta,8245.21,Improved,No
+P1185,36.0, FEMALE ,Pediatrics,Malnutrition,Chemotherapy,04-06-2024,2024-06-05,Dr. Gupta,13511.41,Recovered,No
+P1186,64.0, FEMALE ,Emergency,Poisoning,Medication,2025/06/02,2025-06-03,Dr. Singh,5388.43,Recovered,No
+P1187,32.0,Female,Neurology,Migraine,Minor Procedure,2025-05-03,2025-05-14,Dr. Khan,47459.02,Discharged,Yes
+P1188,61.0,Male,Cardiology,Hypertension,Observation,2025-07-24,2025-07-29,Dr. Kapoor,23014.3,Referred,No
+P1189,51.0, MALE ,General Medicine,Anemia,Dialysis,2025-03-13,2025-03-15,Dr. Sharma,22359.41,Improved,No
+P1190,58.0, FEMALE ,Oncology,Lung Cancer,Dialysis,03-10-2024,2024-10-16,Dr. Singh,32077.22,Recovered,No
+P1191,77.0,Female,Gynecology,Fibroids,Dialysis,2024/11/28,2024-11-30,Dr. Mehta,8610.38,Improved,No
+P1192,55.0,Female,Emergency,Burn Injury,Minor Procedure,2024-06-02,2024-06-02,Dr. Joshi,21075.1,Referred,No
+P1193,51.0,Female,Cardiology,Arrhythmia,Chemotherapy,2024-02-08,2024-02-14,Dr. Singh,30637.33,Recovered,No
+P1194,86.0,Male,Gynecology,Fibroids,Minor Procedure,2024-06-03,2024-06-03,Dr. Mehta,13023.79,Recovered,No
+P1195,68.0,Female,Oncology,Lung Cancer,Surgery,24-12-2024,2024-12-27,Dr. Joshi,13861.87,Recovered,No
+P1196,23.0,Female,Neurology,Migraine,Physiotherapy,2024/04/14,2024-04-15,Dr. Iyer,21867.37,Recovered,No
+P1197,16.0,Male,orthopedics,Spinal Injury,Physiotherapy,2025-02-08,2025-02-13,Dr. Khan,22709.17,Deceased,No
+P1198,69.0, FEMALE ,Emergency,Cardiac Arrest,Minor Procedure,2024-10-09,2024-10-16,Dr. Khan,14831.57,Recovered,No
+P1199,31.0,Male,General Medicine,Diabetes,Physiotherapy,2025-05-23,2025-05-25,Dr. Gupta,17673.22,Discharged,No
+P1200,10.0,Female,Emergency,Cardiac Arrest,Physiotherapy,17-06-2024,2024-06-24,Dr. Gupta,17979.48,Recovered,No
+P1201,81.0,Female,General Medicine,Diabetes,Medication,2024/09/28,2024-09-28,Dr. Sharma,18064.8,Recovered,No
+P1202,28.0, MALE ,Oncology,Breast Cancer,Dialysis,2024-04-11,2024-04-17,Dr. Sharma,26510.45,Recovered,No
+P1203,33.0,Other,Cardiology,Hypertension,ICU Care,2025-02-21,2025-02-27,Dr. Nair,13398.77,Recovered,No
+P1204,50.0, FEMALE ,Pediatrics,Bronchitis,Dialysis,2024-05-07,2024-05-16,Dr. Mehta,23214.1,Improved,No
+P1205,54.0, MALE ,Oncology,Leukemia,Observation,01-12-2024,2024-12-08,Dr. Kapoor,19191.72,Deceased,No
+P1206,45.0, MALE ,oncology,Lymphoma,Chemotherapy,2025/06/02,2025-06-03,Dr. Das,17014.89,Discharged,No
+P1207,30.0,Female,pediatrics,Asthma,Observation,2024-03-09,2024-03-09,Dr. Sharma,22455.84,Improved,No
+P1208,53.0,Male,General Medicine,Pneumonia,Surgery,2025-02-06,2025-02-12,Dr. Reddy,20855.25,Improved,No
+P1209,52.0,Female,Pediatrics,Viral Fever,ICU Care,2024-07-22,2024-07-22,Dr. Nair,34631.23,Discharged,Yes
+P1210,74.0,Male,Cardiology,Coronary Artery Disease,Medication,27-05-2024,2024-05-30,Dr. Gupta,28582.05,Recovered,No
+P1211,88.0, FEMALE ,Oncology,Lymphoma,Dialysis,2024/03/05,2024-03-05,Dr. Mehta,7179.5,Improved,No
+P1212,42.0,Male,Emergency,Trauma,Surgery,2024-05-16,2024-05-18,Dr. Das,21379.88,Recovered,No
+P1213,78.0,Female,Emergency,Trauma,Observation,2025-01-01,,Dr. Singh,12260.43,Referred,Yes
+P1214,40.0,Male,Pediatrics,Malnutrition,ICU Care,2025-07-28,2025-07-29,Dr. Joshi,21782.22,Recovered,No
+P1215,73.0, FEMALE ,Emergency,Trauma,Dialysis,18-05-2025,2025-05-18,Dr. Das,20450.72,Recovered,No
+P1216,64.0,Female,General Medicine,Diabetes,ICU Care,2025/07/21,2025-07-27,Dr. Kapoor,20303.38,Improved,No
+P1217,31.0, FEMALE ,Orthopedics,Fracture,Surgery,2024-07-23,2024-07-24,Dr. Mehta,16232.74,Recovered,No
+P1218,61.0, FEMALE ,Oncology,Breast Cancer,Surgery,2024-01-21,2024-01-26,Dr. Nair,25371.71,Referred,Yes
+P1219,56.0,Male,Gynecology,Pregnancy Complication,Chemotherapy,2024-11-06,2024-11-06,Dr. Mehta,19851.42,Deceased,No
+P1220,48.0,Male,Cardiology,Coronary Artery Disease,Chemotherapy,17-09-2024,2024-09-21,Dr. Khan,21117.24,Recovered,No
+P1221,31.0,Male,Gynecology,Pregnancy Complication,Surgery,2025/03/25,2025-03-28,Dr. Joshi,26305.96,Improved,Yes
+P1222,42.0,Male,Orthopedics,Spinal Injury,ICU Care,2024-01-11,2024-01-12,Dr. Sharma,11456.59,Improved,No
+P1223,55.0,Male,Emergency,Poisoning,Chemotherapy,2025-03-24,2025-03-24,Dr. Nair,500.0,Improved,No
+P1224,55.0,Female,Oncology,Lung Cancer,Surgery,2024-10-31,2024-11-04,Dr. Kapoor,30474.8,Referred,No
+P1225,43.0,Female,Gynecology,Pregnancy Complication,Chemotherapy,02-04-2024,2024-04-08,Dr. Iyer,,Recovered,No
+P1226,61.0,Male,orthopedics,Ligament Tear,Chemotherapy,2025/01/18,2025-01-18,Dr. Gupta,500.0,Discharged,No
+P1227,32.0,Male,Oncology,Leukemia,Physiotherapy,2024-01-03,2024-01-04,Dr. Das,14723.8,Deceased,No
+P1228,30.0,Female,Emergency,Cardiac Arrest,Surgery,2025-04-26,2025-05-01,Dr. Khan,21655.96,Improved,No
+P1229,22.0,Male,Oncology,Leukemia,Surgery,2025-08-05,2025-08-09,Dr. Reddy,6921.51,Referred,No
+P1230,32.0,Male,Oncology,Breast Cancer,ICU Care,23-09-2024,2024-09-24,Dr. Sharma,8135.56,Recovered,No
+P1231,63.0,Female,Emergency,Poisoning,Observation,2024/11/13,2024-11-19,Dr. Reddy,13411.59,Recovered,No
+P1232,59.0,Male,General Medicine,Typhoid,Medication,2025-03-12,2025-03-18,Dr. Reddy,28276.37,Recovered,No
+P1233,52.0,Male,Neurology,Stroke,Chemotherapy,2025-05-31,2025-06-03,Dr. Gupta,22364.12,Referred,No
+P1234,60.0,Other,oncology,Lymphoma,Medication,2025-07-03,2025-07-03,Dr. Iyer,19899.75,Recovered,No
+P1235,57.0,Male,Neurology,Epilepsy,Minor Procedure,22-05-2025,2025-05-26,Dr. Reddy,30431.47,Improved,No
+P1236,28.0,Female,Oncology,Breast Cancer,Observation,2025/01/17,2025-01-22,Dr. Reddy,24269.32,Improved,No
+P1237,45.0,Female,Orthopedics,Spinal Injury,Physiotherapy,2024-04-22,2024-04-24,Dr. Reddy,23122.91,Recovered,No
+P1238,53.0,Male,Cardiology,Hypertension,Chemotherapy,2024-06-30,2024-07-01,Dr. Verma,,Referred,No
+P1239,45.0, MALE ,Neurology,Stroke,Observation,2024-10-22,2024-10-28,Dr. Gupta,26665.12,Improved,No
+P1240,48.0,Male,General Medicine,Anemia,Physiotherapy,08-01-2024,2024-01-08,Dr. Singh,14148.65,Referred,No
+P1241,50.0,Male,emergency,Trauma,ICU Care,2024/06/27,2024-06-27,Dr. Reddy,21562.75,Referred,No
+P1242,41.0, MALE ,General Medicine,Diabetes,Dialysis,2025-05-08,2025-05-09,Dr. Mehta,3811.05,Recovered,No
+P1243,36.0,Male,Gynecology,Fibroids,Surgery,2024-04-19,2024-04-22,Dr. Gupta,27323.47,Recovered,Yes
+P1244,,Female,Orthopedics,Ligament Tear,Observation,2025-01-09,2025-01-13,Dr. Nair,22714.56,Improved,No
+P1245,22.0,Female,Cardiology,Arrhythmia,ICU Care,15-04-2024,2024-04-16,Dr. Nair,12164.03,Discharged,No
+P1246,59.0, FEMALE ,Pediatrics,Asthma,ICU Care,2024/03/22,2024-03-24,Dr. Khan,33051.35,Improved,No
+P1247,46.0,Male,Oncology,Breast Cancer,Physiotherapy,2024-08-16,2024-08-18,Dr. Gupta,31219.86,Deceased,No
+P1248,49.0,Female,Neurology,Parkinson's Disease,Surgery,2024-08-24,2024-08-26,Dr. Iyer,24029.68,Recovered,No
+P1249,31.0,Male,oncology,Leukemia,Surgery,2024-11-03,2024-11-07,Dr. Sharma,14385.37,Referred,No
+P1250,47.0,Female,cardiology,Hypertension,Chemotherapy,29-09-2024,2024-09-30,Dr. Nair,20797.61,Recovered,No
+P1251,37.0,Male,Emergency,Trauma,Medication,2025/05/12,,Dr. Khan,20463.91,Improved,Yes
+P1252,57.0,Male,Pediatrics,Asthma,Minor Procedure,2025-02-20,2025-02-27,Dr. Singh,29459.15,Improved,No
+P1253,21.0,Female,Orthopedics,Osteoarthritis,Dialysis,2024-05-18,2024-05-21,Dr. Reddy,23447.08,Recovered,Yes
+P1254,55.0,Female,Cardiology,Arrhythmia,ICU Care,2025-01-05,2025-01-06,Dr. Reddy,17766.76,Referred,No
+P1255,54.0,Male,Neurology,Parkinson's Disease,Minor Procedure,27-02-2024,2024-02-29,Dr. Das,32982.53,Recovered,
+P1256,57.0, MALE ,Cardiology,Arrhythmia,Dialysis,2025/04/04,2025-04-04,Dr. Mehta,13475.98,Recovered,Yes
+P1257,,Female,general medicine,Typhoid,Observation,2024-03-13,2024-03-18,Dr. Mehta,33168.05,Recovered,No
+P1258,67.0, MALE ,Emergency,Poisoning,Medication,2024-05-19,2024-05-28,Dr. Khan,16949.65,Referred,No
+P1259,53.0,Female,General Medicine,Diabetes,Observation,2024-05-22,2024-06-02,Dr. Nair,23047.63,Discharged,No
+P1260,11.0,Female,General Medicine,Anemia,ICU Care,10-07-2024,,Dr. Reddy,18119.63,Discharged,No
+P1261,46.0, MALE ,Cardiology,Arrhythmia,Chemotherapy,2025/05/28,2025-06-02,Dr. Gupta,19302.33,Referred,Yes
+P1262,14.0, FEMALE ,Orthopedics,Fracture,ICU Care,2025-05-09,2025-05-09,Dr. Sharma,16007.87,Discharged,No
+P1263,50.0,Female,General Medicine,Pneumonia,ICU Care,2025-06-12,2025-06-15,Dr. Gupta,16274.31,Referred,No
+P1264,48.0,Male,Gynecology,Fibroids,Minor Procedure,2024-02-29,2024-02-29,Dr. Verma,18593.75,Improved,No
+P1265,76.0,Female,Oncology,Leukemia,Surgery,18-01-2025,,Dr. Kapoor,16757.62,Improved,No
+P1266,49.0,Male,Neurology,Epilepsy,Minor Procedure,2024/03/05,2024-03-07,Dr. Kapoor,30538.21,Recovered,No
+P1267,45.0,Female,Gynecology,Pregnancy Complication,Physiotherapy,2024-07-12,2024-07-15,Dr. Nair,5989.19,Improved,No
+P1268,21.0, FEMALE ,Orthopedics,Osteoarthritis,Observation,2024-07-15,2024-07-21,Dr. Khan,7700.0,Improved,No
+P1269,8.0, MALE ,Emergency,Cardiac Arrest,Observation,2025-04-01,,Dr. Sharma,22277.7,Recovered,No
+P1270,74.0,Female,General Medicine,Pneumonia,Surgery,17-06-2025,2025-06-17,Dr. Sharma,3253.31,Recovered,Yes
+P1271,0.0,Male,Oncology,Leukemia,Medication,2024/03/09,2024-03-10,Dr. Joshi,26290.54,Referred,Yes
+P1272,37.0,Female,neurology,Parkinson's Disease,Medication,2024-02-17,2024-02-17,Dr. Iyer,10941.83,Recovered,No
+P1273,61.0, FEMALE ,general medicine,Diabetes,ICU Care,2024-12-29,2024-12-30,Dr. Singh,7800.97,Recovered,No
+P1274,35.0, MALE ,gynecology,Infection,Dialysis,2024-01-12,2024-01-14,Dr. Kapoor,12864.1,Recovered,No
+P1275,6.0, FEMALE ,Emergency,Trauma,Physiotherapy,28-06-2024,2024-06-30,Dr. Nair,11996.15,Recovered,No
+P1276,76.0,Female,Pediatrics,Asthma,Observation,2024/08/11,2024-08-15,Dr. Mehta,12924.0,Recovered,No
+P1277,25.0,Female,emergency,Burn Injury,Observation,2025-03-16,,Dr. Verma,15882.07,Recovered,No
+P1278,62.0,Male,Pediatrics,Malnutrition,Surgery,2025-05-04,2025-05-10,Dr. Verma,36836.96,Improved,No
+P1279,31.0,Female,General Medicine,Pneumonia,Physiotherapy,2024-09-01,2024-09-03,Dr. Kapoor,14260.56,Improved,No
+P1280,34.0, MALE ,Emergency,Poisoning,Medication,17-04-2024,2024-04-17,Dr. Verma,12828.35,Recovered,No
+P1281,41.0,Female,Cardiology,Heart Failure,Medication,2025/01/15,2025-01-17,Dr. Khan,20640.32,Recovered,
+P1282,68.0,Female,Gynecology,PCOS,Dialysis,2024-11-17,2024-11-19,Dr. Das,21225.62,Referred,No
+P1283,43.0, FEMALE ,Emergency,Cardiac Arrest,Dialysis,2024-06-04,2024-06-04,Dr. Singh,13418.26,Discharged,No
+P1284,62.0,Female,Emergency,Cardiac Arrest,Chemotherapy,2024-12-21,2024-12-24,Dr. Khan,14621.89,Recovered,No
+P1285,58.0, MALE ,General Medicine,Typhoid,Surgery,30-01-2025,2025-01-31,Dr. Reddy,31729.74,Recovered,No
+P1286,26.0,Male,Neurology,Epilepsy,Physiotherapy,2024/02/12,2024-02-12,Dr. Reddy,25843.54,Recovered,No
+P1287,36.0,Male,General Medicine,Typhoid,Dialysis,2025-05-22,2025-05-23,Dr. Joshi,1700.0,Discharged,No
+P1288,78.0, MALE ,Emergency,Poisoning,Physiotherapy,2025-03-12,2025-03-13,Dr. Kapoor,8635.94,Referred,No
+P1289,58.0,Male,Pediatrics,Malnutrition,Minor Procedure,2024-04-11,2024-04-11,Dr. Khan,23773.65,Improved,No
+P1290,48.0,Male,Emergency,Burn Injury,Physiotherapy,17-03-2024,2024-03-20,Dr. Iyer,11367.45,Recovered,No
+P1291,22.0,Male,Orthopedics,Spinal Injury,Dialysis,2025/07/30,2025-08-14,Dr. Kapoor,34085.06,Discharged,Yes
+P1292,24.0,Male,Gynecology,Infection,Dialysis,2024-09-25,2024-09-30,Dr. Mehta,30840.0,Recovered,No
+P1293,28.0,Male,Emergency,Trauma,Observation,2025-06-21,2025-06-27,Dr. Singh,21693.01,Recovered,No
+P1294,48.0,Male,Oncology,Lymphoma,Dialysis,2024-09-02,2024-09-06,Dr. Das,23886.9,Recovered,No
+P1295,29.0,Male,Orthopedics,Spinal Injury,Minor Procedure,02-03-2025,2025-03-06,Dr. Mehta,17709.37,Recovered,No
+P1296,54.0,Male,Emergency,Burn Injury,Surgery,2024/07/05,2024-07-06,Dr. Kapoor,35092.89,Recovered,No
+P1297,56.0,Male,Emergency,Burn Injury,Medication,2024-09-09,,Dr. Joshi,8491.76,Referred,
+P1298,33.0,Male,Neurology,Stroke,Physiotherapy,2024-09-02,2024-09-02,Dr. Nair,21754.27,Recovered,No
+P1299,32.0,Male,Cardiology,Heart Failure,ICU Care,2025-01-12,2025-01-14,Dr. Mehta,,Recovered,No
+P1300,67.0,Male,Emergency,Cardiac Arrest,Surgery,11-08-2024,2024-08-11,Dr. Das,30482.56,Recovered,No
+P1301,56.0,Female,Emergency,Burn Injury,Surgery,2024/12/04,2024-12-09,Dr. Khan,9411.28,Recovered,Yes
+P1302,48.0, MALE ,gynecology,Fibroids,Minor Procedure,2024-01-16,2024-01-19,Dr. Sharma,26788.25,Recovered,No
+P1303,43.0,Female,General Medicine,Anemia,ICU Care,2025-01-03,2025-01-03,Dr. Reddy,14352.97,Recovered,No
+P1304,68.0,Female,general medicine,Anemia,Dialysis,2024-11-10,2024-11-10,Dr. Mehta,26090.8,Discharged,No
+P1305,19.0,Female,Gynecology,Infection,ICU Care,07-03-2025,2025-03-07,Dr. Kapoor,14701.5,Recovered,No
+P1306,47.0,Female,Neurology,Stroke,Minor Procedure,2024/02/04,2024-02-05,Dr. Gupta,16564.72,Referred,No
+P1307,51.0, FEMALE ,Pediatrics,Malnutrition,Chemotherapy,2024-10-15,2024-10-22,Dr. Nair,25656.02,Recovered,No
+P1308,55.0,Male,Neurology,Parkinson's Disease,ICU Care,2025-07-11,2025-07-11,Dr. Das,28044.66,Improved,No
+P1309,95.0,Male,orthopedics,Ligament Tear,Surgery,2025-04-07,2025-04-07,Dr. Khan,4134.31,Recovered,No
+P1310,39.0,Male,Cardiology,Arrhythmia,Medication,16-06-2025,2025-06-21,Dr. Joshi,,Improved,No
+P1311,27.0,Female,General Medicine,Typhoid,Observation,2024/03/15,2024-03-18,Dr. Mehta,18105.28,Deceased,No
+P1312,76.0, FEMALE ,Cardiology,Heart Failure,ICU Care,2024-08-08,2024-08-14,Dr. Verma,18690.03,Improved,No
+P1313,63.0, FEMALE ,Orthopedics,Osteoarthritis,Observation,2024-02-17,2024-02-17,Dr. Singh,20994.93,Referred,No
+P1314,83.0,Female,Gynecology,Fibroids,Minor Procedure,2024-03-09,2024-03-11,Dr. Iyer,23432.61,Recovered,No
+P1315,45.0,Male,Oncology,Leukemia,Minor Procedure,29-04-2025,2025-04-29,Dr. Kapoor,24204.86,Discharged,No
+P1316,36.0,Male,Emergency,Trauma,ICU Care,2024/07/24,2024-07-25,Dr. Gupta,8973.11,Recovered,No
+P1317,14.0,Female,Pediatrics,Bronchitis,ICU Care,2024-11-20,2024-11-21,Dr. Iyer,11137.96,Recovered,
+P1318,39.0,Male,Emergency,Poisoning,Chemotherapy,2025-04-11,2025-04-17,Dr. Nair,25905.08,Referred,No
+P1319,37.0,Male,Gynecology,PCOS,Physiotherapy,2024-08-02,2024-08-09,Dr. Gupta,,Recovered,Yes
+P1320,37.0,Female,General Medicine,Anemia,Dialysis,09-08-2024,2024-08-20,Dr. Khan,33736.96,Improved,No
+P1321,37.0,Female,Emergency,Burn Injury,Medication,2024/01/01,2024-01-03,Dr. Das,25799.95,Improved,No
+P1322,29.0, FEMALE ,Gynecology,Fibroids,Surgery,2025-01-06,2025-01-16,Dr. Verma,12500.0,Recovered,Yes
+P1323,26.0,Male,Neurology,Stroke,Dialysis,2025-07-15,2025-07-18,Dr. Khan,11904.63,Discharged,No
+P1324,65.0, FEMALE ,Pediatrics,Asthma,Medication,2024-12-14,2024-12-16,Dr. Reddy,16134.77,Improved,No
+P1325,54.0,Male,Oncology,Breast Cancer,Surgery,22-01-2024,2024-01-22,Dr. Gupta,23558.17,Deceased,No
+P1326,16.0,Female,Gynecology,Infection,Dialysis,2024/06/13,,Dr. Das,11730.91,Referred,No
+P1327,43.0,Female,Cardiology,Hypertension,Dialysis,2024-08-03,2024-08-04,Dr. Verma,15794.33,Recovered,Yes
+P1328,62.0,Female,Oncology,Lymphoma,Surgery,2024-01-18,2024-01-20,Dr. Joshi,26321.33,Referred,No
+P1329,,Male,Emergency,Cardiac Arrest,Observation,2025-08-04,2025-08-05,Dr. Joshi,16340.91,Referred,No
+P1330,47.0, MALE ,Gynecology,Fibroids,Chemotherapy,05-03-2024,2024-03-17,Dr. Gupta,20468.76,Referred,No
+P1331,67.0,Female,Orthopedics,Osteoarthritis,Surgery,2025/06/26,2025-06-27,Dr. Iyer,6606.9,Recovered,No
+P1332,56.0, FEMALE ,General Medicine,Diabetes,Surgery,2024-11-16,2024-11-28,Dr. Das,,Referred,
+P1333,17.0,Male,Oncology,Leukemia,Chemotherapy,2024-04-17,2024-04-18,Dr. Kapoor,3397.83,Referred,No
+P1334,32.0,Female,General Medicine,Pneumonia,Medication,2025-05-15,2025-05-17,Dr. Khan,22715.1,Recovered,No
+P1335,92.0,Male,Oncology,Lung Cancer,Medication,20-07-2025,2025-07-27,Dr. Mehta,24689.33,Referred,No
+P1336,20.0, MALE ,Emergency,Poisoning,Dialysis,2024/02/12,2024-02-12,Dr. Kapoor,6136.14,Recovered,No
+P1337,77.0,Male,Orthopedics,Ligament Tear,Surgery,2024-02-25,2024-02-28,Dr. Nair,19892.52,Recovered,No
+P1338,30.0,Female,Gynecology,Fibroids,Medication,2024-03-14,2024-03-19,Dr. Verma,19101.75,Recovered,No
+P1339,51.0,Female,Pediatrics,Viral Fever,Chemotherapy,2024-09-29,2024-09-29,Dr. Verma,28228.94,Discharged,Yes
+P1340,32.0,Female,Pediatrics,Asthma,Surgery,07-02-2025,2025-02-10,Dr. Mehta,19482.95,Recovered,No
+P1341,47.0,Female,Gynecology,Pregnancy Complication,Physiotherapy,2024/05/10,2024-05-11,Dr. Singh,22996.9,Discharged,No
+P1342,33.0,Female,General Medicine,Anemia,Minor Procedure,2025-02-11,2025-02-18,Dr. Khan,22359.52,Referred,No
+P1343,43.0,Female,Orthopedics,Osteoarthritis,Medication,2024-07-17,2024-07-19,Dr. Kapoor,14981.63,Improved,No
+P1344,32.0,Male,General Medicine,Typhoid,Surgery,2024-10-08,,Dr. Khan,16597.52,Discharged,No
+P1345,7.0,Male,Gynecology,PCOS,Physiotherapy,26-05-2025,2025-06-09,Dr. Gupta,38713.95,Recovered,No
+P1346,46.0,Male,Gynecology,Fibroids,Chemotherapy,2024/03/24,2024-04-01,Dr. Mehta,23445.7,Recovered,No
+P1347,53.0,Male,Oncology,Lymphoma,ICU Care,2024-05-28,2024-06-04,Dr. Verma,24965.39,Referred,No
+P1348,65.0, FEMALE ,General Medicine,Pneumonia,Dialysis,2025-05-30,2025-05-30,Dr. Singh,23094.78,Improved,Yes
+P1349,49.0, FEMALE ,pediatrics,Viral Fever,Dialysis,2024-01-02,2024-01-05,Dr. Gupta,4100.0,Referred,No
+P1350,3.0,Male,General Medicine,Pneumonia,Surgery,20-01-2024,2024-01-30,Dr. Gupta,27227.66,Referred,No
+P1351,38.0,Female,Orthopedics,Spinal Injury,Surgery,2024/09/04,2024-09-04,Dr. Das,875.34,Deceased,No
+P1352,43.0,Male,orthopedics,Osteoarthritis,Surgery,2024-01-25,2024-01-25,Dr. Gupta,10367.01,Recovered,No
+P1353,76.0,Female,General Medicine,Anemia,Dialysis,2024-11-04,2024-11-04,Dr. Sharma,21417.03,Recovered,Yes
+P1354,12.0,Female,Orthopedics,Fracture,Physiotherapy,2024-04-21,2024-04-24,Dr. Kapoor,20997.18,Recovered,No
+P1355,39.0, FEMALE ,Orthopedics,Ligament Tear,Observation,08-10-2024,2024-10-15,Dr. Mehta,22672.57,Recovered,No
+P1356,63.0,Male,Emergency,Burn Injury,ICU Care,2024/02/09,2024-02-11,Dr. Reddy,5683.18,Recovered,
+P1357,33.0,Male,gynecology,Pregnancy Complication,Chemotherapy,2024-05-23,,Dr. Gupta,24154.69,Improved,No
+P1358,48.0,Female,Orthopedics,Osteoarthritis,Minor Procedure,2024-08-13,2024-08-18,Dr. Reddy,24339.16,Recovered,No
+P1359,25.0,Female,General Medicine,Pneumonia,Observation,2024-08-08,2024-08-09,Dr. Reddy,7485.2,Deceased,No
+P1360,57.0,Male,Neurology,Epilepsy,Observation,03-03-2024,2024-03-07,Dr. Reddy,7283.34,Recovered,No
+P1361,64.0,Female,Cardiology,Heart Failure,Medication,2024/09/07,2024-09-07,Dr. Khan,16660.83,Recovered,No
+P1362,43.0,Female,Emergency,Poisoning,ICU Care,2024-08-26,2024-08-27,Dr. Das,18903.66,Improved,No
+P1363,25.0,Female,Pediatrics,Malnutrition,Observation,2024-08-01,,Dr. Nair,18369.16,Improved,No
+P1364,,Female,Orthopedics,Fracture,Chemotherapy,2024-11-28,2024-12-02,Dr. Khan,23069.82,Deceased,Yes
+P1365,43.0, OTHER ,gynecology,PCOS,ICU Care,23-10-2024,2024-10-23,Dr. Reddy,22805.43,Recovered,Yes
+P1366,18.0, FEMALE ,Orthopedics,Fracture,Chemotherapy,2025/07/27,,Dr. Das,32875.11,Improved,No
+P1367,58.0,Female,General Medicine,Diabetes,Minor Procedure,2024-03-11,2024-03-12,Dr. Reddy,17660.23,Recovered,No
+P1368,37.0,Female,gynecology,Pregnancy Complication,Observation,2024-07-11,2024-07-14,Dr. Verma,28082.96,Discharged,No
+P1369,38.0,Male,Neurology,Migraine,Chemotherapy,2025-05-11,2025-05-20,Dr. Gupta,25998.11,Improved,No
+P1370,43.0, MALE ,Oncology,Lymphoma,Dialysis,22-07-2024,2024-07-29,Dr. Singh,22219.84,Recovered,No
+P1371,74.0,Male,Gynecology,Infection,Medication,2024/09/21,2024-09-27,Dr. Joshi,21574.15,Recovered,No
+P1372,49.0,Female,Pediatrics,Asthma,Surgery,2024-05-25,2024-06-01,Dr. Nair,19742.72,Recovered,No
+P1373,67.0,Female,Cardiology,Arrhythmia,Surgery,2025-05-08,2025-05-08,Dr. Das,32486.24,Recovered,Yes
+P1374,13.0,Female,Oncology,Lung Cancer,Observation,2024-11-06,2024-11-06,Dr. Nair,5231.38,Recovered,No
+P1375,43.0,Female,Orthopedics,Fracture,ICU Care,14-07-2024,,Dr. Gupta,2900.0,Improved,No
+P1376,44.0,Male,general medicine,Typhoid,Observation,2024/03/14,2024-03-14,Dr. Gupta,8857.37,Referred,Yes
+P1377,32.0,Male,Oncology,Leukemia,Observation,2024-10-03,2024-10-04,Dr. Das,22055.64,Recovered,No
+P1378,69.0,Male,Cardiology,Hypertension,Minor Procedure,2025-08-11,2025-08-13,Dr. Reddy,8786.57,Discharged,No
+P1379,0.0, FEMALE ,Oncology,Breast Cancer,Dialysis,2024-09-24,2024-09-27,Dr. Nair,11205.63,Improved,No
+P1380,5.0,Female,Neurology,Parkinson's Disease,ICU Care,26-06-2025,2025-06-27,Dr. Nair,15537.11,Deceased,No
+P1381,50.0,Male,Neurology,Epilepsy,Surgery,2024/03/10,2024-03-11,Dr. Reddy,22566.85,Improved,Yes
+P1382,35.0, MALE ,General Medicine,Pneumonia,Surgery,2025-04-23,2025-04-24,Dr. Mehta,3201.75,Discharged,No
+P1383,32.0,Male,Emergency,Trauma,Surgery,2024-07-07,2024-07-07,Dr. Iyer,11765.1,Recovered,No
+P1384,78.0,Male,Neurology,Stroke,Surgery,2024-01-03,2024-01-09,Dr. Das,31044.9,Improved,No
+P1385,34.0,Female,Emergency,Burn Injury,Surgery,17-10-2024,2024-10-21,Dr. Verma,19226.82,Discharged,No
+P1386,57.0,Female,Pediatrics,Bronchitis,ICU Care,2025/05/16,2025-05-26,Dr. Kapoor,24999.53,Recovered,No
+P1387,44.0,Female,Gynecology,Pregnancy Complication,Medication,2025-02-24,2025-02-24,Dr. Das,17966.46,Recovered,No
+P1388,56.0,Female,General Medicine,Diabetes,ICU Care,2024-07-18,,Dr. Joshi,31241.84,Referred,No
+P1389,67.0,Male,Oncology,Lung Cancer,Medication,2025-07-02,,Dr. Mehta,17372.62,Recovered,Yes
+P1390,58.0,Male,Neurology,Migraine,Physiotherapy,07-08-2024,2024-08-12,Dr. Sharma,23557.87,Improved,No
+P1391,70.0, FEMALE ,Oncology,Leukemia,Minor Procedure,2024/01/06,2024-01-09,Dr. Khan,22953.76,Recovered,
+P1392,, FEMALE ,Pediatrics,Viral Fever,Surgery,2025-04-22,2025-04-22,Dr. Iyer,20522.13,Recovered,No
+P1393,54.0,Female,Neurology,Migraine,Surgery,2024-08-30,2024-08-31,Dr. Das,9136.28,Recovered,No
+P1394,56.0,Female,Emergency,Burn Injury,Observation,2024-11-10,2024-11-12,Dr. Verma,14580.61,Recovered,No
+P1395,41.0, MALE ,Pediatrics,Bronchitis,Chemotherapy,30-06-2025,2025-07-01,Dr. Khan,8897.51,Discharged,No
+P1396,39.0,Male,Orthopedics,Spinal Injury,Minor Procedure,2025/06/17,2025-06-18,Dr. Das,6291.49,Recovered,No
+P1397,47.0,Female,Neurology,Parkinson's Disease,Medication,2025-05-28,2025-05-28,Dr. Joshi,15695.76,Discharged,No
+P1398,42.0,Female,Oncology,Lung Cancer,Chemotherapy,2025-03-08,2025-03-09,Dr. Khan,14298.12,Recovered,No
+P1399,,Female,Gynecology,Fibroids,Medication,2024-09-26,,Dr. Gupta,34515.25,Recovered,No
+P1400,37.0, OTHER ,Pediatrics,Viral Fever,Observation,03-06-2025,2025-06-05,Dr. Iyer,19956.74,Recovered,Yes
+P1401,21.0,Female,orthopedics,Osteoarthritis,Minor Procedure,2025/05/29,2025-06-01,Dr. Kapoor,16212.75,Recovered,No
+P1402,29.0, FEMALE ,Oncology,Lung Cancer,Chemotherapy,2024-04-15,2024-04-19,Dr. Iyer,24178.42,Referred,No
+P1403,21.0, MALE ,Neurology,Parkinson's Disease,Surgery,2025-04-28,2025-05-01,Dr. Das,33252.98,Recovered,No
+P1404,63.0,Male,Cardiology,Arrhythmia,Physiotherapy,2024-11-24,2024-11-24,Dr. Iyer,24943.31,Recovered,No
+P1405,58.0,Male,Cardiology,Hypertension,Surgery,16-08-2024,2024-08-21,Dr. Reddy,16418.55,Deceased,No
+P1406,15.0,Female,Emergency,Trauma,Dialysis,2024/01/18,2024-01-18,Dr. Verma,25518.52,Referred,No
+P1407,40.0,Female,Gynecology,Infection,ICU Care,2025-03-21,2025-03-22,Dr. Singh,21212.91,Improved,No
+P1408,, FEMALE ,Oncology,Leukemia,Physiotherapy,2024-09-07,2024-09-07,Dr. Gupta,14161.26,Improved,No
+P1409,19.0,Female,Orthopedics,Ligament Tear,Chemotherapy,2024-11-24,2024-11-24,Dr. Mehta,20852.81,Recovered,
+P1410,53.0,Male,Neurology,Epilepsy,Medication,21-12-2024,2025-01-12,Dr. Iyer,44508.59,Recovered,No
+P1411,55.0,Female,Neurology,Parkinson's Disease,Medication,2025/06/24,,Dr. Sharma,25180.56,Discharged,No
+P1412,69.0,Male,Gynecology,Infection,ICU Care,2024-12-21,2024-12-21,Dr. Reddy,23818.31,Discharged,Yes
+P1413,45.0,Female,cardiology,Coronary Artery Disease,Chemotherapy,2025-02-26,2025-03-02,Dr. Khan,17611.99,Recovered,No
+P1414,53.0,Female,Orthopedics,Fracture,Observation,2024-01-26,2024-01-28,Dr. Reddy,9704.92,Recovered,Yes
+P1415,77.0,Female,general medicine,Pneumonia,Chemotherapy,12-04-2025,2025-04-14,Dr. Joshi,15119.25,Recovered,Yes
+P1416,34.0,Male,Gynecology,Infection,Dialysis,2024/06/20,2024-06-20,Dr. Mehta,17359.77,Referred,No
+P1417,21.0, FEMALE ,Pediatrics,Asthma,Medication,2025-03-28,2025-03-28,Dr. Nair,12977.89,Discharged,No
+P1418,33.0,Female,Pediatrics,Asthma,Physiotherapy,2024-12-24,2024-12-25,Dr. Das,24801.44,Improved,No
+P1419,49.0,Male,Cardiology,Heart Failure,Minor Procedure,2024-07-20,2024-07-25,Dr. Singh,18515.14,Recovered,No
+P1420,76.0, FEMALE ,Neurology,Parkinson's Disease,Medication,14-10-2024,2024-10-15,Dr. Nair,14139.59,Recovered,No
+P1421,25.0, MALE ,Emergency,Trauma,Dialysis,2024/01/26,2024-02-01,Dr. Singh,26685.74,Recovered,No
+P1422,44.0,Male,Emergency,Poisoning,Observation,2024-01-25,2024-01-26,Dr. Iyer,23117.1,Deceased,No
+P1423,79.0, FEMALE ,Emergency,Cardiac Arrest,Observation,2025-08-21,2025-08-21,Dr. Khan,22370.54,Recovered,No
+P1424,34.0, MALE ,Neurology,Stroke,Physiotherapy,2025-05-18,2025-06-02,Dr. Kapoor,35726.94,Recovered,Yes
+P1425,43.0,Male,Pediatrics,Malnutrition,Minor Procedure,21-10-2024,2024-10-21,Dr. Mehta,31798.07,Improved,No
+P1426,24.0,Male,Orthopedics,Fracture,ICU Care,2024/08/30,2024-08-31,Dr. Nair,12980.23,Improved,Yes
+P1427,31.0,Male,General Medicine,Anemia,ICU Care,2024-06-06,2024-06-12,Dr. Das,29942.61,Recovered,No
+P1428,29.0, FEMALE ,Pediatrics,Viral Fever,Surgery,2024-12-28,2024-12-28,Dr. Verma,27876.17,Improved,No
+P1429,39.0, FEMALE ,Oncology,Lymphoma,Minor Procedure,2025-04-19,2025-04-29,Dr. Kapoor,22926.66,Recovered,Yes
+P1430,34.0,Female,Oncology,Lung Cancer,Observation,30-04-2025,2025-05-17,Dr. Iyer,46002.21,Improved,No
+P1431,78.0, FEMALE ,Emergency,Burn Injury,Observation,2025/03/30,2025-03-30,Dr. Mehta,17441.95,Recovered,No
+P1432,43.0,Male,Gynecology,PCOS,Dialysis,2024-07-09,2024-07-10,Dr. Das,24409.14,Discharged,No
+P1433,89.0,Male,Orthopedics,Fracture,Minor Procedure,2025-01-01,2025-01-01,Dr. Iyer,24594.69,Recovered,No
+P1434,66.0,Female,General Medicine,Anemia,Dialysis,2025-07-22,2025-07-22,Dr. Nair,8155.85,Recovered,Yes
+P1435,49.0,Male,Gynecology,Infection,Medication,22-08-2024,2024-08-25,Dr. Khan,8948.77,Recovered,No
+P1436,40.0,Female,Cardiology,Hypertension,Surgery,2024/07/23,2024-07-26,Dr. Mehta,19154.96,Recovered,No
+P1437,15.0, MALE ,Cardiology,Hypertension,Chemotherapy,2024-06-25,2024-07-10,Dr. Kapoor,27306.72,Improved,No
+P1438,78.0, OTHER ,neurology,Stroke,ICU Care,2024-03-20,2024-03-28,Dr. Joshi,18759.5,Recovered,
+P1439,43.0,Male,Orthopedics,Fracture,ICU Care,2024-11-28,2024-12-02,Dr. Singh,13919.07,Deceased,No
+P1440,49.0,Male,Cardiology,Arrhythmia,Physiotherapy,26-09-2024,2024-09-26,Dr. Nair,22211.97,Improved,Yes
+P1441,3.0,Female,Cardiology,Heart Failure,Observation,2024/10/15,2024-10-19,Dr. Sharma,19623.72,Improved,Yes
+P1442,19.0,Male,General Medicine,Diabetes,Surgery,2025-03-19,2025-03-26,Dr. Kapoor,19888.53,Recovered,No
+P1443,71.0,Male,General Medicine,Diabetes,Chemotherapy,2024-11-13,2024-11-18,Dr. Kapoor,16867.15,Improved,No
+P1444,64.0, FEMALE ,Orthopedics,Ligament Tear,ICU Care,2024-08-08,2024-08-11,Dr. Joshi,37197.39,Recovered,No
+P1445,62.0,Male,emergency,Poisoning,Physiotherapy,30-07-2024,2024-07-31,Dr. Das,7225.99,Referred,No
+P1446,70.0,Female,Neurology,Epilepsy,Chemotherapy,2025/01/13,2025-01-16,Dr. Iyer,24517.01,Discharged,Yes
+P1447,39.0,Male,Gynecology,PCOS,ICU Care,2024-10-21,2024-10-21,Dr. Mehta,13867.26,Improved,
+P1448,19.0,Male,Emergency,Trauma,Medication,2024-01-11,2024-01-11,Dr. Kapoor,22588.07,Recovered,No
+P1449,, MALE ,General Medicine,Diabetes,Physiotherapy,2025-06-26,2025-07-01,Dr. Nair,15727.69,Deceased,No
+P1450,30.0,Female,General Medicine,Pneumonia,Dialysis,26-07-2025,2025-07-26,Dr. Nair,14995.82,Improved,No
+P1451,50.0,Male,General Medicine,Typhoid,ICU Care,2024/01/10,2024-01-12,Dr. Khan,2900.0,Recovered,No
+P1452,54.0,Female,Cardiology,Coronary Artery Disease,Medication,2025-05-17,2025-05-21,Dr. Singh,15979.81,Recovered,No
+P1453,45.0,Female,Gynecology,Infection,Medication,2024-12-05,2024-12-06,Dr. Das,22622.25,Recovered,No
+P1454,37.0, FEMALE ,Cardiology,Heart Failure,Minor Procedure,2024-05-31,2024-06-04,Dr. Sharma,38849.15,Discharged,No
+P1455,32.0, FEMALE ,Cardiology,Hypertension,Medication,20-07-2024,2024-07-21,Dr. Singh,20888.63,Recovered,No
+P1456,59.0, MALE ,Gynecology,Infection,ICU Care,2024/09/09,2024-09-13,Dr. Das,25664.48,Improved,No
+P1457,48.0,Male,Cardiology,Coronary Artery Disease,Physiotherapy,2024-07-02,2024-07-03,Dr. Singh,22902.64,Recovered,No
+P1458,25.0,Male,Orthopedics,Osteoarthritis,Physiotherapy,2024-02-26,2024-03-04,Dr. Sharma,19091.41,Recovered,No
+P1459,70.0,Female,pediatrics,Viral Fever,ICU Care,2025-04-15,2025-04-16,Dr. Singh,12464.46,Deceased,Yes
+P1460,36.0,Male,General Medicine,Typhoid,Observation,16-11-2024,2024-11-17,Dr. Joshi,22466.87,Recovered,No
+P1461,20.0,Male,General Medicine,Anemia,Medication,2025/03/01,2025-03-06,Dr. Gupta,31907.01,Referred,No
+P1462,44.0, MALE ,oncology,Leukemia,Minor Procedure,2024-12-21,2024-12-22,Dr. Nair,1700.0,Improved,No
+P1463,,Female,Emergency,Burn Injury,Physiotherapy,2024-06-13,,Dr. Mehta,17933.2,Recovered,No
+P1464,22.0,Female,Oncology,Breast Cancer,Surgery,2025-02-05,2025-02-13,Dr. Reddy,23139.26,Referred,
+P1465,34.0,Male,Oncology,Breast Cancer,Observation,20-05-2025,,Dr. Sharma,16560.42,Improved,Yes
+P1466,38.0,Female,Orthopedics,Fracture,Minor Procedure,2024/03/02,2024-03-11,Dr. Gupta,31966.42,Improved,
+P1467,67.0,Female,Orthopedics,Ligament Tear,Chemotherapy,2024-10-03,2024-10-05,Dr. Joshi,10099.94,Recovered,No
+P1468,32.0, MALE ,Gynecology,Fibroids,Physiotherapy,2025-06-23,2025-07-06,Dr. Sharma,28258.96,Recovered,No
+P1469,66.0,Male,Neurology,Epilepsy,Dialysis,2025-06-25,2025-06-25,Dr. Nair,19554.93,Discharged,No
+P1470,23.0,Male,General Medicine,Typhoid,Surgery,09-05-2024,2024-05-09,Dr. Reddy,15399.89,Recovered,No
+P1471,76.0,Female,Oncology,Leukemia,Chemotherapy,2024/10/02,2024-10-05,Dr. Gupta,23910.91,Recovered,No
+P1472,45.0,Other,Cardiology,Arrhythmia,Medication,2025-05-23,2025-05-26,Dr. Iyer,10743.59,Recovered,No
+P1473,35.0,Male,Emergency,Trauma,Dialysis,2024-05-23,2024-05-23,Dr. Gupta,2152.34,Recovered,No
+P1474,43.0,Female,Cardiology,Coronary Artery Disease,Medication,2025-03-14,2025-03-17,Dr. Gupta,28432.4,Recovered,No
+P1475,18.0,Male,Orthopedics,Osteoarthritis,Chemotherapy,07-10-2024,2024-10-08,Dr. Kapoor,22546.79,Recovered,No
+P1476,18.0,Male,Emergency,Poisoning,Chemotherapy,2024/01/04,2024-01-13,Dr. Mehta,39945.35,Recovered,No
+P1477,24.0,Male,Orthopedics,Osteoarthritis,Dialysis,2024-04-15,2024-04-15,Dr. Joshi,13372.31,Improved,Yes
+P1478,37.0,Male,Emergency,Cardiac Arrest,Physiotherapy,2025-06-28,2025-07-03,Dr. Kapoor,16998.42,Improved,No
+P1479,55.0, MALE ,Cardiology,Arrhythmia,Dialysis,2025-07-14,2025-07-17,Dr. Nair,17665.01,Recovered,No
+P1480,76.0, FEMALE ,General Medicine,Anemia,Minor Procedure,05-09-2024,2024-09-08,Dr. Mehta,15346.65,Deceased,No
+P1481,29.0,Female,Emergency,Trauma,Medication,2025/06/03,2025-06-03,Dr. Nair,8724.03,Recovered,No
+P1482,,Male,Cardiology,Hypertension,Medication,2025-08-05,2025-08-09,Dr. Nair,10515.38,Referred,Yes
+P1483,70.0,Female,Gynecology,Pregnancy Complication,Chemotherapy,2024-01-13,2024-01-13,Dr. Das,9006.63,Improved,Yes
+P1484,30.0,Female,Neurology,Parkinson's Disease,Medication,2025-06-05,2025-06-06,Dr. Kapoor,33137.55,Improved,Yes
+P1485,43.0,Female,Orthopedics,Osteoarthritis,Surgery,25-05-2025,2025-05-26,Dr. Sharma,4592.58,Improved,No
+P1486,66.0, FEMALE ,Cardiology,Heart Failure,Physiotherapy,2024/07/25,2024-07-27,Dr. Nair,22932.95,Recovered,No
+P1487,48.0,Male,Emergency,Trauma,Physiotherapy,2024-12-27,,Dr. Singh,30391.0,Improved,No
+P1488,49.0,Male,Orthopedics,Fracture,Dialysis,2025-02-14,2025-02-14,Dr. Nair,19014.33,Recovered,No
+P1489,54.0,Female,Pediatrics,Malnutrition,Observation,2024-02-23,2024-02-24,Dr. Reddy,13597.61,Referred,Yes
+P1490,44.0, FEMALE ,Orthopedics,Fracture,Medication,01-04-2024,2024-04-01,Dr. Verma,27440.89,Recovered,No
+P1491,62.0,Male,general medicine,Typhoid,ICU Care,2024/12/24,2024-12-29,Dr. Singh,26935.1,Improved,Yes
+P1492,60.0,Male,Gynecology,Infection,Surgery,2024-03-23,2024-03-23,Dr. Verma,10523.63,Improved,No
+P1493,42.0,Male,neurology,Migraine,Observation,2025-08-12,2025-08-13,Dr. Singh,3243.55,Recovered,No
+P1494,0.0, MALE ,Pediatrics,Bronchitis,Physiotherapy,2025-07-26,2025-07-27,Dr. Mehta,1700.0,Referred,No
+P1495,42.0, FEMALE ,Neurology,Stroke,ICU Care,27-09-2024,2024-10-07,Dr. Nair,31069.26,Recovered,No
+P1496,21.0,Female,Orthopedics,Fracture,Medication,2024/01/23,2024-01-24,Dr. Das,16444.29,Discharged,No
+P1497,29.0,Male,Oncology,Breast Cancer,Dialysis,2024-02-15,2024-02-16,Dr. Nair,17078.53,Referred,
+P1498,62.0,Female,General Medicine,Anemia,Dialysis,2024-12-21,2024-12-24,Dr. Das,21784.39,Improved,Yes
+P1499,31.0,Male,Emergency,Poisoning,Physiotherapy,2024-08-27,2024-09-06,Dr. Verma,35657.3,Recovered,No
+P1500,43.0, MALE ,Orthopedics,Spinal Injury,Dialysis,14-10-2024,2024-10-18,Dr. Mehta,16739.25,Recovered,No
+P1501,5.0, FEMALE ,Emergency,Trauma,Physiotherapy,2024/06/06,2024-06-13,Dr. Sharma,28845.08,Recovered,
+P1502,56.0,Female,Cardiology,Heart Failure,Surgery,2024-05-24,,Dr. Reddy,14748.55,Improved,No
+P1503,46.0,Male,Emergency,Cardiac Arrest,Observation,2024-08-17,2024-08-21,Dr. Iyer,22564.98,Recovered,No
+P1504,1.0,Male,Neurology,Parkinson's Disease,Minor Procedure,2025-02-18,2025-02-18,Dr. Khan,17188.23,Improved,No
+P1505,50.0,Male,Oncology,Leukemia,Observation,30-04-2025,2025-05-02,Dr. Iyer,18515.98,Discharged,No
+P1506,22.0, FEMALE ,Orthopedics,Ligament Tear,Minor Procedure,2025/05/18,2025-05-19,Dr. Das,29037.86,Improved,Yes
+P1507,0.0,Male,Orthopedics,Fracture,ICU Care,2024-12-02,2024-12-02,Dr. Verma,20473.31,Recovered,Yes
+P1508,36.0,Female,Gynecology,Fibroids,Medication,2025-02-20,2025-02-21,Dr. Das,,Improved,No
+P1509,95.0,Female,cardiology,Arrhythmia,Observation,2024-01-23,2024-01-25,Dr. Nair,18505.49,Improved,No
+P1510,27.0,Male,Pediatrics,Asthma,Medication,19-06-2024,2024-06-20,Dr. Kapoor,21220.89,Improved,No
+P1511,70.0,Female,orthopedics,Fracture,Chemotherapy,2024/10/17,2024-10-17,Dr. Joshi,12789.38,Improved,No
+P1512,12.0,Male,Cardiology,Coronary Artery Disease,Minor Procedure,2024-06-24,2024-06-28,Dr. Das,22846.22,Discharged,No
+P1513,35.0,Female,Cardiology,Heart Failure,ICU Care,2024-03-01,2024-03-02,Dr. Sharma,17082.99,Recovered,No
+P1514,86.0,Female,Emergency,Trauma,Observation,2024-04-21,,Dr. Iyer,17116.88,Recovered,No
+P1515,53.0,Male,Cardiology,Heart Failure,Medication,03-08-2025,2025-08-15,Dr. Kapoor,35768.38,Recovered,No
+P1516,57.0,Male,Oncology,Breast Cancer,Chemotherapy,2024/04/30,2024-04-30,Dr. Nair,15655.91,Referred,No
+P1517,47.0,Female,Emergency,Cardiac Arrest,Minor Procedure,2024-02-11,2024-02-12,Dr. Mehta,1700.0,Recovered,Yes
+P1518,33.0,Female,Neurology,Migraine,Physiotherapy,2024-07-21,2024-07-23,Dr. Khan,17327.29,Recovered,Yes
+P1519,27.0,Female,Pediatrics,Viral Fever,Medication,2025-04-30,2025-05-11,Dr. Sharma,30032.4,Recovered,No
+P1520,51.0,Female,gynecology,Infection,Dialysis,19-04-2024,2024-04-23,Dr. Verma,15062.07,Improved,No
+P1521,91.0,Male,Orthopedics,Spinal Injury,Observation,2024/07/10,2024-07-12,Dr. Mehta,15718.34,Recovered,No
+P1522,,Male,Cardiology,Hypertension,Medication,2024-07-22,2024-07-22,Dr. Joshi,21029.89,Improved,No
+P1523,49.0,Female,Oncology,Leukemia,Minor Procedure,2025-06-28,2025-07-07,Dr. Mehta,27638.11,Improved,Yes
+P1524,43.0, FEMALE ,Oncology,Lymphoma,Surgery,2025-08-10,2025-08-15,Dr. Singh,24572.29,Recovered,No
+P1525,38.0, FEMALE ,emergency,Burn Injury,Minor Procedure,21-06-2024,2024-06-24,Dr. Mehta,19532.63,Recovered,No
+P1526,30.0,Male,Gynecology,Pregnancy Complication,Observation,2025/07/14,2025-07-15,Dr. Reddy,17426.76,Improved,No
+P1527,0.0,Female,Emergency,Burn Injury,Chemotherapy,2025-05-25,2025-05-31,Dr. Singh,22245.09,Improved,No
+P1528,50.0,Female,Emergency,Trauma,Surgery,2024-06-05,2024-06-06,Dr. Das,15045.22,Improved,No
+P1529,24.0,Female,Oncology,Lung Cancer,Chemotherapy,2024-05-26,2024-06-03,Dr. Reddy,26388.62,Improved,No
+P1530,49.0,Male,Emergency,Cardiac Arrest,Minor Procedure,04-12-2024,2024-12-07,Dr. Reddy,31232.72,Improved,No
+P1531,59.0,Male,Oncology,Breast Cancer,Dialysis,2024/11/01,2024-11-03,Dr. Khan,18334.18,Recovered,No
+P1532,56.0, FEMALE ,Emergency,Poisoning,Surgery,2025-04-13,2025-04-15,Dr. Mehta,30308.65,Recovered,Yes
+P1533,29.0,Male,Orthopedics,Fracture,Dialysis,2025-02-23,2025-02-23,Dr. Verma,18083.76,Improved,Yes
+P1534,45.0,Female,Emergency,Burn Injury,Dialysis,2024-07-06,2024-07-14,Dr. Sharma,27536.81,Discharged,No
+P1535,45.0,Male,orthopedics,Ligament Tear,Dialysis,10-04-2024,2024-04-16,Dr. Nair,29846.42,Discharged,Yes
+P1536,82.0,Male,Cardiology,Arrhythmia,Dialysis,2025/01/15,2025-01-15,Dr. Sharma,7930.25,Recovered,
+P1537,59.0,Male,oncology,Leukemia,Medication,2024-11-20,2024-11-20,Dr. Mehta,18587.88,Improved,No
+P1538,54.0,Female,Cardiology,Arrhythmia,Physiotherapy,2025-03-20,2025-03-20,Dr. Kapoor,16070.71,Recovered,No
+P1539,41.0,Female,Orthopedics,Ligament Tear,Surgery,2025-05-16,2025-05-24,Dr. Iyer,14918.71,Improved,No
+P1540,19.0, FEMALE ,Gynecology,Fibroids,Minor Procedure,23-05-2024,2024-05-23,Dr. Mehta,20962.23,Recovered,No
+P1541,21.0,Other,Orthopedics,Fracture,ICU Care,2025/03/03,2025-03-05,Dr. Mehta,13760.0,Improved,No
+P1542,37.0,Male,Oncology,Lung Cancer,Dialysis,2025-01-02,2025-01-03,Dr. Iyer,17233.5,Recovered,No
+P1543,39.0,Female,Gynecology,PCOS,Observation,2024-08-28,2024-08-30,Dr. Iyer,28360.81,Recovered,No
+P1544,62.0,Female,Oncology,Leukemia,ICU Care,2024-08-30,2024-08-31,Dr. Sharma,11413.88,Referred,No
+P1545,71.0,Male,Oncology,Leukemia,Physiotherapy,14-12-2024,2024-12-16,Dr. Reddy,24831.46,Recovered,No
+P1546,45.0,Male,Oncology,Leukemia,Medication,2025/08/13,2025-08-14,Dr. Mehta,7750.21,Recovered,No
+P1547,20.0,Male,General Medicine,Anemia,Minor Procedure,2025-05-08,2025-05-14,Dr. Verma,32605.16,Discharged,No
+P1548,43.0,Male,general medicine,Pneumonia,Surgery,2025-04-28,2025-04-29,Dr. Reddy,7544.69,Improved,No
+P1549,23.0,Male,Neurology,Epilepsy,Physiotherapy,2024-10-25,,Dr. Singh,11674.32,Improved,No
+P1550,54.0,Male,Oncology,Leukemia,Minor Procedure,01-03-2024,2024-03-07,Dr. Iyer,30101.88,Discharged,Yes
+P1551,40.0, FEMALE ,General Medicine,Typhoid,Dialysis,2024/08/08,2024-08-26,Dr. Khan,29639.09,Recovered,No
+P1552,28.0,Female,Gynecology,Fibroids,Observation,2024-07-18,2024-07-20,Dr. Iyer,35033.49,Deceased,No
+P1553,51.0,Female,Gynecology,Fibroids,ICU Care,2025-04-10,2025-04-11,Dr. Sharma,18391.83,Discharged,No
+P1554,42.0,Female,Neurology,Parkinson's Disease,Observation,2025-06-28,2025-06-28,Dr. Reddy,13679.36,Improved,No
+P1555,3.0,Female,Pediatrics,Bronchitis,Chemotherapy,23-06-2024,2024-06-23,Dr. Nair,13117.81,Improved,No
+P1556,28.0,Male,Orthopedics,Ligament Tear,ICU Care,2024/02/11,2024-02-13,Dr. Gupta,13985.57,Discharged,No
+P1557,63.0,Male,Gynecology,Infection,Surgery,2024-08-08,2024-08-22,Dr. Kapoor,32378.02,Recovered,No
+P1558,55.0,Male,emergency,Poisoning,Observation,2024-04-24,2024-04-26,Dr. Iyer,7816.1,Recovered,No
+P1559,27.0, MALE ,General Medicine,Diabetes,Chemotherapy,2024-04-21,2024-04-22,Dr. Khan,18572.41,Referred,No
+P1560,41.0,Female,Oncology,Lung Cancer,Physiotherapy,28-06-2024,2024-07-02,Dr. Joshi,14674.53,Discharged,Yes
+P1561,18.0,Male,Emergency,Burn Injury,Physiotherapy,2025/03/15,2025-03-21,Dr. Joshi,16780.23,Recovered,No
+P1562,32.0, MALE ,Neurology,Migraine,Physiotherapy,2024-01-19,2024-01-19,Dr. Sharma,500.0,Referred,No
+P1563,36.0,Male,Emergency,Burn Injury,Medication,2024-01-08,,Dr. Joshi,20769.81,Recovered,No
+P1564,14.0,Male,orthopedics,Fracture,Physiotherapy,2024-07-28,2024-07-28,Dr. Sharma,6965.68,Recovered,No
+P1565,66.0,Other,General Medicine,Diabetes,Minor Procedure,23-03-2025,2025-04-03,Dr. Khan,27465.51,Improved,
+P1566,39.0, MALE ,Oncology,Lung Cancer,ICU Care,2024/11/12,2024-11-20,Dr. Singh,30627.23,Referred,No
+P1567,55.0,Female,general medicine,Anemia,Dialysis,2024-11-04,2024-11-08,Dr. Reddy,29582.39,Improved,Yes
+P1568,66.0,Other,Neurology,Parkinson's Disease,ICU Care,2025-02-15,2025-03-02,Dr. Das,30935.64,Recovered,No
+P1569,72.0,Female,Emergency,Poisoning,Observation,2024-06-15,2024-06-18,Dr. Joshi,17919.67,Recovered,No
+P1570,61.0,Male,Cardiology,Coronary Artery Disease,Chemotherapy,21-09-2024,2024-09-21,Dr. Joshi,19839.81,Referred,Yes
+P1571,46.0,Male,Oncology,Breast Cancer,Chemotherapy,2024/05/19,2024-05-26,Dr. Kapoor,24467.2,Referred,
+P1572,13.0,Female,Gynecology,Fibroids,ICU Care,2024-12-08,2024-12-10,Dr. Mehta,29932.07,Recovered,No
+P1573,55.0, MALE ,General Medicine,Diabetes,Surgery,2024-12-04,2024-12-08,Dr. Verma,34025.86,Recovered,No
+P1574,49.0,Male,Cardiology,Coronary Artery Disease,Observation,2024-12-06,2024-12-12,Dr. Singh,32510.91,Improved,No
+P1575,32.0, FEMALE ,Neurology,Parkinson's Disease,Medication,08-08-2025,2025-08-11,Dr. Khan,,Improved,No
+P1576,30.0,Female,Pediatrics,Asthma,Surgery,2024/12/13,2024-12-20,Dr. Joshi,22735.68,Improved,No
+P1577,63.0,Female,Neurology,Epilepsy,Physiotherapy,2025-08-11,2025-08-11,Dr. Nair,18373.74,Discharged,No
+P1578,20.0,Female,Neurology,Migraine,Surgery,2024-04-21,2024-04-25,Dr. Nair,37373.17,Deceased,No
+P1579,52.0, MALE ,orthopedics,Ligament Tear,Minor Procedure,2025-05-06,2025-05-07,Dr. Das,15886.7,Recovered,No
+P1580,37.0,Other,General Medicine,Anemia,Physiotherapy,26-01-2024,2024-01-26,Dr. Reddy,8900.66,Deceased,
+P1581,62.0, FEMALE ,General Medicine,Diabetes,Observation,2025/01/21,2025-01-22,Dr. Sharma,25865.97,Deceased,Yes
+P1582,72.0,Female,Gynecology,PCOS,Minor Procedure,2024-05-14,2024-05-23,Dr. Singh,32226.48,Improved,No
+P1583,62.0,Male,General Medicine,Pneumonia,Chemotherapy,2024-09-01,2024-09-02,Dr. Singh,1700.0,Improved,No
+P1584,25.0, MALE ,Orthopedics,Fracture,Medication,2024-10-29,2024-10-30,Dr. Joshi,15995.15,Referred,No
+P1585,25.0, MALE ,Gynecology,Pregnancy Complication,ICU Care,21-04-2025,2025-04-29,Dr. Gupta,14729.09,Improved,No
+P1586,42.0, MALE ,General Medicine,Diabetes,Physiotherapy,2025/01/07,2025-01-08,Dr. Khan,24233.93,Recovered,No
+P1587,36.0,Female,Emergency,Trauma,Chemotherapy,2025-07-02,2025-07-04,Dr. Iyer,17659.17,Referred,No
+P1588,65.0,Female,Emergency,Cardiac Arrest,ICU Care,2024-11-12,2024-11-13,Dr. Nair,20440.74,Recovered,No
+P1589,5.0,Male,Oncology,Leukemia,Medication,2025-01-16,2025-01-16,Dr. Singh,21935.89,Recovered,Yes
+P1590,13.0,Male,pediatrics,Viral Fever,Surgery,11-09-2024,2024-09-12,Dr. Kapoor,4260.3,Recovered,No
+P1591,52.0,Female,Neurology,Stroke,Minor Procedure,2024/11/24,2024-11-24,Dr. Das,,Discharged,Yes
+P1592,78.0,Male,Cardiology,Coronary Artery Disease,Medication,2024-03-05,2024-03-09,Dr. Singh,14766.3,Deceased,No
+P1593,49.0,Female,Oncology,Breast Cancer,Observation,2024-11-09,2024-11-18,Dr. Mehta,25380.49,Improved,No
+P1594,64.0, MALE ,Gynecology,Pregnancy Complication,Physiotherapy,2024-03-29,2024-04-05,Dr. Iyer,14342.81,Improved,No
+P1595,26.0,Male,orthopedics,Ligament Tear,Observation,06-10-2024,2024-10-08,Dr. Reddy,10144.78,Recovered,No
+P1596,,Female,General Medicine,Typhoid,Chemotherapy,2024/06/10,2024-06-12,Dr. Khan,16994.73,Discharged,Yes
+P1597,44.0,Male,Oncology,Leukemia,Observation,2024-03-27,2024-03-28,Dr. Iyer,7188.22,Recovered,No
+P1598,10.0, MALE ,Neurology,Parkinson's Disease,Observation,2025-02-04,2025-02-05,Dr. Verma,,Improved,No
+P1599,22.0,Female,Neurology,Stroke,Minor Procedure,2024-11-27,2024-11-30,Dr. Reddy,12561.07,Recovered,No
+P1600,53.0,Female,Oncology,Leukemia,Observation,28-06-2025,2025-06-28,Dr. Kapoor,12869.65,Improved,No
